@@ -1,0 +1,15 @@
+# backups diários feitos pelo servidor.py (ficam só no seu computador)
+backups/
+
+# lixo do sistema / editor
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# arquivos de backup exportados, rar, zip
+acervo-backup-*.json
+*.rar
+*.zip

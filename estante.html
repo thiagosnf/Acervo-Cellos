@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Acervo Cellos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@500;600&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="app/img/favicon.png">
+<link rel="apple-touch-icon" href="app/img/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<script>document.documentElement.classList.add('boot')</script>
+<script>try{var t=localStorage.getItem('estante.theme')||'system';if(t==='system')t=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;document.documentElement.dataset.mode={dark:1,midnight:1,forest:1,eva:1,crimson:1,lagoon:1,orchid:1,amber:1,ember:1,royal:1}[t]?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
+<script>try{if(localStorage.getItem('estante.sb')==='min')document.documentElement.dataset.sb='min'}catch(e){}</script>
+<link rel="stylesheet" href="estante.css"></head><body>
+<div class="app">
+<aside id="side">
+ <div class="sbh"><div class="brand" id="home" title="Ir para o início"><img class="logo lt" alt="" src="app/img/logo-claro.png"><img class="logo dk" alt="" src="app/img/logo-escuro.png"><span class="bt"><span class="b1">Acervo</span><span class="b2" id="b2">Cellos</span></span></div><button type="button" id="sbt" class="sbt" title="Recolher barra lateral" aria-label="Recolher barra lateral"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div>
+ <button type="button" id="mbadge" class="mbadge" hidden title="Sair do modo manutenção">Modo manutenção <u>sair</u></button>
+ <div class="sbody">
+ <div class="sect dsk">Biblioteca</div><div id="chipsD"><div class="chips" id="chips"></div></div>
+ <div class="sect mob">Biblioteca</div><nav id="dnav" class="dnav mob"></nav>
+ <div class="sect">Visualização</div>
+ <label>Tamanho das capas<input type="range" id="cw" min="0" max="5" step="1"></label>
+ <div id="sumc" class="sumc"></div>
+ <input type="file" id="impf" accept=".json" hidden>
+ </div>
+ <div class="sbb"><div class="sbr"><button type="button" id="gear" class="sbt sbg" aria-label="Configurações" aria-haspopup="true" aria-expanded="false" title="Configurações"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span class="sbl">Configurações</span></button><button type="button" id="sbx" class="sbx" aria-label="Fechar menu" title="Fechar menu"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div></div>
+</aside>
+<div id="scrim" hidden></div>
+<div class="content">
+ <div class="brand mbrand" id="mhome" title="Ir para o início"><img class="logo lt" alt="" src="app/img/logo-claro.png"><img class="logo dk" alt="" src="app/img/logo-escuro.png"><span class="bt"><span class="b1">Acervo</span><span class="b2">Cellos</span></span></div>
+ <header class="top">
+  <div id="qw"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="si"><path d="M21 21l-4.3-4.3"/><circle cx="11" cy="11" r="7"/></svg><input id="q" type="search" placeholder="Busque por título, edição, autor, editora, ISBN…"><button id="qx" type="button" hidden title="Limpar busca" aria-label="Limpar busca"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><select id="qt" aria-label="Filtrar por tipo"></select></div>
+  <button class="pri" id="add">+ Adicionar</button>
+ </header>
+<div id="gm" hidden role="dialog" aria-label="Configurações"><div class="gh">Dados</div><div class="act"><button id="exp"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>Exportar backup</button><button id="imp"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>Importar backup</button><button id="dirb"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Pasta</button></div><p id="gmHint" class="gmh" hidden>Sem o servidor, o que você muda fica só neste aparelho. Exporte um backup para guardar e importe depois no modo manutenção para atualizar a biblioteca.</p><hr><div class="gh">Tema</div><button type="button" id="themes" class="mrowb"><svg class="bi" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0 0 18c1.1 0 1.8-.8 1.8-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-3.9-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r=".9"/><circle cx="10" cy="7" r=".9"/><circle cx="14.5" cy="7" r=".9"/></svg><span class="lb">Temas</span><span class="cur" id="themeNow">Sistema</span></button><div class="desk"><hr><div class="gh">Organização</div><div class="mrow2"><span class="mt"><b>Modo manutenção</b><small>Mostra tudo em todas as abas, inclusive o que ainda está só no Banco de obras.</small></span><button type="button" id="maint" class="swm" role="switch" aria-checked="false" aria-label="Modo manutenção"><i></i></button></div></div></div><div id="chipsM"></div>
+ <main><h2 id="ptitle" class="ph">Toda a estante</h2><p id="info"></p><div id="vbar" class="vbar"><label>Ordenar por<select id="sort" title="Ordenar"><option value="az">Ordem alfabética</option><option value="tipo">Tipo</option><option value="mod">Recentes</option></select></label><label>Exibir<select id="ownf" title="Exibir"><option value="todos">Todos</option><option value="tenho">Possuídos</option><option value="nao">Desejados</option></select></label></div>
+<div id="grid" class="grid"></div></main>
+</div>
+</div>
+<nav id="tabs">
+ <button type="button" id="t_menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>Menu</button>
+ <button type="button" id="t_home"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</button>
+ <button type="button" id="t_search"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 21l-4.3-4.3"/><circle cx="11" cy="11" r="7"/></svg>Buscar</button>
+</nav>
+
+<div class="ov" id="modal" hidden><div class="box wide">
+ <button type="button" id="b_back" class="bkl" hidden>← Voltar à busca</button>
+ <div class="nav"><button type="button" id="b_prev" title="Volume anterior (←)">◀</button><h3 id="mt">Novo item</h3><button type="button" id="b_next" title="Próximo volume (→)">▶</button></div>
+ <div class="seg" id="ownseg"><button type="button" data-v="1"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tenho</button><button type="button" data-v="0">Não tenho</button></div><input type="checkbox" id="f_own" hidden checked>
+ <div class="fg fib">
+  <label class="g8">Título (nome da obra)<input id="f_title" list="wl"></label><datalist id="wl"></datalist>
+  <label class="g5">Subtítulo (opcional)<input id="f_sub"></label>
+  <label class="g5">Tipo<select id="f_type"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select></label>
+  <label class="g3">Volume<input id="f_vol" type="number" min="0"></label>
+  <label class="g5">Total de volumes<input id="f_tot" type="number" min="0"></label>
+  <label class="g5">Edição (opcional)<input id="f_ed" list="sl" placeholder="ex.: 1ª edição, Capa Branca"></label><datalist id="sl"></datalist>
+  
+  <label class="g4">Autor(a)<input id="f_aut"></label>
+  <label class="g4">Editora<input id="f_pub"></label>
+  <div class="g13 fg2" id="f_uniw"><div class="fl"><span>Franquia principal</span><div class="chipsF" id="i_main"></div></div><div class="fl"><span>Relacionados</span><div class="chipsF" id="i_rel"></div></div></div><datalist id="ul"></datalist>
+  <label class="g8">ISBN (10 ou 13)<input id="f_isbn" inputmode="numeric"></label>
+  <label class="g5">Observações<input id="f_obs"></label>
+ </div>
+ <small id="isbnmsg"></small>
+ <div id="drop"></div>
+ <input type="file" id="file" accept="image/*" hidden>
+ <div class="btns"><button type="button" id="b_fill"><svg class="bi" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h11M4 12h5M4 18h8"/><circle cx="16.5" cy="14.5" r="3.5"/><path d="M19 17l2.5 2.5"/></svg>Completar dados</button><button type="button" id="b_find"><svg class="bi" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.7"/><path d="M4 17.5l4.6-4.6a1.5 1.5 0 0 1 2.1 0L16 18.5M14.5 16l1.6-1.6a1.5 1.5 0 0 1 2.1 0l2 2"/></svg>Buscar capa</button><button id="b_crop" hidden>Recortar</button><button id="b_rm" hidden>Remover imagem</button></div>
+ <div class="btns"><button class="danger" id="b_del" hidden>Excluir</button><span style="flex:1"></span><button id="b_cancel">Fechar</button><button class="pri" id="b_save">Salvar</button></div>
+</div></div>
+
+<div class="ov" id="res" hidden><div class="box" style="max-width:640px">
+ <h3>Escolha a capa</h3>
+ <div class="row"><input id="r_q" placeholder="Nome da obra"><input id="r_v" type="number" min="0" placeholder="Vol." style="max-width:90px"><button class="pri" id="r_go">Buscar</button></div>
+ <small id="r_msg"></small><div id="r_links" style="font-size:13px"></div><div id="r_grid"></div>
+ <div class="btns"><button id="r_close">Fechar</button></div>
+</div></div>
+
+<div class="ov" id="fm" hidden><div class="box">
+ <h3 id="fm_h">Imagem da franquia</h3>
+ <div style="display:flex;justify-content:center;align-items:center;min-height:170px;background:var(--inp);border:1px dashed var(--line2);border-radius:14px;padding:10px">
+  <img id="fm_img" alt="" style="max-width:100%;max-height:250px;border-radius:6px;box-shadow:0 3px 10px rgba(0,0,0,.3)" hidden><span id="fm_none" style="color:var(--mut)">Sem imagem</span></div>
+ <div class="row"><button type="button" id="fm_file"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Escolher arquivo…</button><button type="button" id="fm_crop"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v13a2 2 0 0 0 2 2h13M3 6h13a2 2 0 0 1 2 2v13"/></svg>Recortar</button><input type="file" id="fm_inp" accept="image/*" hidden></div>
+ <div class="row"><input id="fm_url" placeholder="Ou cole o link de uma imagem (https://…)"><button type="button" id="fm_go">Usar</button></div>
+ <small style="color:var(--mut)">Ou toque numa capa que já está na franquia:</small>
+ <div id="fm_list" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:8px;max-height:210px;overflow:auto;padding:2px"></div>
+ <small style="color:var(--mut)">Também dá para colar uma imagem (Ctrl+V) ou arrastar um arquivo para cá. Sem escolher nada, vale a capa padrão (volume 1 da primeira obra).</small>
+ <div class="btns"><button class="danger" id="fm_def" type="button" style="margin-right:auto">Voltar ao padrão</button><button id="fm_cx" type="button">Cancelar</button><button class="pri" id="fm_ok" type="button">Salvar</button></div>
+</div></div>
+
+<div class="ov" id="crop" hidden><div class="box">
+ <h3>Recortar imagem</h3>
+ <small class="hint">Arraste os cantos para ajustar e a área inteira para movê-la.</small>
+ <div class="stage"><img id="cimg" alt=""><div id="sel"><div class="hd" id="h1"></div><div class="hd" id="h3"></div><div class="hd" id="h4"></div><div class="hd" id="h2"></div></div></div>
+ <div class="btns"><button id="c_back" hidden>← Voltar às capas</button><button id="c_cancel">Cancelar</button><button id="c_auto" type="button">Detectar bordas brancas</button><button class="pri" id="c_ok">Aplicar</button></div>
+</div></div>
+
+<div class="ov" id="cm" hidden><div class="box ced">
+ <h3 id="c_h">Editar edição</h3>
+ <div class="cweb" id="c_webrow" hidden><button type="button" id="c_web"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>Buscar na internet</button><small>Procura as edições dessa obra e já traz o total de volumes e as capas.</small></div>
+ <div class="cr cw">
+  <label>Título da obra<input id="c_work" list="wl" placeholder="vale para todas as edições dela"></label>
+  <label>Subtítulo da obra (opcional)<input id="c_wsub" placeholder="ex.: Que chegue a você"></label>
+  <div class="fl"><span>Também conhecida como (opcional)</span><div class="chipsF tg" id="c_alt"></div><small class="ch">Outros nomes da mesma obra: título original, de outro país ou outra grafia. Ex.: “Samurai X” no Brasil também é “Rurouni Kenshin”. A busca da estante acha a obra por qualquer um deles.</small></div>
+  <div class="cr c2">
+   <label>Edição<input id="c_name" list="sl" placeholder="ex.: 2, Capa Branca, 3 em 1"></label>
+   <label>Total de volumes<input id="c_tot" type="number" min="0"></label>
+  </div>
+  <div class="cr c3">
+   <label>Tipo<select id="c_type"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select></label>
+   <label>Autor(a)<input id="c_aut"></label>
+   <label>Editora<input id="c_pub"></label>
+  </div>
+  <div class="fl"><span>Franquia principal</span><div class="chipsF" id="c_main"></div></div>
+  <div class="fl"><span>Relacionados (outras obras ou franquias; não criam franquia)</span><div class="chipsF" id="c_rel"></div></div>
+ </div>
+ <small class="ch">Digite só o número da edição (2) e vira “2ª edição”. Para mudar a ordem das obras numa franquia, arraste pela alça ⠿ na página dela. Aumentar o total cria os volumes na grade; diminuir apaga os que sobrarem (pede confirmação).</small>
+ <div class="ctools" id="c_tools">
+  <button type="button" id="c_fill" title="Buscar na internet os dados e as capas desta edição"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h11M4 12h5M4 18h8"/><circle cx="16.5" cy="14.5" r="3.5"/><path d="M19 17l2.5 2.5"/></svg>Buscar dados</button>
+  <button type="button" class="danger" id="c_nocov"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.7"/><path d="M4 17.5l4.6-4.6a1.5 1.5 0 0 1 2.1 0L16 18.5M14.5 16l1.6-1.6a1.5 1.5 0 0 1 2.1 0l2 2"/></svg>Apagar capas</button>
+  <button type="button" class="danger" id="c_del"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></svg>Excluir edição</button>
+ </div>
+ <div class="cfoot"><button id="c_cx">Cancelar</button><button class="pri" id="c_sv">Salvar</button></div>
+</div></div>
+
+<div class="ov" id="fe" hidden><div class="box">
+ <h3>Editar franquia</h3>
+ <label>Nome da franquia<input id="fe_name"></label>
+ <button type="button" id="fe_imgb" class="feimg"><img id="fe_img" alt=""><span class="fet"><b>Imagem da franquia</b><small id="fe_imgs"></small></span><svg class="fch" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+ <div class="sub">Obras desta franquia</div>
+ <div id="fe_list" class="felist"></div>
+ <div class="row"><input id="fe_add" list="wl" placeholder="Adicionar uma obra à franquia…" autocomplete="off"><button type="button" id="fe_addb">Adicionar</button></div>
+ <small class="ch">Cada obra tem uma franquia principal. Ao incluir uma obra aqui, a franquia principal antiga dela vira “relacionada”. Tirar uma obra daqui não apaga nada.</small>
+ <div class="sub">Relacionados a esta franquia</div>
+ <div id="fe_rel" class="felist"></div>
+ <div class="row"><input id="fe_radd" list="wl" placeholder="Relacionar uma obra…" autocomplete="off"><button type="button" id="fe_raddb">Adicionar</button></div>
+ <small class="ch">Relacionados aparecem numa seção própria desta franquia, mas não fazem parte dela.</small>
+ <div class="btns"><button id="fe_cx" type="button">Cancelar</button><button class="pri" id="fe_ok" type="button">Salvar</button></div>
+</div></div>
+<div class="ov" id="um" hidden><div class="box">
+ <h3>Franquia</h3>
+ <small id="um_msg"></small>
+ <div id="um_list" style="display:flex;flex-direction:column;gap:6px"></div>
+ <div class="row"><input id="um_new" placeholder="Buscar ou criar franquia…" autocomplete="off"><button class="pri" id="um_add">Criar</button></div>
+ <small>Franquia = grupo de obras da mesma história ou universo (ex.: “Harry Potter” e “Animais Fantásticos”). As obras continuam separadas; a franquia só junta elas na tela.</small>
+ <div class="btns"><button id="um_none" class="danger" hidden>Tirar da franquia</button><span style="flex:1"></span><button id="um_cx">Cancelar</button></div>
+</div></div>
+<div class="ov" id="sug" hidden><div class="box" style="max-width:640px">
+ <h3>Completar dados</h3><small id="s_msg"></small><div id="s_list" style="display:flex;flex-direction:column;gap:10px"></div><small id="s_st" style="white-space:pre-line"></small>
+ <div class="btns"><button id="s_cx">Fechar</button><button id="s_col" hidden><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>Baixar a edição inteira</button><button class="pri" id="s_ok">Aplicar selecionados</button></div>
+</div></div>
+<div class="ov" id="am" hidden><div class="box">
+ <h3 id="am_h">Adicionar edições</h3>
+ <small id="am_m"></small>
+ <label>Título da obra<input id="am_name" list="wl" autocomplete="off"></label>
+ <label>Subtítulo da obra (opcional)<input id="am_sub" placeholder="ex.: Que chegue a você"></label>
+ <div class="fl"><span>Também conhecida como (opcional)</span><div class="chipsF tg" id="am_alt"></div><small class="ch">Outros nomes da obra, como o título original ou o de outro país. Ex.: “Samurai X” também é “Rurouni Kenshin”.</small></div>
+ <div class="fl"><span>Franquia principal</span><div class="chipsF" id="am_main"></div></div><div class="fl"><span>Relacionados</span><div class="chipsF" id="am_rel"></div></div>
+ <div class="btns"><button type="button" id="am_cx">Cancelar</button><button class="pri" type="button" id="am_ok">Adicionar</button></div>
+</div></div>
+<div class="ov" id="web" hidden><div class="box web">
+ <div class="wbh"><h3 id="w_h">Buscar na internet e adicionar</h3><small id="w_hint"></small></div>
+ <div class="wsb"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="si" aria-hidden="true"><path d="M21 21l-4.3-4.3"/><circle cx="11" cy="11" r="7"/></svg><input id="w_q" placeholder="Nome da obra ou link das capas" autocomplete="off"><button id="w_qx" class="wqx" type="button" hidden title="Limpar" aria-label="Limpar"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><select id="w_t" aria-label="Tipo"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select><button class="pri" id="w_go">Buscar</button></div>
+ <div class="wmid"><small id="w_msg"></small><progress id="w_pg" hidden></progress><div class="wbar"><button type="button" id="w_all" hidden>Selecionar todas</button><button type="button" id="w_manual"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>Cadastrar manualmente</button></div></div>
+ <div id="w_list"></div>
+ <small id="w_st"></small>
+ <div class="btns"><button type="button" id="w_back" hidden>← Voltar</button><button id="w_cx">Fechar</button><span style="flex:1"></span><button class="pri" id="w_add" type="button" hidden>Adicionar</button></div>
+</div></div>
+<div class="ov" id="col" hidden><div class="box wide">
+ <h3 id="col_h">Edição encontrada</h3>
+ <small id="col_m"></small>
+ <progress id="col_pg" hidden></progress>
+ <div id="col_form" hidden style="display:flex;flex-direction:column;gap:8px">
+  <div class="fg fib">
+   <label class="g8">Título da obra<input id="col_name" list="wl"></label><label class="g5">Edição<input id="col_ed" list="sl" placeholder="ex.: 1ª edição, Capa Branca"></label>
+   <label class="g3">Tipo<select id="col_type"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select></label>
+   <label class="g4">Autor(a)<input id="col_aut"></label>
+   <label class="g4">Editora<input id="col_pub"></label>
+   <label class="g2">Total<input id="col_tot" type="number" min="0"></label>
+   <label class="g5">Subtítulo da obra<input id="col_wsub" placeholder="ex.: Que chegue a você"></label>
+   <div class="g8 fl"><span>Também conhecida como</span><div class="chipsF tg" id="col_alt"></div></div>
+   <div class="g13 fg2" id="col_uniw"><div class="fl"><span>Franquia principal</span><div class="chipsF" id="b_main"></div></div><div class="fl"><span>Relacionados</span><div class="chipsF" id="b_rel"></div></div></div>
+  </div>
+  <small class="ch">Subtítulo e outros nomes são opcionais. Ex.: “Samurai X” também é “Rurouni Kenshin”; a busca da estante acha a obra por qualquer um.</small>
+  <div class="seg" id="col_own"><button type="button" data-v="0" class="on">Lista de desejos</button><button type="button" data-v="1">Já tenho</button></div>
+  <div class="row"><input id="col_bbm" placeholder="Capas melhores? Cole o link de uma página (BlogBBM, Comic Vine…)"><button id="col_bbmgo">Buscar</button></div>
+  <div class="row" id="col_bbmsel" hidden><select id="col_bbmset"></select><button id="col_bbmap">Usar estas capas</button></div>
+  <div id="col_list"></div>
+  <small id="col_sum"></small>
+ </div>
+ <div class="btns"><button id="col_back" hidden>← Voltar</button><button id="col_tg">Marcar / desmarcar todos</button><span style="flex:1"></span><button id="col_cx">Cancelar</button><button class="pri" id="col_ok" disabled>Adicionar à estante</button></div>
+</div></div>
+<div class="ov" id="dlg" hidden><div class="box dlg" role="dialog" aria-modal="true"><h3 id="dlg_t"></h3><p id="dlg_m"></p><input id="dlg_i" hidden><div class="btns"><button id="dlg_no">Cancelar</button><button class="pri" id="dlg_ok">OK</button></div></div></div>
+<div id="toast" role="status"></div>
+<div class="ov" id="iv" hidden><div class="box iv">
+ <button type="button" id="iv_prev" class="ivn" title="Volume anterior (←)"></button><button type="button" id="iv_next" class="ivn" title="Próximo volume (→)"></button>
+ <h3 id="iv_t" class="ivt"></h3>
+ <small id="iv_sub"></small>
+ <div class="ivimg" id="iv_box"><img id="iv_img" alt=""></div>
+ <div class="ivinfo" id="iv_info"></div>
+ <div class="seg" id="iv_own"><button type="button" data-v="1"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tenho</button><button type="button" data-v="0">Não tenho</button></div>
+ <div class="btns"><button type="button" id="iv_wish" hidden></button><button type="button" id="iv_ed"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>Editar</button><span style="flex:1"></span><button type="button" id="iv_x">Fechar</button></div>
+</div></div>
+<div class="ov" id="lb" hidden style="z-index:40;align-items:center;cursor:zoom-out"><img id="lbi" alt="" style="max-width:100%;max-height:92vh;border-radius:8px"></div>
+<script src="app.js"></script>
+</body></html>
