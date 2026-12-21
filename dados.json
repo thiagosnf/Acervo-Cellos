@@ -10,7 +10,7 @@
    "isbn": "",
    "owned": false,
    "cover": "capas/As-Aventuras-do-Caca-Feitico-06.webp",
-   "updated": 1796512466035,
+   "updated": 1797883651198,
    "subtitle": "O Sacrifício",
    "author": "Joseph Delaney",
    "publisher": "Bertrand Brasil",
@@ -26,7 +26,7 @@
    "isbn": "",
    "owned": false,
    "cover": "capas/As-Aventuras-do-Caca-Feitico-01.webp",
-   "updated": 1796512466035,
+   "updated": 1797883651198,
    "subtitle": "O Aprendiz",
    "author": "Joseph Delaney",
    "publisher": "Bertrand Brasil",
@@ -42,7 +42,7 @@
    "isbn": "",
    "owned": false,
    "cover": "capas/As-Aventuras-do-Caca-Feitico-07.webp",
-   "updated": 1796512466035,
+   "updated": 1797883651198,
    "subtitle": "O Pesadelo",
    "author": "Joseph Delaney",
    "publisher": "Bertrand Brasil",
@@ -58,7 +58,7 @@
    "isbn": "",
    "owned": false,
    "cover": "capas/As-Aventuras-do-Caca-Feitico-08.webp",
-   "updated": 1796512466035,
+   "updated": 1797883651198,
    "subtitle": "O Destino",
    "author": "Joseph Delaney",
    "publisher": "Bertrand Brasil",
@@ -74,7 +74,7 @@
    "isbn": "",
    "owned": false,
    "cover": "capas/As-Aventuras-do-Caca-Feitico-09.webp",
-   "updated": 1796512466035,
+   "updated": 1797883651198,
    "subtitle": "Eu sou Grimalkin",
    "author": "Joseph Delaney",
    "publisher": "Bertrand Brasil",
@@ -90,7 +90,7 @@
    "isbn": "",
    "owned": false,
    "cover": "capas/As-Aventuras-do-Caca-Feitico-10.webp",
-   "updated": 1796512466035,
+   "updated": 1797883651198,
    "subtitle": "O sangue",
    "author": "Joseph Delaney",
    "publisher": "Bertrand Brasil",
@@ -71559,7 +71559,7 @@
    "isbn": "",
    "owned": true,
    "cover": "capas/As-Aventuras-do-Caca-Feitico-03.webp",
-   "updated": 1796512466035,
+   "updated": 1797883651198,
    "author": "Joseph Delaney",
    "publisher": "Bertrand Brasil",
    "notes": "",
@@ -72106,7 +72106,7 @@
    "isbn": "",
    "owned": true,
    "cover": "capas/As-Aventuras-do-Caca-Feitico-02.webp",
-   "updated": 1796512466035,
+   "updated": 1797883651198,
    "author": "Joseph Delaney",
    "publisher": "Bertrand Brasil",
    "notes": "Autografado",
@@ -73715,7 +73715,7 @@
    "isbn": "",
    "owned": true,
    "cover": "capas/As-Aventuras-do-Caca-Feitico-04.webp",
-   "updated": 1796512466035,
+   "updated": 1797883651198,
    "author": "Joseph Delaney",
    "publisher": "Bertrand Brasil",
    "notes": "",
@@ -74569,7 +74569,7 @@
    "isbn": "",
    "owned": true,
    "cover": "capas/As-Aventuras-do-Caca-Feitico-05.webp",
-   "updated": 1796512466035,
+   "updated": 1797883651198,
    "author": "Joseph Delaney",
    "publisher": "Bertrand Brasil",
    "notes": "",
@@ -76587,6 +76587,134 @@
    "notes": "",
    "updated": 1797880945996,
    "file": "capas/Full-Metal-Panic-Sigma-Capas-Japonesas-19.webp"
+  },
+  {
+   "id": "mxxoxz47fy3n",
+   "title": "Blood – The Last Vampire",
+   "type": "Mangá",
+   "series": "Blood – The Last Vampire",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Blood-The-Last-Vampire-01.webp",
+   "subtitle": "",
+   "author": "Benkyo Tamaoki",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797882706780,
+   "file": "capas/Blood-The-Last-Vampire-01.webp"
+  },
+  {
+   "id": "mxxp6ccmtezb",
+   "title": "Tiger & Bunny Anthology",
+   "type": "Mangá",
+   "series": "Tiger & Bunny Anthology",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Tiger-Bunny-Anthology-01.webp",
+   "subtitle": "",
+   "author": "",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797883097137,
+   "file": "capas/Tiger-Bunny-Anthology-01.webp"
+  },
+  {
+   "id": "mxxp6ccmflro",
+   "title": "Tiger & Bunny Anthology",
+   "type": "Mangá",
+   "series": "Tiger & Bunny Anthology",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Tiger-Bunny-Anthology-02.webp",
+   "subtitle": "",
+   "author": "",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797883097137,
+   "file": "capas/Tiger-Bunny-Anthology-02.webp"
+  },
+  {
+   "id": "mxxp6ccm1vei",
+   "title": "Tiger & Bunny Anthology",
+   "type": "Mangá",
+   "series": "Tiger & Bunny Anthology",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Tiger-Bunny-Anthology-03.webp",
+   "subtitle": "",
+   "author": "",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797883097137,
+   "file": "capas/Tiger-Bunny-Anthology-03.webp"
+  },
+  {
+   "id": "mxxp6ccmfkof",
+   "title": "Tiger & Bunny Anthology",
+   "type": "Mangá",
+   "series": "Tiger & Bunny Anthology",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Tiger-Bunny-Anthology-04.webp",
+   "subtitle": "",
+   "author": "",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797883097137,
+   "file": "capas/Tiger-Bunny-Anthology-04.webp"
+  },
+  {
+   "id": "mxxpj1qo93s9",
+   "title": "As Aventuras do Caça-Feitiço",
+   "type": "Livro",
+   "series": "As Aventuras do Caça-Feitiço",
+   "volume": 11,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/As-Aventuras-do-Caca-Feitico-11.webp",
+   "updated": 1797883813402,
+   "subtitle": "O Conto de Slither",
+   "author": "Joseph Delaney",
+   "publisher": "Bertrand Brasil",
+   "notes": "",
+   "file": "capas/As-Aventuras-do-Caca-Feitico-11.webp"
+  },
+  {
+   "id": "mxxpm18q86oz",
+   "title": "As Aventuras do Caça-Feitiço",
+   "type": "Livro",
+   "series": "As Aventuras do Caça-Feitiço",
+   "volume": 12,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/As-Aventuras-do-Caca-Feitico-12.webp",
+   "updated": 1797883861707,
+   "subtitle": "Alice",
+   "author": "Joseph Delaney",
+   "publisher": "Bertrand Brasil",
+   "notes": "",
+   "file": "capas/As-Aventuras-do-Caca-Feitico-12.webp"
+  },
+  {
+   "id": "mxxpm5exnokb",
+   "title": "As Aventuras do Caça-Feitiço",
+   "type": "Livro",
+   "series": "As Aventuras do Caça-Feitiço",
+   "volume": 13,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/As-Aventuras-do-Caca-Feitico-13.webp",
+   "updated": 1797884006818,
+   "subtitle": "A Vingança",
+   "author": "Joseph Delaney",
+   "publisher": "Bertrand Brasil",
+   "notes": "",
+   "file": "capas/As-Aventuras-do-Caca-Feitico-13.webp"
   }
  ],
  "meta": {
@@ -76676,7 +76804,7 @@
    "ord": 1
   },
   "As Aventuras do Caça-Feitiço": {
-   "total": 10,
+   "total": 13,
    "titles": [
     "O Aprendiz",
     "A Maldição",
@@ -82134,6 +82262,37 @@
     "chk": 1797880945999
    },
    "total": 19
+  },
+  "Blood – The Last Vampire": {
+   "work": "Blood – The Last Vampire",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/blood/",
+    "label": "Capa Brasileira",
+    "chk": 1797882707610
+   }
+  },
+  "Tiger & Bunny Anthology": {
+   "work": "Tiger & Bunny Anthology",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 4,
+   "titles": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/tiger-bunny/anthology/",
+    "label": "Capas Brasileiras",
+    "chk": 1797883099611
+   }
   }
  },
  "works": {
@@ -83019,6 +83178,28 @@
    },
    "related": [
     "Full Metal Panic!"
+   ]
+  },
+  "Blood – The Last Vampire": {
+   "universes": [
+    "Blood – The Last Vampire"
+   ],
+   "orders": {
+    "Blood – The Last Vampire": 1
+   },
+   "related": [
+    "Blood"
+   ]
+  },
+  "Tiger & Bunny Anthology": {
+   "universes": [
+    "Tiger & Bunny Anthology"
+   ],
+   "orders": {
+    "Tiger & Bunny Anthology": 1
+   },
+   "related": [
+    "Tiger & Bunny"
    ]
   }
  },
