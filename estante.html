@@ -50,7 +50,7 @@
  <div class="fg fib">
   <label class="g8">Título (nome da obra)<input id="f_title" list="wl"></label><datalist id="wl"></datalist>
   <label class="g5">Subtítulo (opcional)<input id="f_sub"></label>
-  <label class="g5">Tipo<select id="f_type"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select></label>
+  <label class="g5">Tipo<select id="f_type"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Artbook</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select></label>
   <label class="g3">Volume<input id="f_vol" type="number" min="0"></label>
   <label class="g5">Total de volumes<input id="f_tot" type="number" min="0"></label>
   <label class="g5">Edição (opcional)<input id="f_ed" list="sl" placeholder="ex.: 1ª edição, Capa Branca"></label><datalist id="sl"></datalist>
@@ -106,7 +106,7 @@
    <label>Total de volumes<input id="c_tot" type="number" min="0"></label>
   </div>
   <div class="cr c3">
-   <label>Tipo<select id="c_type"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select></label>
+   <label>Tipo<select id="c_type"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Artbook</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select></label>
    <label>Autor(a)<input id="c_aut"></label>
    <label>Editora<input id="c_pub"></label>
   </div>
@@ -159,7 +159,7 @@
 </div></div>
 <div class="ov" id="web" hidden><div class="box web">
  <div class="wbh"><h3 id="w_h">Buscar na internet e adicionar</h3><small id="w_hint"></small></div>
- <div class="wsb"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="si" aria-hidden="true"><path d="M21 21l-4.3-4.3"/><circle cx="11" cy="11" r="7"/></svg><input id="w_q" placeholder="Nome da obra ou link das capas" autocomplete="off"><button id="w_qx" class="wqx" type="button" hidden title="Limpar" aria-label="Limpar"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><select id="w_t" aria-label="Tipo"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select><button class="pri" id="w_go">Buscar</button></div>
+ <div class="wsb"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="si" aria-hidden="true"><path d="M21 21l-4.3-4.3"/><circle cx="11" cy="11" r="7"/></svg><input id="w_q" placeholder="Nome da obra ou link das capas" autocomplete="off"><button id="w_qx" class="wqx" type="button" hidden title="Limpar" aria-label="Limpar"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><select id="w_t" aria-label="Tipo"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Artbook</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select><button class="pri" id="w_go">Buscar</button></div>
  <div class="wmid"><small id="w_msg"></small><progress id="w_pg" hidden></progress><div class="wbar"><button type="button" id="w_all" hidden>Selecionar todas</button><button type="button" id="w_manual"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>Cadastrar manualmente</button></div></div>
  <div id="w_list"></div>
  <small id="w_st"></small>
@@ -172,7 +172,7 @@
  <div id="col_form" hidden style="display:flex;flex-direction:column;gap:8px">
   <div class="fg fib">
    <label class="g8">Título da obra<input id="col_name" list="wl"></label><label class="g5">Edição<input id="col_ed" list="sl" placeholder="ex.: 1ª edição, Capa Branca"></label>
-   <label class="g3">Tipo<select id="col_type"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select></label>
+   <label class="g3">Tipo<select id="col_type"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Artbook</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select></label>
    <label class="g4">Autor(a)<input id="col_aut"></label>
    <label class="g4">Editora<input id="col_pub"></label>
    <label class="g2">Total<input id="col_tot" type="number" min="0"></label>

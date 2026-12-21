@@ -15,8 +15,8 @@
 }
 
 /* ---------- 2) CORES DOS GRÁFICOS DAS ESTATÍSTICAS, TEMA POR TEMA ----------
-   Cada tema tem 10 cores (use #rrggbb):
-     Tipos (Composição e Possuídos): livros, mangas, quadrinhos, revistas, catalogos, panfletos
+   Cada tema tem 11 cores (use #rrggbb):
+     Tipos (Composição e Possuídos): livros, mangas, quadrinhos, artbooks, revistas, catalogos, panfletos
      Coleções: completas (verde), andamento (amarelo), desejadas (vermelho)
      Visão geral: progresso (o anel de "possuído", na cor do tema)
    Receita usada nos tipos: "mangas" = cor de destaque do tema, "livros" = a cor oposta no círculo de cores,
@@ -28,7 +28,7 @@
 /* -------- temas claros -------- */
 /* Claro (padrão) */
 :root,[data-theme=light]{
-  --cor-livros:#bc7f07;  --cor-mangas:#3475c4;  --cor-quadrinhos:#9358ac;
+  --cor-livros:#bc7f07;  --cor-mangas:#3475c4;  --cor-quadrinhos:#9358ac;  --cor-artbooks:#2daf54;
   --cor-revistas:#b84c5a;  --cor-catalogos:#5e9739;  --cor-panfletos:#0e8585;
   --cor-completas:#089a47;  --cor-andamento:#e8b616;  --cor-desejadas:#d73431;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#2f75c8;   /* anel da Visão geral (cor do tema) */
@@ -36,7 +36,7 @@
 
 /* Cinna */
 [data-theme=cinna]{
-  --cor-livros:#cc9247;  --cor-mangas:#508dcc;  --cor-quadrinhos:#9f74bc;
+  --cor-livros:#cc9247;  --cor-mangas:#508dcc;  --cor-quadrinhos:#9f74bc;  --cor-artbooks:#49c365;
   --cor-revistas:#c46a78;  --cor-catalogos:#85ac5e;  --cor-panfletos:#119d98;
   --cor-completas:#1dad6c;  --cor-andamento:#e3c23b;  --cor-desejadas:#dd4d57;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#4c8dcf;   /* anel da Visão geral (cor do tema) */
@@ -44,7 +44,7 @@
 
 /* Sage */
 [data-theme=sage]{
-  --cor-livros:#b06eaa;  --cor-mangas:#58a46a;  --cor-quadrinhos:#129aac;
+  --cor-livros:#b06eaa;  --cor-mangas:#58a46a;  --cor-quadrinhos:#129aac;  --cor-artbooks:#89c24d;
   --cor-revistas:#6e85cf;  --cor-catalogos:#c66e60;  --cor-panfletos:#cbab51;
   --cor-completas:#3eab5e;  --cor-andamento:#e6c13b;  --cor-desejadas:#dd5233;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#54a567;   /* anel da Visão geral (cor do tema) */
@@ -52,7 +52,7 @@
 
 /* Ocean */
 [data-theme=ocean]{
-  --cor-livros:#c98348;  --cor-mangas:#3a92c7;  --cor-quadrinhos:#9379c5;
+  --cor-livros:#c98348;  --cor-mangas:#3a92c7;  --cor-quadrinhos:#9379c5;  --cor-artbooks:#41c646;
   --cor-revistas:#c06a88;  --cor-catalogos:#a0b25b;  --cor-panfletos:#03a08b;
   --cor-completas:#1dad6c;  --cor-andamento:#e3c23b;  --cor-desejadas:#dd4d57;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#3392ca;   /* anel da Visão geral (cor do tema) */
@@ -60,7 +60,7 @@
 
 /* Sunset */
 [data-theme=sunset]{
-  --cor-livros:#169aae;  --cor-mangas:#c66f5e;  --cor-quadrinhos:#caad52;
+  --cor-livros:#169aae;  --cor-mangas:#c66f5e;  --cor-quadrinhos:#caad52;  --cor-artbooks:#84c14e;
   --cor-revistas:#53a36b;  --cor-catalogos:#7184cf;  --cor-panfletos:#b16ea8;
   --cor-completas:#53a950;  --cor-andamento:#f2ba3b;  --cor-desejadas:#de4f45;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#c96d5b;   /* anel da Visão geral (cor do tema) */
@@ -68,7 +68,7 @@
 
 /* Lavender */
 [data-theme=lavender]{
-  --cor-livros:#b2b55a;  --cor-mangas:#897cc9;  --cor-quadrinhos:#bd6a92;
+  --cor-livros:#b2b55a;  --cor-mangas:#897cc9;  --cor-quadrinhos:#bd6a92;  --cor-artbooks:#56c248;
   --cor-revistas:#c87a4c;  --cor-catalogos:#26a080;  --cor-panfletos:#2795c1;
   --cor-completas:#1dad6c;  --cor-andamento:#f5b93d;  --cor-desejadas:#dd4d57;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#897bcd;   /* anel da Visão geral (cor do tema) */
@@ -76,7 +76,7 @@
 
 /* Mustard */
 [data-theme=mustard]{
-  --cor-livros:#6687cf;  --cor-mangas:#cda44e;  --cor-quadrinhos:#65a665;
+  --cor-livros:#6687cf;  --cor-mangas:#cda44e;  --cor-quadrinhos:#65a665;  --cor-artbooks:#9bc34c;
   --cor-revistas:#0b9ba7;  --cor-catalogos:#ab70b0;  --cor-panfletos:#c66c67;
   --cor-completas:#4ea954;  --cor-andamento:#edbd3a;  --cor-desejadas:#dd513a;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#cea447;   /* anel da Visão geral (cor do tema) */
@@ -84,7 +84,7 @@
 
 /* Teal */
 [data-theme=teal]{
-  --cor-livros:#c36a7c;  --cor-mangas:#159e95;  --cor-quadrinhos:#4b8ecb;
+  --cor-livros:#c36a7c;  --cor-mangas:#159e95;  --cor-quadrinhos:#4b8ecb;  --cor-artbooks:#49c260;
   --cor-revistas:#9d75be;  --cor-catalogos:#cb8e47;  --cor-panfletos:#8bae5d;
   --cor-completas:#32ac64;  --cor-andamento:#e3c23b;  --cor-desejadas:#dd5233;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#129e96;   /* anel da Visão geral (cor do tema) */
@@ -92,7 +92,7 @@
 
 /* Berry */
 [data-theme=berry]{
-  --cor-livros:#0a9f91;  --cor-mangas:#c26a81;  --cor-quadrinhos:#ca8947;
+  --cor-livros:#0a9f91;  --cor-mangas:#c26a81;  --cor-quadrinhos:#ca8947;  --cor-artbooks:#45c553;
   --cor-revistas:#95b05c;  --cor-catalogos:#4390c9;  --cor-panfletos:#9877c2;
   --cor-completas:#53a950;  --cor-andamento:#f5b93d;  --cor-desejadas:#de4e4b;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#c56881;   /* anel da Visão geral (cor do tema) */
@@ -100,7 +100,7 @@
 
 /* Sepia */
 [data-theme=sepia]{
-  --cor-livros:#3693c6;  --cor-mangas:#c98148;  --cor-quadrinhos:#a4b35b;
+  --cor-livros:#3693c6;  --cor-mangas:#c98148;  --cor-quadrinhos:#a4b35b;  --cor-artbooks:#44c445;
   --cor-revistas:#0da089;  --cor-catalogos:#9179c6;  --cor-panfletos:#c06a8a;
   --cor-completas:#53a950;  --cor-andamento:#f0bc3b;  --cor-desejadas:#dd5040;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#cb8043;   /* anel da Visão geral (cor do tema) */
@@ -109,7 +109,7 @@
 /* -------- temas escuros -------- */
 /* Escuro */
 [data-theme=dark]{
-  --cor-livros:#e09e33;  --cor-mangas:#5fa1f3;  --cor-quadrinhos:#bf82da;
+  --cor-livros:#e09e33;  --cor-mangas:#5fa1f3;  --cor-quadrinhos:#bf82da;  --cor-artbooks:#49df78;
   --cor-revistas:#e87782;  --cor-catalogos:#80bb5d;  --cor-panfletos:#05b5b5;
   --cor-completas:#3fc168;  --cor-andamento:#f7c747;  --cor-desejadas:#f75e54;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#5ba0f8;   /* anel da Visão geral (cor do tema) */
@@ -117,7 +117,7 @@
 
 /* Midnight */
 [data-theme=midnight]{
-  --cor-livros:#e87c2a;  --cor-mangas:#16a5de;  --cor-quadrinhos:#9d82f1;
+  --cor-livros:#e87c2a;  --cor-mangas:#16a5de;  --cor-quadrinhos:#9d82f1;  --cor-artbooks:#34e626;
   --cor-revistas:#e069a1;  --cor-catalogos:#aeb519;  --cor-panfletos:#07b291;
   --cor-completas:#18bb73;  --cor-andamento:#e9c944;  --cor-desejadas:#f05560;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#11a5de;   /* anel da Visão geral (cor do tema) */
@@ -125,7 +125,7 @@
 
 /* Forest */
 [data-theme=forest]{
-  --cor-livros:#cf6fc4;  --cor-mangas:#38b767;  --cor-quadrinhos:#14abc1;
+  --cor-livros:#cf6fc4;  --cor-mangas:#38b767;  --cor-quadrinhos:#14abc1;  --cor-artbooks:#80df3b;
   --cor-revistas:#768ffa;  --cor-catalogos:#eb6e57;  --cor-panfletos:#cfa91b;
   --cor-completas:#36bb62;  --cor-andamento:#ecc743;  --cor-desejadas:#ef5a39;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#2cb864;   /* anel da Visão geral (cor do tema) */
@@ -133,7 +133,7 @@
 
 /* Crimson */
 [data-theme=crimson]{
-  --cor-livros:#13abc1;  --cor-mangas:#eb6d59;  --cor-quadrinhos:#d0a91a;
+  --cor-livros:#13abc1;  --cor-mangas:#eb6d59;  --cor-quadrinhos:#d0a91a;  --cor-artbooks:#82df3b;
   --cor-revistas:#3ab766;  --cor-catalogos:#758ffa;  --cor-panfletos:#cf6fc5;
   --cor-completas:#54b851;  --cor-andamento:#f9c144;  --cor-desejadas:#f0574d;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#ee6a55;   /* anel da Visão geral (cor do tema) */
@@ -141,7 +141,7 @@
 
 /* Lagoon */
 [data-theme=lagoon]{
-  --cor-livros:#e56891;  --cor-mangas:#0eb09e;  --cor-quadrinhos:#06a1f1;
+  --cor-livros:#e56891;  --cor-mangas:#0eb09e;  --cor-quadrinhos:#06a1f1;  --cor-artbooks:#26e531;
   --cor-revistas:#ab7de9;  --cor-catalogos:#e5850d;  --cor-panfletos:#98b72f;
   --cor-completas:#28bb68;  --cor-andamento:#e9c944;  --cor-desejadas:#ef5a39;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#06b09e;   /* anel da Visão geral (cor do tema) */
@@ -149,7 +149,7 @@
 
 /* Orchid */
 [data-theme=orchid]{
-  --cor-livros:#11b389;  --cor-mangas:#dd6aaa;  --cor-quadrinhos:#e97835;
+  --cor-livros:#11b389;  --cor-mangas:#dd6aaa;  --cor-quadrinhos:#e97835;  --cor-artbooks:#3fe923;
   --cor-revistas:#b8b408;  --cor-catalogos:#0ea7d7;  --cor-panfletos:#9585f4;
   --cor-completas:#54b851;  --cor-andamento:#fcbf45;  --cor-desejadas:#f05656;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#e067aa;   /* anel da Visão geral (cor do tema) */
@@ -157,7 +157,7 @@
 
 /* Amber */
 [data-theme=amber]{
-  --cor-livros:#778ffa;  --cor-mangas:#cfa91b;  --cor-quadrinhos:#37b768;
+  --cor-livros:#778ffa;  --cor-mangas:#cfa91b;  --cor-quadrinhos:#37b768;  --cor-artbooks:#7fdf3b;
   --cor-revistas:#15abc1;  --cor-catalogos:#d06fc4;  --cor-panfletos:#eb6e57;
   --cor-completas:#4bb957;  --cor-andamento:#f3c443;  --cor-desejadas:#f0593f;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#cfa917;   /* anel da Visão geral (cor do tema) */
@@ -165,7 +165,7 @@
 
 /* Ember */
 [data-theme=ember]{
-  --cor-livros:#17a4e3;  --cor-mangas:#e77f21;  --cor-quadrinhos:#a7b622;
+  --cor-livros:#17a4e3;  --cor-mangas:#e77f21;  --cor-quadrinhos:#a7b622;  --cor-artbooks:#31e32b;
   --cor-revistas:#10b196;  --cor-catalogos:#a280ef;  --cor-panfletos:#e2699c;
   --cor-completas:#54b851;  --cor-andamento:#f7c243;  --cor-desejadas:#f05848;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#ea7d0e;   /* anel da Visão geral (cor do tema) */
@@ -173,7 +173,7 @@
 
 /* Royal */
 [data-theme=royal]{
-  --cor-livros:#acb61c;  --cor-mangas:#9e82f0;  --cor-quadrinhos:#e169a0;
+  --cor-livros:#acb61c;  --cor-mangas:#9e82f0;  --cor-quadrinhos:#e169a0;  --cor-artbooks:#35e527;
   --cor-revistas:#e77d28;  --cor-catalogos:#1cb192;  --cor-panfletos:#00a5e1;
   --cor-completas:#14bc74;  --cor-andamento:#fcbf45;  --cor-desejadas:#f05560;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#9f80f5;   /* anel da Visão geral (cor do tema) */
@@ -181,7 +181,7 @@
 
 /* Eva */
 [data-theme=eva]{
-  --cor-livros:#bc77dc;  --cor-mangas:#76b747;  --cor-quadrinhos:#07aead;
+  --cor-livros:#bc77dc;  --cor-mangas:#76b747;  --cor-quadrinhos:#07aead;  --cor-artbooks:#30e464;
   --cor-revistas:#4a9af8;  --cor-catalogos:#ea697a;  --cor-panfletos:#de9500;
   --cor-completas:#3dba5f;  --cor-andamento:#eec643;  --cor-desejadas:#ef5a39;   /* verde · amarelo · vermelho, no brilho certo para este tema */
   --cor-progresso:#73b840;   /* anel da Visão geral (cor do tema) */
@@ -869,7 +869,7 @@ aside>.mbadge{margin:0 var(--f3) var(--f2);width:calc(100% - 2*var(--f3));flex:n
 :root,[data-theme=light]{--kb1:#2f6fd0;--kb2:#d6404a;--kb3:#e0a100;--kb4:#2c9a63;--kb5:#7c52d9;--kb6:#e8801c}
 [data-theme=dark]{--kb1:#6aa5ff;--kb2:#ff6b72;--kb3:#ffc933;--kb4:#4fd093;--kb5:#b08cff;--kb6:#ff9f4a}
 /* cores dos gráficos: os valores ficam no PAINEL DE AJUSTES, no topo deste arquivo (--cor-livros etc.) */
-.stt{--k1:var(--cor-livros);--k2:var(--cor-mangas);--k3:var(--cor-quadrinhos);--k4:var(--cor-revistas);--k5:var(--cor-catalogos);--k6:var(--cor-panfletos);
+.stt{--k1:var(--cor-livros);--k2:var(--cor-mangas);--k3:var(--cor-quadrinhos);--k4:var(--cor-artbooks);--k5:var(--cor-revistas);--k6:var(--cor-catalogos);--k7:var(--cor-panfletos);
  --ks1:var(--cor-completas);--ks2:var(--cor-andamento);--ks3:var(--cor-desejadas)}
 .stt .ringw{--ks1:var(--cor-progresso)}   /* o anel da Visão geral usa a cor do tema, não o verde das Coleções */
 /* ================= abas de baixo (celular): Menu, Início, Buscar; a atual ganha cor e barrinha ================= */
@@ -1013,7 +1013,7 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
  .vbar{flex-wrap:nowrap;align-items:flex-end;gap:var(--f2)}
  .vbar label{flex:1 1 0;min-width:0;flex-direction:column;align-items:stretch;gap:var(--f1)}
  .vbar select{width:100%;height:40px;text-overflow:ellipsis}
- .vbar label:first-child{flex-grow:1.8}
+ .vbar label:first-child{flex-grow:var(--phi)}
  .vbar select{padding-left:10px;padding-right:4px}
  .vbar .vtog{--pad:2.5px;margin-left:0;height:40px}
 }
@@ -1056,13 +1056,8 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
  .mrow .addb::after{content:none}
 }
 
-/* ---------- celular muito estreito (até 360 px): a barra Ordenar/Exibir quebra em duas linhas ---------- */
+/* ---------- celular: botão lista/grade dos filtros da lista de desejos no canto direito ---------- */
 @media (max-width:899px){ .wtool .vtog{margin-left:auto} }
-@media (max-width:360px){
- .vbar{flex-wrap:wrap}
- .vbar label{flex:1 1 calc(50% - 4px)}
- .vbar .vtog{margin-left:auto}
-}
 
 /* ---------- celular deitado (pouca altura): topo e barra de abas mais baixos ---------- */
 @media (max-width:899px) and (max-height:480px){
@@ -1080,3 +1075,14 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
 .gmh{margin:2px 0 0;padding:0 var(--f3);font-size:12px;line-height:1.4;color:var(--mut)}
 #gear.pend .sbl::after{content:'';display:inline-block;width:8px;height:8px;margin-left:8px;border-radius:50%;background:#e5384f;vertical-align:middle}
 @media(min-width:900px){:root[data-sb=min] #gear.pend{position:relative}:root[data-sb=min] #gear.pend::after{content:'';position:absolute;top:6px;right:8px;width:9px;height:9px;border-radius:50%;background:#e5384f;box-shadow:0 0 0 2px var(--side)}}
+
+/* ---------- celular: contagem e botão lista/grade na mesma linha (medidas na proporção áurea) ---------- */
+@media(max-width:899px){
+ #info{display:flex;align-items:center;gap:var(--f3);min-height:var(--f5);margin:var(--f3) 0 var(--f2)}
+ #info:empty{display:none}
+ #info .vtog{margin-left:auto;height:var(--f5)}
+ #info .vtog button{width:var(--f5);height:calc(var(--f5) - 6px)}
+ /* tampa a fresta que aparece embaixo das abas enquanto a barra do navegador se recolhe */
+ #tabs::after{content:'';position:absolute;left:0;right:0;top:100%;height:var(--f7);background:var(--side)}
+ :root.kb #tabs{display:none}
+}

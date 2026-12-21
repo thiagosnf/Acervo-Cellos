@@ -1,6 +1,6 @@
 # Acervo Cellos
 
-Estante pessoal de livros, mangás, quadrinhos, revistas e catálogos. Funciona de dois jeitos:
+Estante pessoal de livros, mangás, quadrinhos, artbooks, revistas e catálogos. Funciona de dois jeitos:
 
 - **Site publicado (sem servidor)** – abre no navegador, no computador ou no celular, lendo o `dados.json` e a pasta `capas/`.
 - **Manutenção (com servidor)** – `servidor.py` no seu computador, para adicionar/editar itens e gravar `dados.json` e `capas/`.

@@ -73969,9 +73969,9 @@
    "series": "Saga Lux",
    "volume": 1,
    "isbn": "",
-   "owned": true,
+   "owned": false,
    "cover": "capas/Saga-Lux-01.webp",
-   "updated": 1796192275806,
+   "updated": 1797893465144,
    "subtitle": "Obsidiana",
    "author": "Jennifer L. Armentrout",
    "publisher": "Valentina",
@@ -76744,6 +76744,22 @@
    "publisher": "Panini",
    "notes": "JBC",
    "file": "capas/Eden-04.webp"
+  },
+  {
+   "id": "mxxvf5lpqc9t",
+   "title": "Saga Lux",
+   "type": "Catálogo",
+   "series": "Saga Lux · Amostra",
+   "volume": 1,
+   "isbn": "",
+   "owned": true,
+   "cover": "capas/Saga-Lux-Amostra-01.webp",
+   "updated": 1797893586205,
+   "subtitle": "Obsidiana",
+   "author": "Jennifer L. Armentrout",
+   "publisher": "Valentina",
+   "notes": "",
+   "file": "capas/Saga-Lux-Amostra-01.webp"
   }
  ],
  "meta": {
@@ -82342,6 +82358,12 @@
    "work": "Blood+ Yakou Joushi",
    "edition": "Panini",
    "ord": 1
+  },
+  "Saga Lux · Amostra": {
+   "work": "Saga Lux",
+   "edition": "Amostra",
+   "ord": 2,
+   "total": 1
   }
  },
  "works": {

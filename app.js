@@ -89,7 +89,7 @@ function marcar(...refs){const now=Date.now();let ch=false;
  if(!ch)return;const ks=Object.keys(TCH);if(ks.length>600){ks.sort((a,b)=>TCH[b]-TCH[a]).slice(500).forEach(k=>delete TCH[k])}
  ls.set('estante.touch',JSON.stringify(TCH))}
 const modOf=(its,...refs)=>Math.max(0,...its.map(i=>Math.max(i.updated||0,TCH['i:'+i.id]||0)),...refs.map(r=>TCH[r]||0));
-const TYPES=[['Todos','Todos'],['Livros','Livro'],['Mangás','Mangá'],['Quadrinhos','Quadrinho'],['Revistas','Revista'],['Catálogos','Catálogo'],['Panfletos','Panfleto']];let ownF=ls.get('estante.own')||'todos';let sortBy='az';{const v=ls.get('estante.sort');if(['az','tipo','mod'].includes(v))sortBy=v}
+const TYPES=[['Todos','Todos'],['Livros','Livro'],['Mangás','Mangá'],['Quadrinhos','Quadrinho'],['Artbooks','Artbook'],['Revistas','Revista'],['Catálogos','Catálogo'],['Panfletos','Panfleto']];let ownF=ls.get('estante.own')||'todos';let sortBy='az';{const v=ls.get('estante.sort');if(['az','tipo','mod'].includes(v))sortBy=v}
 
 /* ---------- lembrar onde você estava (F5 / reabrir) ---------- */
 const parseHash=()=>{const h=new URLSearchParams(location.hash.slice(1));return{c:h.get('c')||'',f:h.get('f')||'',t:h.get('t')||'',q:h.get('q')||'',m:h.get('m')||''}};
@@ -459,7 +459,7 @@ function buildStats(){
  +'<div class="stt-grid">'
  +'<section class="sc" data-k="geral" data-t="geral"><h3>Visão geral</h3><div class="geral"><div class="ringw">'+svg(1,'ks').replace('class="sgm"','class="sgm" data-ring')+'<div class="cc"><b><span data-n="pct">0</span>%</b><small>possuído</small></div></div>'
  +'<div class="kpis"><div><b data-n="own">0</b><span>possuídos</span></div><div><b data-n="falta">0</b><span>faltam</span></div><div><b data-n="tot">0</b><span>itens na estante</span></div><div><b data-n="wish">0</b><span>na lista de desejos</span></div><div><b data-n="comp">0</b><span>coleções completas</span></div><div><b data-n="cols">0</b><span>coleções ao todo</span></div></div></div></section>'
- +'<section class="sc" data-k="tipos" data-t="tipos"><h3>Composição</h3><div class="dnw"><div class="dnc">'+svg(6)+'<div class="cc"><b data-n="own2">0</b><small>itens</small></div></div>'+leg('tipos',tn)+'</div></section>'
+ +'<section class="sc" data-k="tipos" data-t="tipos"><h3>Composição</h3><div class="dnw"><div class="dnc">'+svg(7)+'<div class="cc"><b data-n="own2">0</b><small>itens</small></div></div>'+leg('tipos',tn)+'</div></section>'
  +'<section class="sc" data-k="comp" data-t="tipos"><h3>Possuídos</h3><div class="bars" data-bars="comp">'+tn.map((n,i)=>'<div class="bar"><span>'+n+'</span><div class="tk"><i style="--c:var(--k'+(i+1)+')"></i></div><span class="vl">0</span></div>').join('')+'</div></section>'
  +'<section class="sc" data-k="colec" data-t="colecoes"><h3>Coleções</h3><div class="dnw"><div class="dnc">'+svg(3,'ks')+'<div class="cc"><b data-n="cols2">0</b><small>coleções</small></div></div>'+leg('colec',['Completas','Em andamento','Só desejadas'],'ks')+'</div></section>'
   +'<section class="sc" data-k="desej" data-t="desejos"><h3>Lista de desejos</h3><div class="bars" data-bars="wish">'+tn.map((n,i)=>'<div class="bar"><span>'+n+'</span><div class="tk"><i style="--c:var(--k'+(i+1)+')"></i></div><span class="vl">0</span></div>').join('')+'</div></section>'
@@ -567,7 +567,7 @@ function _render(){
    d.onclick=tg;d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tg()}};g.append(d)}
   if(byT&&fold.has(c.ty))return;const el=vmode==='lista'?rowFromCard(c):c.el;wireDnd(el,c.ref);g.append(el)});
  {const nOwn=items.filter(i=>shown(i)&&isF(i)).length,txt=t?list.length+(list.length===1?' resultado':' resultados'):nOwn+(nOwn===1?' item':' itens');
-  if(q){const bk=mk('button',0,'← Voltar');bk.onclick=goBack;info.append(bk,mk('span',0,txt))}else info.textContent=txt;{const vb=$('#vbar');vb.querySelector('.vtog')?.remove();vb.append(viewToggle(()=>render()))}}
+  if(q){const bk=mk('button',0,'← Voltar');bk.onclick=goBack;info.append(bk,mk('span',0,txt))}else info.textContent=txt;{const vb=$('#vbar');vb.querySelector('.vtog')?.remove();(matchMedia('(max-width:899px)').matches?info:vb).append(viewToggle(()=>render()))}}
  if(!cards.length){const sc=t&&filter!=='Todos'&&items.length,e=mk('div','empty',items.length?(sc?'Nada encontrado em '+(TYPES.find(x=>x[1]===filter)?.[0]||filter)+'.':'Nada encontrado.'):'Sua estante está vazia. Toque em + Adicionar.');g.append(e);
   if(sc){const bt=mk('button','pri','Buscar em todas as categorias');bt.type='button';bt.style.marginTop='12px';bt.onclick=()=>{filter='Todos';[...$('#chips').children].forEach(c=>c.classList.toggle('on',c.dataset.l==='Todos'));render()};e.append(document.createElement('br'),bt)}}
 }
@@ -579,6 +579,7 @@ const CHIP_IC={Todos:ic('<path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8
  Livros:ic('<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/>'),
  'Mangás':ic('<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>'),
  Quadrinhos:ic('<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>'),
+ Artbooks:ic('<circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.65-.75 1.65-1.69 0-.44-.18-.83-.44-1.12a1.64 1.64 0 0 1 1.67-2.75h2c3.05 0 5.55-2.5 5.55-5.56C22 6 17.5 2 12 2z"/>'),
  Revistas:ic('<path d="M15 18h-5"/><path d="M18 14h-8"/><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"/><rect width="8" height="4" x="10" y="6" rx="1"/>'),
  'Catálogos':ic('<path d="M10 2v8l3-3 3 3V2"/><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/>'),
  Panfletos:ic('<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/>')};
@@ -2028,3 +2029,12 @@ setSb(document.documentElement.dataset.sb==='min');
 /* texto da busca do topo: curto no celular e específico na lista de desejos */
 function qPh(){const i=$('#q');if(!i)return;i.placeholder=wish?'Buscar na lista de desejos…':matchMedia('(max-width:899px)').matches?'Buscar título, autor, ISBN…':'Busque por título, edição, autor, editora, ISBN…'}
 matchMedia('(max-width:899px)').addEventListener('change',qPh);qPh();
+/* passou de celular para computador (ou o contrário): redesenha para o botão lista/grade mudar de lugar */
+matchMedia('(max-width:899px)').addEventListener('change',()=>render());
+/* teclado aberto no celular: esconde a barra de abas, que alguns navegadores deixam solta no meio da tela */
+{const vv=window.visualViewport;if(vv){let full=0,larg=0;
+ const teclado=()=>{const h=vv.height*vv.scale,a=document.activeElement;
+  if(vv.width*vv.scale<larg-1||vv.width*vv.scale>larg+1){larg=vv.width*vv.scale;full=0}   /* girou o aparelho: mede de novo */
+  full=Math.max(full,h,a&&a.matches('input,textarea')?0:innerHeight);
+  document.documentElement.classList.toggle('kb',!!a&&a.matches('input:not([type=checkbox]):not([type=range]):not([type=file]),textarea')&&full-h>144)};
+ vv.addEventListener('resize',teclado);addEventListener('focusin',teclado);addEventListener('focusout',()=>setTimeout(teclado,0));teclado()}}
