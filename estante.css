@@ -317,7 +317,7 @@ label input,label select{color:var(--fg)}
  #chipsM .chips{flex-direction:row;gap:8px;overflow-x:auto;padding:4px 12px 8px;scrollbar-width:none}#chipsM .chips::-webkit-scrollbar{display:none}
  #chipsM .chips button{flex:0 0 auto;border-radius:99px;padding:7px 14px;background:var(--card);border:1px solid var(--line);gap:6px}
  #chipsM .chips button.on{background:var(--ac);border-color:var(--ac);color:var(--acfg)}#chipsM .chips button.on .n{color:var(--acfg);opacity:.85}
- main{padding:0 var(--f3) 100px}
+ main{padding:0 var(--f3) var(--f5)}
  .grid{gap:var(--f4) var(--f3)}.cap{font-size:12px;margin-top:var(--f1)}
  #tabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--side);border-top:1px solid var(--line);padding:6px 10px calc(6px + env(safe-area-inset-bottom));justify-content:space-around;align-items:center}
  #tabs button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;color:var(--mut);padding:4px 16px;min-height:0}
@@ -1060,7 +1060,7 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
 @media (max-width:899px){ .wtool .vtog{margin-left:auto} }
 
 /* ---------- celular deitado (pouca altura): topo e barra de abas mais baixos ---------- */
-@media (max-width:899px) and (max-height:480px){
+@media (max-width:899px) and (max-height:480px) and (orientation:landscape){
  .content>.mbrand{padding:6px var(--f3) 0}
  .mbrand .logo{width:34px}
  .top{padding-top:6px;padding-bottom:6px}
@@ -1083,7 +1083,17 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
  #info .vtog{margin-left:auto;height:var(--f5)}
  #info .vtog button{width:var(--f5);height:calc(var(--f5) - 6px)}
  /* tampa a fresta que aparece embaixo das abas enquanto a barra do navegador se recolhe */
- #tabs{transform:translateZ(0);backface-visibility:hidden}   /* camada própria: menos piscadas durante a rolagem */
- #tabs::after{content:'';position:absolute;left:0;right:0;top:100%;height:var(--f7);background:var(--side)}
- :root.kb #tabs{display:none}
+}
+
+/* ações da obra/franquia: ficam no alto da página e não acompanham a rolagem */
+#acts{display:flex;flex-wrap:wrap;align-items:center;gap:var(--f3);margin-bottom:var(--f4)}
+#acts:empty{display:none}
+
+/* ---------- celular: a página não rola; só o conteúdo. A barra de abas fica fora da rolagem ---------- */
+@media(max-width:899px){
+ html,body{height:100%;overflow:hidden}
+ body{display:flex;flex-direction:column}
+ .app{flex:1 1 0;min-height:0}
+ .content{height:100%;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+ #tabs{position:relative;flex:none}
 }
