@@ -1083,6 +1083,7 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
  #info .vtog{margin-left:auto;height:var(--f5)}
  #info .vtog button{width:var(--f5);height:calc(var(--f5) - 6px)}
  /* tampa a fresta que aparece embaixo das abas enquanto a barra do navegador se recolhe */
+ #tabs{transform:translateZ(0);backface-visibility:hidden}   /* camada própria: menos piscadas durante a rolagem */
  #tabs::after{content:'';position:absolute;left:0;right:0;top:100%;height:var(--f7);background:var(--side)}
  :root.kb #tabs{display:none}
 }

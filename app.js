@@ -110,15 +110,17 @@ function saveView(){if(!viewReady)return;const p=[];
  const h=p.length?'#'+p.join('&'):'',k=viewKey();
  /* trocar de obra, franquia, tipo, lista de desejos ou começar uma busca cria uma entrada nova no histórico; só ajustar o texto da busca apenas substitui a atual */
  if(location.hash!==h)try{const cur=history.state||{};
-  if(lastKey!==null&&k!==lastKey){history.replaceState({...cur,y:scrollY},'');history.pushState({n:(cur.n||0)+1},'',location.pathname+location.search+h)}
+  if(lastKey!==null&&k!==lastKey){history.replaceState({...cur,y:antesY},'');history.pushState({n:(cur.n||0)+1},'',location.pathname+location.search+h)}
   else history.replaceState(cur,'',location.pathname+location.search+h)}catch(e){warn('endereço da página',e)}
  lastKey=k}
-let lastKey=null;
+let lastKey=null,antesY=0;   /* rolagem de antes de redesenhar: depois a página pode estar mais curta */
 const viewKey=()=>[openWork||'',openUni||'',filter,wish?1:0,bank?1:0,stats?1:0,q?1:0].join('|');
 /* voltar: usa o histórico (igual ao botão lateral do mouse); se não houver para onde voltar, limpa a busca/fecha a página */
 const canBack=()=>!!(history.state&&history.state.n>0);
 function goBack(){q='';$('#q').value='';$('#qx').hidden=true;if(canBack()){history.back();return}openWork=null;openUni=null;q='';$('#q').value='';render();scrollTo(0,0)}
 addEventListener('popstate',e=>{if(!viewReady)return;
+ if(ivSkip){ivSkip=false;return}
+ if(!$('#iv').hidden){$('#iv').hidden=true;$('#lb').hidden=true;ivIt=null;return}
  wish=false;bank=false;stats=false;openWork=null;openUni=null;openEd=null;filter='Todos';q='';$('#q').value='';
  applyView(parseHash());render();scrollTo(0,(e.state&&e.state.y)||0)});
 const restoreY=()=>{if(wantY!=null)scrollTo(0,wantY)};
@@ -436,7 +438,7 @@ let openEd=null;
 
 let fold=new Set();try{fold=new Set(JSON.parse(ls.get('estante.fold')||'[]'))}catch(e){warn('grupos recolhidos',e)}
 let lastVK='';
-function render(){RM=new Map();try{_render()}finally{RM=null;HB=false}
+function render(){antesY=scrollY;RM=new Map();try{_render()}finally{RM=null;HB=false}
  {const vk=viewKey()+'|'+vmode,mn=document.querySelector('main');if(vk!==lastVK){lastVK=vk;const g=$('#grid');[...g.children].slice(0,24).forEach((e,i)=>e.style.setProperty('--i',i));mn.classList.remove('enter');void mn.offsetWidth;mn.classList.add('enter')}}const i=$('#info');i.classList.toggle('stk',!!i.querySelector('button'));document.documentElement.style.setProperty('--th',($('.top')?.offsetHeight||0)+'px');saveView()}
 addEventListener('resize',()=>document.documentElement.style.setProperty('--th',($('.top')?.offsetHeight||0)+'px'));
 /* ---------- Estatísticas: abre ao tocar no cartão do resumo; os gráficos acompanham as mudanças em tempo real ---------- */
@@ -1578,8 +1580,12 @@ function ivDraw(){const it=ivIt;if(!it)return;const w=workOf(it);
  const sb=ivSibs(it),k=sb.findIndex(i=>i.id===it.id),pv=sb[k-1],nx=sb[k+1],P=$('#iv_prev'),N=$('#iv_next');
  P.hidden=N.hidden=sb.length<2;P.disabled=!pv;N.disabled=!nx;
  P.innerHTML=CH.l+'<span class="vt">'+(pv?'Vol. '+pv.volume:'')+'</span>';N.innerHTML='<span class="vt">'+(nx?'Vol. '+nx.volume:'')+'</span>'+CH.r;viewWish(it)}
-function openView(it){marcar('i:'+it.id,it.series&&'e:'+it.series,it.series&&'w:'+workOf(it));ivIt=it;ivDraw();$('#iv').hidden=false}
-function closeIv(){$('#iv').hidden=true;ivIt=null}
+function openView(it){marcar('i:'+it.id,it.series&&'e:'+it.series,it.series&&'w:'+workOf(it));ivIt=it;ivDraw();$('#iv').hidden=false;
+ /* o item aberto ganha a própria entrada no histórico: o “voltar” do celular fecha o item e a lista fica onde estava */
+ try{const s=history.state||{};if(!s.iv)history.pushState({...s,n:(s.n||0)+1,iv:1},'')}catch(e){warn('histórico do item',e)}}
+let ivSkip=false;
+if(history.state&&history.state.iv)history.replaceState({...history.state,iv:0,n:Math.max(0,(history.state.n||1)-1)},'');   /* recarregou com o item aberto */
+function closeIv(){if($('#iv').hidden)return;$('#iv').hidden=true;ivIt=null;if(history.state&&history.state.iv){ivSkip=true;history.back()}}
 function ivGo(d){const sb=ivSibs(ivIt),n=sb[sb.findIndex(i=>i.id===ivIt.id)+d];if(n){ivIt=n;ivDraw()}}
 async function ivSetOwn(v){const it=ivIt;if(!it||!!it.owned===v)return;it.owned=v;if(v)unbankFor(it);it.updated=Date.now();it.local=!srv&&!dir;
  try{await tx('items','readwrite',s=>s.put(it))}catch(e){warn('salvar tenho/não tenho',e);ui.alert('Não consegui salvar a mudança no navegador: '+e.message)}
