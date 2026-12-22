@@ -1097,3 +1097,14 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
  .content{height:100%;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
  #tabs{position:relative;flex:none}
 }
+
+/* celular: no cabeçalho da edição, o nome fica com a linha inteira e “Lista de desejos” desce para a de baixo */
+@media(max-width:899px){
+ .eh{flex-wrap:wrap;row-gap:var(--f3);padding:var(--f4) var(--f3) var(--f4) var(--f4)}
+ .eh .addw{order:1;flex:1 0 100%;justify-content:center}
+}
+
+/* celular: sem animação de entrada. Ao trocar de aba ou buscar, o conteúdo sumia e reaparecia, e parecia uma piscada */
+@media(max-width:899px){
+ main.enter #ptitle,main.enter #info,main.enter #vbar,main.enter #grid>.card,main.enter #grid>.mrow,main.enter .stt-grid>.sc{animation:none}
+}
