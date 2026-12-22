@@ -57,7 +57,7 @@ let toastT;function toast(m,ms=3200,act){const t=$('#toast');t.textContent=m;
 const rolo=()=>matchMedia('(max-width:899px)').matches?document.querySelector('.content'):document.scrollingElement;
 const posY=()=>rolo().scrollTop,irY=y=>rolo().scrollTo(0,y);
 let wish=false,bank=false,stats=false,srch=false,openUni=null,dirty=false,fready=false,tm=null,chain=Promise.resolve();
-let db,items=[],meta={},works={},franq={},filter='Todos',q='',openWork=null,editing=null,pending=null;
+let db,items=[],meta={},works={},franq={},filter='Todos',btype='Todos',q='',openWork=null,editing=null,pending=null;
 /* ---------- formato do arquivo de dados ---------- */
 /* SCHEMA 3 = uma franquia principal por obra (universes tem no máximo 1) + works[obra].related / item.related (atalhos, nunca criam franquia). */
 /* SCHEMA 2 = Obra > Edição > Volume, com uma obra em várias franquias (works[obra].universes + .orders). SCHEMA 1 (uma franquia só) é convertido ao carregar. Arquivos sem "versao" são antigos (passam pela migração ao carregar). */
@@ -177,7 +177,7 @@ const edName=k=>edOf(k).edition||DEFED;
 const edFull=k=>{const w=workKey(k),l=edName(k);return w+(l!==DEFED?' · '+l:'')};
 const workOf=i=>i.series?workKey(i.series):i.title;
 /* durante um render os dados não mudam: guarda os resultados caros (evita refazer a mesma varredura para cada obra) */
-const BANCO='Banco de obras';
+const BANCO='Biblioteca';   /* seção do modo manutenção com o que não é meu nem está na lista de desejos */
 /* “1 de 13 adquiridos” (sem primeira pessoa; singular quando o total é 1) */
 const acq=(n,t)=>n+(t?' de '+t:'')+((t||n)===1?' adquirido':' adquiridos');
 /* modo manutenção: tudo aparece em todas as abas (inclusive o que está só no Banco), como era antes do Banco existir */
@@ -356,11 +356,11 @@ addEventListener('scroll',closePop,{passive:true,capture:true});
 function seriesSection(parent,k,grip,newEd){
  const its=items.filter(i=>i.series===k),tot=seriesTotal(k),own=its.filter(i=>i.owned).length,dupN=new Set(its.filter((i,x)=>i.volume!=null&&its.findIndex(y=>y.volume===i.volume)!==x).map(i=>i.volume)).size;
  const sec=mk('section','sec'),eh=mk('div','eh'),t=mk('div','t'),bk=bankEd(k),R={kind:'ed',k,title:edLabel(k)},
-  bkItems=bk?[['Adicionar à lista de desejos',()=>toWish(R)],'-']:(own===0?[['Mover para o '+BANCO,()=>toBank(R)],'-']:[]);
+  bkItems=bk?[['Adicionar à lista de desejos',()=>toWish(R)],'-']:(own===0?[['Mover para a '+BANCO,()=>toBank(R)],'-']:[]);
  t.append(mk('b',0,edName(k)),mk('small',0,(bk?'Listado · ':'')+acq(own,tot)+(dupN?' · '+dupN+' volume(s) duplicado(s)':'')));
  const mn=mk('button','mn');mn.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>';mn.title='Opções da edição';mn.setAttribute('aria-label','Opções da edição');
  mn.onclick=()=>popMenu(mn,[['Editar edição',()=>openColl(k)],'-',...bkItems,['Marcar todos como “tenho”',()=>setAllOwned(k,true)],['Desmarcar todos',()=>setAllOwned(k,false)],'-',['Excluir edição',()=>delSeries(k),1]]);
- if(grip)eh.append(gripEl());eh.append(t);if(newEd){const ne=ib(IC.plus,'Nova edição','newed');ne.title='Cadastrar outra edição de “'+newEd+'”';ne.onclick=()=>openColl(null,newEd);eh.append(ne)}if(bk||own===0){const ab=ib(bk?IC.heart:IC.heartOn,bk?'Lista de desejos':'Na lista de desejos',bk?'addw':'addw on');ab.title=bk?'Adicionar à lista de desejos':'Está na lista de desejos — toque para tirar (volta para o '+BANCO+')';ab.onclick=()=>bk?toWish(R):toBank(R);eh.append(ab)}eh.append(mn);sec.dataset.k=k;
+ if(grip)eh.append(gripEl());eh.append(t);if(newEd){const ne=ib(IC.plus,'Nova edição','newed');ne.title='Cadastrar outra edição de “'+newEd+'”';ne.onclick=()=>openColl(null,newEd);eh.append(ne)}if(bk||own===0){const ab=ib(bk?IC.heart:IC.heartOn,bk?'Lista de desejos':'Na lista de desejos',bk?'addw':'addw on');ab.title=bk?'Adicionar à lista de desejos':'Está na lista de desejos — toque para tirar (volta para a '+BANCO+')';ab.onclick=()=>bk?toWish(R):toBank(R);eh.append(ab)}eh.append(mn);sec.dataset.k=k;
  const g=mk('div','grid');
  for(let v=1;v<=tot;v++){
   const all=its.filter(i=>i.volume===v);
@@ -518,18 +518,20 @@ function drawerExtras(){
  dn.innerHTML='';[...$('#chips').children].forEach(b=>{if(b.hidden)return;const r=mk('button','dn'+(b.classList.contains('on')?' on':'')),cl=b.querySelector('span:first-child');
   r.innerHTML='<span class="cl">'+(cl?cl.innerHTML:'')+'</span><span class="n">'+(b.querySelector('.n')?.textContent||'')+'</span>';r.onclick=()=>{drawer(false);b.click()};dn.append(r)});}
 function _render(){
- HB=!q&&!bank&&!maint;if(!stats)sttShown=false;
+ if(!maint)bank=false;HB=!q&&!bank;if(!stats)sttShown=false;
  const sp=srch&&matchMedia('(max-width:899px)').matches;
- const ownW=new Set(items.filter(i=>i.series&&i.owned).map(workOf)),shown=i=>{if(!maint&&bankItem(i))return false;const h=i.series?ownW.has(workOf(i)):!!i.owned;return ownF==='todos'||(ownF==='tenho'?h:!h)};
+ const ownW=new Set(items.filter(i=>i.series&&i.owned).map(workOf)),shown=i=>{const h=i.series?ownW.has(workOf(i)):!!i.owned;
+  /* Biblioteca: tudo (o “Exibir” filtra). Estante (“Todos” e as abas): só o que tenho e o que é da mesma coleção */
+  if(bank)return ownF==='todos'||(ownF==='tenho'?h:!h);return h&&!bankItem(i)};
  if(HB&&openWork&&!workKnown(openWork))HB=false;if(openWork&&!workKnown(openWork))openWork=null;
  if(openEd&&(!openWork||!edsOf(openWork).includes(openEd)))openEd=null;
  if(openUni&&uniCount(openUni)<2)openUni=null;
  const g=$('#grid'),info=$('#info'),page=openWork||openUni;g.innerHTML='';info.innerHTML='';
- g.className=page?'':(vmode==='lista'?'mlist':'grid');$('#vbar').hidden=!!(page||wish||bank||stats||sp);$('#ptitle').hidden=sp;$('#qx').hidden=!q;$('#add').style.display=(page||stats)?'none':'';$('#chipsM').style.display=(stats||sp)?'none':'';
+ g.className=page?'':(vmode==='lista'?'mlist':'grid');$('#vbar').hidden=!!(page||wish||stats||sp);$('#ownf').closest('label').hidden=!bank;$('#btype').closest('label').hidden=!bank;$('#ptitle').hidden=sp;$('#qx').hidden=!q;$('#add').style.display=(page||stats)?'none':'';$('#chipsM').style.display=(stats||sp)?'none':'';
  if(openUni)marcar('u:'+openUni);if(openWork){marcar('w:'+openWork);if(openEd)marcar('e:'+openEd)}
- [...$('#chips').children].forEach(c=>{if(!TYPES.some(x=>x[0]===c.dataset.l))return;const t=TYPES.find(x=>x[0]===c.dataset.l)?.[1],n=c.querySelector('.n');if(n)n.textContent=items.filter(i=>shown(i)&&(t==='Todos'||i.type===t)).length;c.classList.toggle('on',!wish&&!bank&&!stats&&t===filter)});
+ [...$('#chips').children].forEach(c=>{if(!TYPES.some(x=>x[0]===c.dataset.l))return;const t=TYPES.find(x=>x[0]===c.dataset.l)?.[1],n=c.querySelector('.n');if(n)n.textContent=items.filter(i=>(i.series?ownW.has(workOf(i)):!!i.owned)&&!bankItem(i)&&(t==='Todos'||i.type===t)).length;c.classList.toggle('on',!wish&&!bank&&!stats&&t===filter)});
  {const mc=$('#chips .mchip');if(mc){mc.classList.toggle('on',wish);mc.querySelector('.n').textContent=wishN()}}
- {const bc=$('#chips .bchip');if(bc){bc.classList.toggle('on',bank);bc.querySelector('.n').textContent=bankN()}}
+ {const bc=$('#chips .bchip');if(bc){bc.classList.toggle('on',bank);bc.querySelector('.n').textContent=items.length}}
  schedExtras();tabState();{const a=$('#chipsM .chips button.on'),k=a&&a.dataset.l;if(k!==centerTab._k){const first=centerTab._k===undefined;centerTab._k=k;requestAnimationFrame(()=>centerTab($('#chipsM .chips'),first))}}
  $('#qt').value=(TYPES.find(x=>x[1]===filter)||TYPES[0])[0];qPh();updExpLabel();
  $('#ptitle').textContent=openWork?openWork+(openEd&&edName(openEd)!==DEFED?' · '+edName(openEd):''):(openUni?'Franquia: '+openUni:(wish?'Lista de desejos':bank?BANCO:stats?'Estatísticas':filter==='Todos'?'Toda a estante':(TYPES.find(x=>x[1]===filter)?.[0]||filter)));
@@ -541,7 +543,7 @@ function _render(){
    wU(w).filter(u=>u!==w&&uniCount(u)>1).forEach(u=>{const fb=ib(IC.globe,'Franquia: '+u);fb.onclick=()=>{openWork=null;openEd=null;openUni=u;render();irY(0)};info.append(fb)})
    workSections(g,w)}
   else{
-   const u=openUni,ren=ib(IC.pencil,'Editar franquia');ren.onclick=()=>openFe(u);const un=mk('button','danger','Desfazer franquia');un.onclick=()=>splitUni(u);info.append(mk('b',0,'Franquia: '+u),ren,un);
+   const u=openUni,ren=mk('button','penc');ren.innerHTML=IC.pencil;ren.title='Editar franquia';ren.setAttribute('aria-label','Editar franquia');ren.onclick=()=>openFe(u);{const tt=mk('b','ftit','Franquia: '+u);tt.append(ren);info.append(tt)}
    const ty=filter!=='Todos'?filter:null,ws=uniWorks(u).sort(ordIn(u)),solo=uniItems(u).filter(i=>!i.series).sort((a,b)=>a.title.localeCompare(b.title,'pt'));
    const hasT=w=>workItems(w).some(i=>i.type===ty),wT=ty?ws.filter(hasT):ws,wO=ty?ws.filter(w=>!hasT(w)):[],soloT=ty?solo.filter(i=>i.type===ty):solo,soloO=ty?solo.filter(i=>i.type!==ty):[];
    const soloSec=a=>{if(!a.length)return;const s=mk('section','sec'),sh=mk('div','sh'),gr=mk('div','grid');sh.append(mk('h2',0,relLabel(a)));
@@ -554,8 +556,8 @@ function _render(){
  if(sp&&!q){renderSearchHome(g,info);return}
  if(stats){renderStats(g,info);return}
  if(wish){renderWish(g,info);return}
- if(bank){renderBank(g,info);return}
- const t=norm(q),isF=i=>filter==='Todos'||i.type===filter;
+ 
+ const t=norm(q),F=bank?btype:filter,isF=i=>F==='Todos'||i.type===F;
  const list=items.filter(i=>isF(i)&&(t||shown(i))&&(!t||norm([i.title,i.subtitle,i.series?edName(i.series):'',uniOf(i),i.isbn,i.author,i.publisher,i.notes,...(i.series?[wk(workOf(i)).sub||'',...wAlt(workOf(i))]:[])].join(' ')).includes(t)));
  const U=new Map(list.map(i=>[i,effUni(i)])),cards=[];
  const itemCard=(i,sub,lab)=>({ref:'i:'+i.id,k:lab||i.title,rk:2,el:card(i.cover,lab||i.title,sub,{miss:!i.owned,bank:bankItem(i),add:bankItem(i)?()=>toWish({kind:'solo',it:i,title:i.title}):null},()=>openView(i)),ty:tyr(i.type),mod:modOf([i]),noc:i.cover?0:1,pct:i.owned?1:0});
@@ -565,17 +567,17 @@ function _render(){
   .forEach(i=>cards.push(itemCard(i,[edFull(i.series),i.volume!=null?'Vol. '+i.volume:'',i.type].filter(Boolean).join(' · '),i.title+(i.subtitle?' — '+i.subtitle:''))));
  /* na busca, cada edição aparece como um resultado próprio (com o nome da edição); fora da busca, as edições ficam juntas na obra */
  if(t)[...new Set(list.filter(i=>i.series).map(i=>i.series))].forEach(k=>{
-  const its=items.filter(i=>i.series===k),w=workKey(k),own=its.filter(i=>i.owned).length,tot=seriesTotal(k),cv=coverOf(filter==='Todos'?its:its.filter(isF));
+  const its=items.filter(i=>i.series===k),w=workKey(k),own=its.filter(i=>i.owned).length,tot=seriesTotal(k),cv=coverOf(F==='Todos'?its:its.filter(isF));
   cards.push({ref:'w:'+w,k:w,rk:1+(edOf(k).ord||0)/1000,el:card(cv,w+(edName(k)!==DEFED?' - '+edName(k):''),its[0].type,{miss:!own,bank:bankEd(k),add:bankEd(k)?()=>toWish({kind:'ed',k,title:edLabel(k)}):null},()=>openWE(w,k)),ty:tyr(its[0].type),mod:modOf(its,'e:'+k,'w:'+w),noc:its.filter(i=>!i.cover).length/its.length,pct:tot?own/tot:0,own,tot})});
  else [...new Set(list.filter(i=>i.series&&!U.get(i).length).map(workOf))].forEach(w=>{
-  const its=workItems(w),st=workStat(w),cv=coverOf(filter==='Todos'?its:its.filter(isF));
+  const its=workItems(w),st=workStat(w),cv=coverOf(F==='Todos'?its:its.filter(isF));
   cards.push({ref:'w:'+w,k:w,rk:1,el:card(cv,w,its[0].type,wcOpts(w,st),()=>openWE(w)),ty:tyr(its[0].type),mod:modOf(its,'w:'+w),noc:its.filter(i=>!i.cover).length/its.length,pct:st.tot?st.own/st.tot:0,own:st.own,tot:st.tot})});
  [...new Set([...U.values()].flat())].forEach(u=>{
   const its=uniItems(u),wl=uniWorks(u),sts=wl.map(workStat),own=sts.reduce((a,s)=>a+s.own,0)+its.filter(i=>!i.series&&i.owned).length,tot=sts.reduce((a,s)=>a+s.tot,0)+its.filter(i=>!i.series).length;
-  const src=filter==='Todos'?its:its.filter(isF),first=filter==='Todos'?wl.slice().sort(ordIn(u))[0]:src.filter(i=>i.series).map(workOf).sort(ordIn(u))[0],mainIts=src.filter(i=>i.series&&workOf(i)===first);
+  const src=F==='Todos'?its:its.filter(isF),first=F==='Todos'?wl.slice().sort(ordIn(u))[0]:src.filter(i=>i.series).map(workOf).sort(ordIn(u))[0],mainIts=src.filter(i=>i.series&&workOf(i)===first);
   cards.push({ref:'u:'+u,k:u,rk:0,el:card(franq[u]?.cover||uniCover(mainIts,src),u,'Franquia',{miss:!own},()=>{openUni=u;render();irY(0)}),ty:tyr((mainIts[0]||src[0]||its[0]).type),mod:modOf(its,'u:'+u),noc:its.filter(i=>!i.cover).length/its.length,pct:tot?own/tot:0,own,tot})});
  const az=(a,b)=>a.k.localeCompare(b.k,'pt')||a.rk-b.rk,S={az,tipo:(a,b)=>a.ty-b.ty||az(a,b),mod:(a,b)=>b.mod-a.mod||az(a,b)};cards.sort(S[sortBy]||S.az);
- const byT=sortBy==='tipo'&&filter==='Todos',cnt={};if(byT)cards.forEach(c=>cnt[c.ty]=(cnt[c.ty]||0)+1);
+ const byT=sortBy==='tipo'&&F==='Todos',cnt={};if(byT)cards.forEach(c=>cnt[c.ty]=(cnt[c.ty]||0)+1);
  let lastTy=null;
  cards.forEach(c=>{if(byT&&c.ty!==lastTy){lastTy=c.ty;const ty=c.ty,off=fold.has(ty),d=mk('div','tdiv'+(off?' off':''));d.setAttribute('role','button');d.tabIndex=0;d.setAttribute('aria-expanded',off?'false':'true');
    const cv=mk('i','chev');cv.innerHTML=IC.chevd;d.append(cv,mk('b',0,TYPES[ty]?TYPES[ty][0]:'Outros'),mk('small',0,String(cnt[ty])));
@@ -584,8 +586,8 @@ function _render(){
   if(byT&&fold.has(c.ty))return;const el=vmode==='lista'?rowFromCard(c):c.el;wireDnd(el,c.ref);g.append(el)});
  {const nOwn=items.filter(i=>shown(i)&&isF(i)).length,txt=t?list.length+(list.length===1?' resultado':' resultados'):nOwn+(nOwn===1?' item':' itens');
   if(q){const bk=mk('button',0,'← Voltar');bk.onclick=goBack;info.append(bk,mk('span',0,txt))}else info.textContent=txt;{const vb=$('#vbar');vb.querySelector('.vtog')?.remove();(matchMedia('(max-width:899px)').matches?info:vb).append(viewToggle(()=>render()))}}
- if(!cards.length){const sc=t&&filter!=='Todos'&&items.length,e=mk('div','empty',items.length?(sc?'Nada encontrado em '+(TYPES.find(x=>x[1]===filter)?.[0]||filter)+'.':'Nada encontrado.'):'Sua estante está vazia. Toque em + Adicionar.');g.append(e);
-  if(sc){const bt=mk('button','pri','Buscar em todas as categorias');bt.type='button';bt.style.marginTop='12px';bt.onclick=()=>{filter='Todos';[...$('#chips').children].forEach(c=>c.classList.toggle('on',c.dataset.l==='Todos'));render()};e.append(document.createElement('br'),bt)}}
+ if(!cards.length){const sc=t&&F!=='Todos'&&items.length,e=mk('div','empty',items.length?(sc?'Nada encontrado em '+(TYPES.find(x=>x[1]===F)?.[0]||filter)+'.':'Nada encontrado.'):'Sua estante está vazia. Toque em + Adicionar.');g.append(e);
+  if(sc){const bt=mk('button','pri','Buscar em todas as categorias');bt.type='button';bt.style.marginTop='12px';bt.onclick=()=>{filter=btype='Todos';$('#btype').value='Todos';[...$('#chips').children].forEach(c=>c.classList.toggle('on',c.dataset.l==='Todos'));render()};e.append(document.createElement('br'),bt)}}
 }
 $('#chips').innerHTML='';
 $('#qt').innerHTML='';TYPES.forEach(([l])=>{const o=document.createElement('option');o.value=l;o.textContent=l;$('#qt').append(o)});
@@ -604,6 +606,9 @@ TYPES.forEach(([l,t])=>{const b=document.createElement('button');b.dataset.l=l;b
  b.onclick=()=>{wish=!wish;srch=false;if(wish){bank=false;stats=false}openWork=null;openUni=null;render();irY(0)};$('#chips').append(b)}
 {const b=document.createElement('button');b.className='mchip bchip';b.hidden=true;b.dataset.l=BANCO;b.title='Obras cadastradas que ainda não estão na sua estante nem na lista de desejos';b.innerHTML='<span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8M10 12h4"/></svg>'+BANCO+'</span><span class="n"></span>';
  b.onclick=()=>{bank=!bank;srch=false;if(bank){wish=false;stats=false}openWork=null;openUni=null;q='';$('#q').value='';render();irY(0)};$('#chips').append(b)}
+/* filtro por tipo da Biblioteca (as abas de cima levam de volta para a estante) */
+{const l=document.createElement('label'),sel=document.createElement('select');sel.id='btype';l.append('Tipo',sel);l.hidden=true;
+ TYPES.forEach(([n,t])=>{const o=document.createElement('option');o.value=t;o.textContent=n;sel.append(o)});sel.onchange=()=>{btype=sel.value;render()};$('#vbar').prepend(l)}
 $('#sort').value=sortBy;$('#ownf').value=ownF;$('#ownf').onchange=e=>{ownF=e.target.value;ls.set('estante.own',ownF);openWork=null;openUni=null;render()};
 $('#sort').onchange=e=>{sortBy=e.target.value;ls.set('estante.sort',sortBy);render()};
 let qT;$('#q').oninput=e=>{q=e.target.value;if(q){bank=false;stats=false}openWork=null;openUni=null;clearTimeout(qT);qT=setTimeout(render,90)};
@@ -896,6 +901,7 @@ function feRAdd(){const v=$('#fe_radd').value.trim();if(!v)return;const w=feFind
 $('#fe_addb').onclick=feAdd;$('#fe_add').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();feAdd()}};
 $('#fe_raddb').onclick=feRAdd;$('#fe_radd').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();feRAdd()}};
 $('#fe_cx').onclick=()=>$('#fe').hidden=true;
+$('#fe_del').onclick=()=>splitUni(feU);
 $('#fe_imgb').onclick=()=>openFm(feU);
 $('#fe_ok').onclick=async()=>{const u=feU,n=$('#fe_name').value.trim()||u,orig=uniWorks(u),origI=uniItems(u).filter(i=>!i.series),now=Date.now(),putI=it=>tx('items','readwrite',s=>s.put(it));
  for(const w of orig)if(!feW.includes(w))dropUni(w,u);
@@ -1572,7 +1578,7 @@ async function joinUni(n,refs){const now=Date.now();
   else if(k==='w')addW(v);
   else{const it=items.find(i=>i.id===v);if(it)await addI(it)}}
  fixOrders();await saveMeta();render()}
-async function splitUni(u){if(!await ui.confirm('Desfazer a franquia "'+u+'"? As obras e os avulsos voltam a ficar separados (nada é apagado).',{ok:'Desfazer franquia'}))return;
+async function splitUni(u){if(!await ui.confirm('Desfazer a franquia "'+u+'"? As obras e os avulsos voltam a ficar separados (nada é apagado).',{ok:'Desfazer franquia'}))return;$('#fe').hidden=true;
  for(const w of uniWorks(u))dropUni(w,u);
  for(const it of items)if(!it.series&&(it.universes||[]).includes(u)){it.universes=it.universes.filter(x=>x!==u);if(!it.universes.length)delete it.universes;it.updated=Date.now();await tx('items','readwrite',s=>s.put(it))}
  if(franq[u]){const f=diskFq(franq[u]);delete franq[u];if(f)delFile(f)}
@@ -1628,7 +1634,7 @@ function unbankFor(it){if(it.series){const m=meta[it.series];if(m&&m.bank){const
 function bankRef(it){if(it.owned)return null;
  if(it.series){if(ownEdSet().has(it.series))return null;return{kind:'ed',k:it.series,title:edLabel(it.series),isBank:!!(meta[it.series]&&meta[it.series].bank)}}
  return{kind:'solo',it,title:it.title,isBank:!!it.bank}}
-function viewWish(it){const r=bankRef(it),B=$('#iv_wish');B.hidden=!r;if(!r)return;B.className=r.isBank?'':'on';B.title=r.isBank?'Adicionar à lista de desejos':'Está na lista de desejos — toque para tirar (volta para o '+BANCO+')';setBtn(B,r.isBank?IC.heart:IC.heartOn,r.isBank?'Lista de desejos':'Na lista de desejos')}
+function viewWish(it){const r=bankRef(it),B=$('#iv_wish');B.hidden=!r;if(!r)return;B.className=r.isBank?'':'on';B.title=r.isBank?'Adicionar à lista de desejos':'Está na lista de desejos — toque para tirar (volta para a '+BANCO+')';setBtn(B,r.isBank?IC.heart:IC.heartOn,r.isBank?'Lista de desejos':'Na lista de desejos')}
 function bankRows0(){const by=new Map(),rows=[];
  for(const i of items){if(i.series)(by.get(i.series)||by.set(i.series,[]).get(i.series)).push(i);else if(bankItem(i))rows.push({kind:'solo',it:i,title:i.title,ty:i.type,its:[i]})}
  for(const [k,its] of by){if(!bankEd(k))continue;rows.push({kind:'ed',k,w:workKey(k),title:edLabel(k),ty:its[0].type,n:Math.max(seriesTotal(k),its.length),its})}
@@ -1643,7 +1649,7 @@ async function setBank(r,on){
   syncItem(it).then(dirLabel).catch(e=>{if(dir||srv)ui.alert('Não salvou na pasta: '+e.message)})}
  else{const m={...meta[r.k]};if(on)m.bank=true;else delete m.bank;meta[r.k]=m;marcar('e:'+r.k,'w:'+workKey(r.k));await saveMeta()}}
 async function toWish(r){await setBank(r,false);render();offerUndo('“'+r.title+'” foi para a lista de desejos.',async()=>{await setBank(r,true);render();toast('Desfeito.')})}
-async function toBank(r){await setBank(r,true);render();offerUndo('“'+r.title+'” voltou para o '+BANCO+'.',async()=>{await setBank(r,false);render();toast('Desfeito.')})}
+async function toBank(r){await setBank(r,true);render();offerUndo('“'+r.title+'” voltou para a '+BANCO+'.',async()=>{await setBank(r,false);render();toast('Desfeito.')})}
 /* no modo manutenção, uma obra cujas edições estão todas no Banco ganha a etiqueta e o coração */
 function wcOpts(w,st){const es=edsOf(w),bk=es.filter(bankEd),all=bk.length>0&&bk.length===es.length;return{miss:!st.own,bank:all,add:all?()=>toWishMany(bk,w):null}}
 async function toWishMany(ks,title){for(const k of ks)await setBank({kind:'ed',k},false);render();offerUndo('“'+title+'” foi para a lista de desejos.',async()=>{for(const k of ks)await setBank({kind:'ed',k},true);render();toast('Desfeito.')})}
@@ -1668,9 +1674,9 @@ function renderBank(g,info){g.className='';
  const fill=()=>{const rows=all.filter(r=>bf.type==='Todos'||r.ty===bf.type),al=(a,b)=>a.title.localeCompare(b.title,'pt',{numeric:true});
   rows.sort(sortBy==='tipo'?(a,b)=>tyr(a.ty)-tyr(b.ty)||al(a,b):sortBy==='mod'?(a,b)=>modOf(b.its)-modOf(a.its)||al(a,b):al);
   const ne=rows.filter(r=>r.kind==='ed').length,ns=rows.length-ne;
-  info.textContent=rows.length?ne+(ne===1?' edição':' edições')+(ns?' e '+ns+(ns===1?' avulso':' avulsos'):'')+' no banco. Use o + para mandar para a lista de desejos; para marcar que tem, abra e marque “Tenho”.':'';
+  info.textContent=rows.length?ne+(ne===1?' edição':' edições')+(ns?' e '+ns+(ns===1?' avulso':' avulsos'):'')+' na Biblioteca. Use o + para mandar para a lista de desejos; para marcar que tem, abra e marque “Tenho”.':'';
   L.innerHTML='';
-  if(!rows.length){L.className='';L.append(mk('div','empty',all.length?'Nada deste tipo no banco.':'O banco está vazio.'));return}
+  if(!rows.length){L.className='';L.append(mk('div','empty',all.length?'Nada deste tipo na Biblioteca.':'A Biblioteca está vazia.'));return}
   L.className=vmode==='lista'?'mlist':'grid';
   rows.forEach(r=>{const solo=r.kind==='solo',el=card(solo?r.it.cover:coverOf(r.its),r.title,[r.ty,!solo&&r.n>1?r.n+' vols.':''].filter(Boolean).join(' · '),{add:()=>toWish(r)},()=>solo?openView(r.it):openWE(r.w,r.k));L.append(vmode==='lista'?rowFromCard({el}):el)})};
  sel.onchange=()=>{bf.type=sel.value;ls.set('estante.bank',JSON.stringify(bf));fill()};
@@ -1682,13 +1688,13 @@ const wfSave=()=>ls.set('estante.wish',JSON.stringify(wf));
 /* o cálculo da lista de desejos é guardado e só refeito quando algo muda (quantidade, marcações "tenho", datas de edição ou totais) */
 let wishMemo=null;
 const wishSig=()=>{let u=0,o=0;for(const i of items){u+=i.updated||0;if(i.owned)o++}return items.length+'|'+u+'|'+o+'|'+Object.values(meta).filter(m=>m&&m.bank).length+'|'+items.filter(i=>i.bank).length+'|'+(maint?1:0)+'|'+Object.entries(meta).map(([k,m])=>k+':'+(m.total||0)).join(',')};
-function missData(){const o=HB;HB=!maint;try{return missData0()}finally{HB=o}}
+function missData(){const o=HB;HB=true;try{return missData0()}finally{HB=o}}
 function missData0(){const sg=wishSig();if(wishMemo&&wishMemo.sg===sg)return wishMemo.rows;const rows=[];
  for(const k of allEds()){const its=items.filter(i=>i.series===k),tot=seriesTotal(k),vs=[];
   for(let v=1;v<=tot;v++)if(!its.some(i=>i.volume===v&&i.owned))vs.push(v);
   const nov=its.filter(i=>i.volume==null&&!i.owned).length;if(!vs.length&&!nov)continue;
   rows.push({kind:'ed',k,w:workKey(k),title:edFull(k),ty:its[0]?.type||'Mangá',pub:mode(its.map(i=>i.publisher)),aut:mode(its.map(i=>i.author)),vs,nov,tot,have:its.filter(i=>i.owned).length,its})}
- items.filter(i=>!i.series&&!i.owned&&(maint||!i.bank)).forEach(i=>rows.push({kind:'solo',it:i,title:i.title,ty:i.type,pub:i.publisher||'',aut:i.author||'',vs:[],nov:0,tot:0,have:0,its:[i]}));
+ items.filter(i=>!i.series&&!i.owned&&!i.bank).forEach(i=>rows.push({kind:'solo',it:i,title:i.title,ty:i.type,pub:i.publisher||'',aut:i.author||'',vs:[],nov:0,tot:0,have:0,its:[i]}));
  wishMemo={sg,rows};return rows}
 const missCover=r=>{if(r.kind==='solo')return r.it.cover;const m=r.its.filter(i=>!i.owned&&i.cover),f=r.vs.length?m.find(i=>i.volume===r.vs[0]):null;return (f||m.slice().sort((a,b)=>volN(a)-volN(b))[0]||{}).cover||coverOf(r.its)};
 const fl=n=>(n===1?'falta ':'faltam ')+n;
@@ -2009,7 +2015,7 @@ thm.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){setT
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!thm.hidden)closeThemes()});
 $('#themes').onclick=()=>{closeGm();openThemes()};
 setTheme(themePref,false);
-function setMaint(v,save){maint=v;if(save){maintPref=v;ls.set('estante.maint',v?'1':'')}$('#maint').setAttribute('aria-checked',v);$('#mbadge').hidden=!v;document.documentElement.toggleAttribute('data-maint',v)}
+function setMaint(v,save){maint=v;if(save){maintPref=v;ls.set('estante.maint',v?'1':'')}$('#maint').setAttribute('aria-checked',v);$('#mbadge').hidden=!v;{const bc=$('#chips .bchip');if(bc)bc.hidden=!v}if(!v)bank=false;document.documentElement.toggleAttribute('data-maint',v)}
 $('#maint').onclick=()=>{setMaint(!maint,true);openWork=null;openUni=null;render();irY(0)};
 $('#mbadge').onclick=()=>{setMaint(false,true);openWork=null;openUni=null;render();irY(0)};
 setMaint(maint,false);

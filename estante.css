@@ -1108,3 +1108,10 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
 @media(max-width:899px){
  main.enter #ptitle,main.enter #info,main.enter #vbar,main.enter #grid>.card,main.enter #grid>.mrow,main.enter .stt-grid>.sc{animation:none}
 }
+
+.vbar label[hidden]{display:none!important}
+
+/* lápis de editar ao lado do nome da franquia (34 px, um passo da escala) */
+#info .ftit{display:inline-flex;align-items:center;gap:var(--f2);min-width:0}
+#info .ftit .penc{flex:none;display:inline-grid;place-items:center;width:var(--f5);height:var(--f5);min-height:0;padding:0;border:0;background:none;color:inherit}
+#info .ftit .penc svg{width:18px;height:18px;margin:0}
