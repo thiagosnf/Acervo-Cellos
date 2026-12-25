@@ -2064,3 +2064,26 @@ matchMedia('(max-width:899px)').addEventListener('change',()=>render());
  const prende=()=>{if(!matchMedia('(max-width:899px)').matches)return;cheia=Math.max(cheia,innerHeight);document.body.style.height=cheia+'px'};
  const reve=()=>{if(innerWidth!==larg){larg=innerWidth;solta()}if(digita())prende();else if(cheia&&innerHeight>cheia-144)solta()};
  addEventListener('focusin',()=>{if(digita())prende()});addEventListener('resize',reve);addEventListener('focusout',()=>setTimeout(reve,350))}
+
+/* ---------- painel lateral: ocupa a altura toda, sem rolagem. Falta espaço: aperta (2 níveis) e, por último, reduz tudo por igual.
+   Sobra espaço: as linhas do menu crescem e o resto vai para antes de “Visualização” e do resumo. O logo fica sempre na mesma altura. ---------- */
+{const sd=$('#side'),sb=sd.querySelector('.sbody'),sec=[...sb.querySelectorAll(':scope>.sect')].pop(),res=$('#sumc');let raf=0;
+ const sobra=()=>sb.scrollHeight>sb.clientHeight+1;
+ const reparte=()=>{const v=[...sb.children].filter(c=>c.offsetHeight),linhas=[...sb.querySelectorAll('.chips button,.dn')].filter(x=>x.offsetHeight);
+  if(!v.length||!linhas.length)return;
+  let livre=Math.floor(sb.getBoundingClientRect().bottom-parseFloat(getComputedStyle(sb).paddingBottom)-v[v.length-1].getBoundingClientRect().bottom);
+  if(livre<=0)return;
+  /* proporção áurea: 61,8% da sobra para as linhas, 38,2% para separar os grupos (e essa parte também se divide em 61,8 / 38,2) */
+  const base=linhas[0].offsetHeight,mais=Math.max(0,Math.min(55-base,Math.floor(livre*.618/linhas.length)));
+  if(mais){linhas.forEach(x=>x.style.height=base+mais+'px');livre-=mais*linhas.length}
+  const maior=Math.floor(livre*.618);[[sec,maior],[res,livre-maior]].forEach(([x,m])=>x.style.marginTop=parseFloat(getComputedStyle(x).marginTop)+m+'px')};
+ const ajusta=()=>{raf=0;delete sd.dataset.fit;[...sb.children,sec,res].forEach(c=>{c.style.zoom='';c.style.marginTop=''});
+  document.querySelectorAll('#chips button,#dnav .dn').forEach(x=>x.style.height='');
+  if(!sb.clientHeight)return;   /* barra recolhida */
+  for(const n of ['1','2']){if(!sobra())break;sd.dataset.fit=n}
+  /* limite de 65% para o texto continuar legível; só em tela baixíssima (celular deitado) sobra rolagem */
+  if(sobra()){for(let z=.96;z>=.65&&sobra();z-=.04)[...sb.children].forEach(c=>c.style.zoom=z)}else reparte()};
+ const agenda=()=>{if(!raf)raf=requestAnimationFrame(ajusta)};
+ if(window.ResizeObserver)new ResizeObserver(agenda).observe(sb);
+ new MutationObserver(agenda).observe(sb,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','class']});
+ addEventListener('resize',agenda);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(agenda);agenda()}

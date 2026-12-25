@@ -257,7 +257,7 @@ main{padding:0 var(--f5) var(--f6);max-width:none;width:100%}
 .tdiv{cursor:pointer;user-select:none}.tdiv .chev{width:14px;color:var(--mut);font-style:normal;font-size:13px}.tdiv:hover b{color:var(--ac)}.tdiv.off b,.tdiv.off small{opacity:.6}
 .iv{width:420px;max-width:100%;position:relative}.ivt{text-align:center;margin:0 0 2px;font-size:19px}
 .ivn{font-weight:600;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;background:var(--card);box-shadow:var(--sh);z-index:30}.ivn .vt{font-size:12px;font-weight:500}.ivn:disabled{opacity:.35}
-@media(min-width:700px){.ivn{position:fixed;top:50%;transform:translateY(-50%);width:72px;height:116px;border-radius:20px}#iv_next{flex-direction:column-reverse}#iv_prev{left:calc(50% - 210px - 44px - 72px)}#iv_next{right:calc(50% - 210px - 44px - 72px)}.ivn svg{width:44px;height:44px}}
+@media(min-width:700px){.ivn{position:fixed;top:50%;translate:0 -50%;width:72px;height:116px;border-radius:20px}#iv_next{flex-direction:column-reverse}#iv_prev{left:calc(50% - 210px - 44px - 72px)}#iv_next{right:calc(50% - 210px - 44px - 72px)}.ivn svg{width:44px;height:44px}}
 /* proporção áurea: botão 72×116 (1:φ) e vão entre a janela e o botão de 44px (largura÷φ) */
 @media(max-width:699px){.ivn{position:absolute;top:34%;width:46px;height:86px;border-radius:16px;opacity:.92}#iv_prev{left:6px}#iv_next{right:6px}.ivn svg{width:30px;height:30px}}
 .ivimg{display:flex;justify-content:center;padding:6px 0}
@@ -301,7 +301,7 @@ label input,label select{color:var(--fg)}
 #b_prev,#b_next{min-width:104px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px}
 #b_prev svg,#b_next svg{width:18px;height:18px}
 @media(min-width:1100px){
- #b_prev,#b_next{position:fixed;top:50%;transform:translateY(-50%);width:72px;min-width:0;height:150px;flex-direction:column;border-radius:20px;background:var(--card);box-shadow:var(--sh);z-index:30}
+ #b_prev,#b_next{position:fixed;top:50%;translate:0 -50%;width:72px;min-width:0;height:150px;flex-direction:column;border-radius:20px;background:var(--card);box-shadow:var(--sh);z-index:30}
  #b_next{flex-direction:column-reverse}#b_prev{left:calc(50% - 420px - 92px)}#b_next{right:calc(50% - 420px - 92px)}
  #b_prev svg,#b_next svg{width:44px;height:44px}.vt{font-size:13px;font-weight:500}
 }
@@ -1100,7 +1100,8 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
 
 /* celular: no cabeçalho da edição, o nome fica com a linha inteira e “Lista de desejos” desce para a de baixo */
 @media(max-width:899px){
- .eh{flex-wrap:wrap;row-gap:var(--f3);padding:var(--f4) var(--f3) var(--f4) var(--f4)}
+ .eh{flex-wrap:wrap;row-gap:var(--f3);padding:var(--f3) var(--f3) var(--f3) var(--f4)}
+ .eh .mn{width:42px;height:42px}
  .eh .addw{order:1;flex:1 0 100%;justify-content:center}
 }
 
@@ -1115,3 +1116,56 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
 #info .ftit{display:inline-flex;align-items:center;gap:var(--f2);min-width:0}
 #info .ftit .penc{flex:none;display:inline-grid;place-items:center;width:var(--f5);height:var(--f5);min-height:0;padding:0;border:0;background:none;color:inherit}
 #info .ftit .penc svg{width:18px;height:18px;margin:0}
+
+/* volume anterior/próximo: sem volume naquele lado, a seta some (o espaço continua, para o título não sair do centro) */
+.ivn:disabled,#b_prev:disabled,#b_next:disabled{visibility:hidden}
+
+@media(max-width:700px){
+ /* formulário: ações da capa em duas colunas, em vez de três linhas soltas */
+ .btns.cact{display:grid;grid-template-columns:1fr 1fr}
+ .btns.cact button{justify-content:center;padding-left:var(--f2);padding-right:var(--f2)}
+ /* visualizar item: a capa ocupa só o espaço que sobra, então tudo cabe na tela sem rolar */
+ .box.iv{height:100vh;height:100dvh;max-height:100dvh;border:0;border-radius:0;padding-top:calc(16px + env(safe-area-inset-top))}
+ .box.iv>.ivimg{flex:1 1 0;min-height:160px;align-items:center;container-type:size}
+ .box.iv .ivimg img{max-width:100%;max-height:100cqh}
+ /* com setas na tela, a capa para antes delas, dos dois lados (mesmo quando só uma aparece, para ficar centralizada) */
+ .box.iv:has(.ivn:not([hidden]))>.ivimg{padding-left:44px;padding-right:44px}
+}
+
+/* ---------- painel lateral: aperta os espaços quando falta altura (o app.js escolhe o nível) ---------- */
+aside[data-fit] .sect{margin:var(--f2) var(--f2) 0}
+aside[data-fit] .sbody{gap:var(--f1);padding-bottom:var(--f2)}
+aside[data-fit] .chips,aside[data-fit] .dnav{gap:1px}
+aside[data-fit] .chips button,aside[data-fit] .dn{height:30px;min-height:0}
+aside[data-fit] label{gap:0}
+aside[data-fit] #sumc.sumc{margin-top:var(--f1);padding:var(--f2) var(--f3)}
+aside[data-fit] .sumc .pb{margin:var(--f2) 0 var(--f1)}
+aside[data-fit] .sumc .swl{margin-top:var(--f2);padding-top:var(--f2)}
+aside[data-fit] .sumc .more{margin-top:var(--f2)}
+aside[data-fit="2"]{gap:var(--f1)}
+aside[data-fit="2"] .sect{margin-top:var(--f1);font-size:11px}
+aside[data-fit="2"] .chips button,aside[data-fit="2"] .dn{height:26px}
+aside[data-fit="2"] .sbb{padding:var(--f1) var(--f3)}
+aside[data-fit="2"] .sbb button{height:var(--f5);min-height:0}
+aside[data-fit="2"] .sumc .sn b{font-size:22px}
+aside[data-fit="2"] .sumc .sl{display:none}
+
+/* ---------- painel lateral no celular: logo no centro e medidas da escala áurea (5 · 8 · 13 · 21 · 34 · 55 · 89) ---------- */
+@media(max-width:899px){
+ aside .sbh{justify-content:center;margin:0 var(--f3)}
+ aside .sbh>.brand{flex:none;justify-content:center;height:var(--f7);gap:var(--f3);padding:0}
+ aside .sect{margin:var(--f2) var(--f3) 0}
+ aside .sbody{gap:var(--f2)}
+ aside .dnav{gap:2px}
+ aside .dn{height:var(--f5);min-height:0}
+ aside label{padding:0 var(--f3)}
+ aside #sumc.sumc{margin:0;padding:var(--f3)}
+ aside[data-fit] .sbh>.brand{height:var(--f7)}
+}
+
+/* celular: o menu não repete o logo (ele já está no topo da página inicial) */
+@media(max-width:899px){
+ aside>.sbh{display:none}
+ aside>.sbody{padding-top:calc(var(--f4) + env(safe-area-inset-top))}
+ aside .sbody>.sect.mob{margin-top:0}
+}

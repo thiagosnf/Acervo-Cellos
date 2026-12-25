@@ -853,12 +853,12 @@
    "id": "mx3u0mt605we",
    "title": "1945",
    "type": "Mangá",
-   "series": "",
+   "series": "1945 · 2ª Publicação",
    "volume": null,
    "isbn": "",
    "owned": true,
    "cover": "capas/1945.webp",
-   "updated": 1796077259966,
+   "updated": 1797967066632,
    "subtitle": "",
    "author": "Keiko Ichiguchi",
    "publisher": "NewPOP",
@@ -71641,6 +71641,22 @@
    "file": "capas/Blood-C-02-xue5.webp"
   },
   {
+   "id": "mxxvf5lpqc9t",
+   "title": "Saga Lux",
+   "type": "Catálogo",
+   "series": "Saga Lux · Amostra",
+   "volume": 1,
+   "isbn": "",
+   "owned": true,
+   "cover": "capas/Saga-Lux-Amostra-01.webp",
+   "updated": 1797893586205,
+   "subtitle": "Obsidiana",
+   "author": "Jennifer L. Armentrout",
+   "publisher": "Valentina",
+   "notes": "",
+   "file": "capas/Saga-Lux-Amostra-01.webp"
+  },
+  {
    "id": "x021f7b5d2b",
    "title": "Guin Saga",
    "type": "Mangá",
@@ -76746,20 +76762,4228 @@
    "file": "capas/Eden-04.webp"
   },
   {
-   "id": "mxxvf5lpqc9t",
-   "title": "Saga Lux",
-   "type": "Catálogo",
-   "series": "Saga Lux · Amostra",
+   "id": "mxz1ltxki8xu",
+   "title": "Socrates In Love",
+   "type": "Mangá",
+   "series": "Socrates In Love",
    "volume": 1,
    "isbn": "",
-   "owned": true,
-   "cover": "capas/Saga-Lux-Amostra-01.webp",
-   "updated": 1797893586205,
-   "subtitle": "Obsidiana",
-   "author": "Jennifer L. Armentrout",
-   "publisher": "Valentina",
+   "owned": false,
+   "cover": "capas/Socrates-In-Love-01.webp",
+   "updated": 1797964518987,
+   "subtitle": "",
+   "author": "Kyoichi Katayama; Kazumi Kazui",
+   "publisher": "JBC",
    "notes": "",
-   "file": "capas/Saga-Lux-Amostra-01.webp"
+   "file": "capas/Socrates-In-Love-01.webp"
+  },
+  {
+   "id": "mxz1mx7s53qd",
+   "title": "Unordinary Life",
+   "type": "Mangá",
+   "series": "Unordinary Life",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Unordinary-Life-01.webp",
+   "updated": 1797964533112,
+   "subtitle": "",
+   "author": "Ashiki Yukari; AOI",
+   "publisher": "Savana",
+   "notes": "",
+   "file": "capas/Unordinary-Life-01.webp"
+  },
+  {
+   "id": "mxz1obf99f4r",
+   "title": "Spicy Pink",
+   "type": "Mangá",
+   "series": "Spicy Pink",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Spicy-Pink-01.webp",
+   "subtitle": "",
+   "author": "Wataru Yoshizumi",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964557304,
+   "file": "capas/Spicy-Pink-01.webp"
+  },
+  {
+   "id": "mxz1obf9i806",
+   "title": "Spicy Pink",
+   "type": "Mangá",
+   "series": "Spicy Pink",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Spicy-Pink-02.webp",
+   "subtitle": "",
+   "author": "Wataru Yoshizumi",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964557304,
+   "file": "capas/Spicy-Pink-02.webp"
+  },
+  {
+   "id": "mxz1p0aqu39a",
+   "title": "Dawn – Tsumetai-te",
+   "type": "Mangá",
+   "series": "Dawn – Tsumetai-te",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Dawn-Tsumetai-te-01.webp",
+   "subtitle": "",
+   "author": "Shinshu Ueda",
+   "publisher": "Nova Sampa",
+   "notes": "",
+   "updated": 1797964589369,
+   "file": "capas/Dawn-Tsumetai-te-01.webp"
+  },
+  {
+   "id": "mxz1p0aqvw8r",
+   "title": "Dawn – Tsumetai-te",
+   "type": "Mangá",
+   "series": "Dawn – Tsumetai-te",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Dawn-Tsumetai-te-02.webp",
+   "subtitle": "",
+   "author": "Shinshu Ueda",
+   "publisher": "Nova Sampa",
+   "notes": "",
+   "updated": 1797964589369,
+   "file": "capas/Dawn-Tsumetai-te-02.webp"
+  },
+  {
+   "id": "mxz1p0aqtlpu",
+   "title": "Dawn – Tsumetai-te",
+   "type": "Mangá",
+   "series": "Dawn – Tsumetai-te",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Dawn-Tsumetai-te-03.webp",
+   "subtitle": "",
+   "author": "Shinshu Ueda",
+   "publisher": "Nova Sampa",
+   "notes": "",
+   "updated": 1797964589369,
+   "file": "capas/Dawn-Tsumetai-te-03.webp"
+  },
+  {
+   "id": "mxz1p0aqwq3y",
+   "title": "Dawn – Tsumetai-te",
+   "type": "Mangá",
+   "series": "Dawn – Tsumetai-te",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Dawn-Tsumetai-te-04.webp",
+   "subtitle": "",
+   "author": "Shinshu Ueda",
+   "publisher": "Nova Sampa",
+   "notes": "",
+   "updated": 1797964589369,
+   "file": "capas/Dawn-Tsumetai-te-04.webp"
+  },
+  {
+   "id": "mxz1p0aq568r",
+   "title": "Dawn – Tsumetai-te",
+   "type": "Mangá",
+   "series": "Dawn – Tsumetai-te",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Dawn-Tsumetai-te-05.webp",
+   "subtitle": "",
+   "author": "Shinshu Ueda",
+   "publisher": "Nova Sampa",
+   "notes": "",
+   "updated": 1797964589369,
+   "file": "capas/Dawn-Tsumetai-te-05.webp"
+  },
+  {
+   "id": "mxz1p0aqp9i6",
+   "title": "Dawn – Tsumetai-te",
+   "type": "Mangá",
+   "series": "Dawn – Tsumetai-te",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Dawn-Tsumetai-te-06.webp",
+   "subtitle": "",
+   "author": "Shinshu Ueda",
+   "publisher": "Nova Sampa",
+   "notes": "",
+   "updated": 1797964589369,
+   "file": "capas/Dawn-Tsumetai-te-06.webp"
+  },
+  {
+   "id": "mxz1q4w6doea",
+   "title": "The Wedding Eve – A Véspera do Casamento e Outras Histórias",
+   "type": "Mangá",
+   "series": "The Wedding Eve – A Véspera do Casamento e Outras Histórias",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/The-Wedding-Eve-A-Vespera-do-Casamento-e-Outras-Historias-01.webp",
+   "subtitle": "",
+   "author": "Hozumi",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964642128,
+   "file": "capas/The-Wedding-Eve-A-Vespera-do-Casamento-e-Outras-Historias-01.webp"
+  },
+  {
+   "id": "mxz1qivmt5v9",
+   "title": "Helter Skelter",
+   "type": "Mangá",
+   "series": "Helter Skelter",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Helter-Skelter-01.webp",
+   "subtitle": "",
+   "author": "Kyoko Okazaki",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964660322,
+   "file": "capas/Helter-Skelter-01.webp"
+  },
+  {
+   "id": "mxz1qto8fz6v",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-01.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-01.webp"
+  },
+  {
+   "id": "mxz1qto88uqz",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-02.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-02.webp"
+  },
+  {
+   "id": "mxz1qto88phe",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-03.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-03.webp"
+  },
+  {
+   "id": "mxz1qto8v31e",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-04.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-04.webp"
+  },
+  {
+   "id": "mxz1qto8llka",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-05.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-05.webp"
+  },
+  {
+   "id": "mxz1qto80zo2",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-06.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-06.webp"
+  },
+  {
+   "id": "mxz1qto8utyp",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-07.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-07.webp"
+  },
+  {
+   "id": "mxz1qto9sjql",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-08.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-08.webp"
+  },
+  {
+   "id": "mxz1qto9oy6i",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 9,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-09.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-09.webp"
+  },
+  {
+   "id": "mxz1qto9gf08",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 10,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-10.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-10.webp"
+  },
+  {
+   "id": "mxz1qto9ye9z",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 11,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-11.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-11.webp"
+  },
+  {
+   "id": "mxz1qto9qocy",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 12,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-12.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-12.webp"
+  },
+  {
+   "id": "mxz1qto9lm55",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 13,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-13.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-13.webp"
+  },
+  {
+   "id": "mxz1qto98gfj",
+   "title": "Wotakoi – O Amor é Difícil para Otakus",
+   "type": "Mangá",
+   "series": "Wotakoi – O Amor é Difícil para Otakus",
+   "volume": 14,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-14.webp",
+   "subtitle": "",
+   "author": "Fujita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964673747,
+   "file": "capas/Wotakoi-O-Amor-e-Dificil-para-Otakus-14.webp"
+  },
+  {
+   "id": "mxz1roqsiruf",
+   "title": "Game – Jogo Proibido",
+   "type": "Mangá",
+   "series": "Game – Jogo Proibido",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Game-Jogo-Proibido-01.webp",
+   "subtitle": "",
+   "author": "Mai Nishikata",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964714369,
+   "file": "capas/Game-Jogo-Proibido-01.webp"
+  },
+  {
+   "id": "mxz1roqswkqw",
+   "title": "Game – Jogo Proibido",
+   "type": "Mangá",
+   "series": "Game – Jogo Proibido",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Game-Jogo-Proibido-02.webp",
+   "subtitle": "",
+   "author": "Mai Nishikata",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964714369,
+   "file": "capas/Game-Jogo-Proibido-02.webp"
+  },
+  {
+   "id": "mxz1roqsfq2m",
+   "title": "Game – Jogo Proibido",
+   "type": "Mangá",
+   "series": "Game – Jogo Proibido",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Game-Jogo-Proibido-03.webp",
+   "subtitle": "",
+   "author": "Mai Nishikata",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964714369,
+   "file": "capas/Game-Jogo-Proibido-03.webp"
+  },
+  {
+   "id": "mxz1roqs3o8b",
+   "title": "Game – Jogo Proibido",
+   "type": "Mangá",
+   "series": "Game – Jogo Proibido",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Game-Jogo-Proibido-04.webp",
+   "subtitle": "",
+   "author": "Mai Nishikata",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964714369,
+   "file": "capas/Game-Jogo-Proibido-04.webp"
+  },
+  {
+   "id": "mxz1roqs0odm",
+   "title": "Game – Jogo Proibido",
+   "type": "Mangá",
+   "series": "Game – Jogo Proibido",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Game-Jogo-Proibido-05.webp",
+   "subtitle": "",
+   "author": "Mai Nishikata",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964714369,
+   "file": "capas/Game-Jogo-Proibido-05.webp"
+  },
+  {
+   "id": "mxz1s121g0gp",
+   "title": "A Sala de Aula que Derreteu",
+   "type": "Mangá",
+   "series": "A Sala de Aula que Derreteu",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/A-Sala-de-Aula-que-Derreteu-01.webp",
+   "subtitle": "",
+   "author": "Junji Ito",
+   "publisher": "Pipoca & Nanquim",
+   "notes": "",
+   "updated": 1797964730547,
+   "file": "capas/A-Sala-de-Aula-que-Derreteu-01.webp"
+  },
+  {
+   "id": "mxz1senmotsw",
+   "title": "My Broken Mariko",
+   "type": "Mangá",
+   "series": "My Broken Mariko",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/My-Broken-Mariko-01.webp",
+   "subtitle": "",
+   "author": "Waka Hirako",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964748121,
+   "file": "capas/My-Broken-Mariko-01.webp"
+  },
+  {
+   "id": "mxz1sq6exu3w",
+   "title": "Diário De Uma Cidade Litorânea",
+   "type": "Mangá",
+   "series": "Diário De Uma Cidade Litorânea",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Diario-De-Uma-Cidade-Litoranea-01.webp",
+   "subtitle": "",
+   "author": "Akimi Yoshida",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964762780,
+   "file": "capas/Diario-De-Uma-Cidade-Litoranea-01.webp"
+  },
+  {
+   "id": "mxz1sq6fjjct",
+   "title": "Diário De Uma Cidade Litorânea",
+   "type": "Mangá",
+   "series": "Diário De Uma Cidade Litorânea",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Diario-De-Uma-Cidade-Litoranea-02.webp",
+   "subtitle": "",
+   "author": "Akimi Yoshida",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964762780,
+   "file": "capas/Diario-De-Uma-Cidade-Litoranea-02.webp"
+  },
+  {
+   "id": "mxz1sq6fmw7t",
+   "title": "Diário De Uma Cidade Litorânea",
+   "type": "Mangá",
+   "series": "Diário De Uma Cidade Litorânea",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Diario-De-Uma-Cidade-Litoranea-03.webp",
+   "subtitle": "",
+   "author": "Akimi Yoshida",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964762780,
+   "file": "capas/Diario-De-Uma-Cidade-Litoranea-03.webp"
+  },
+  {
+   "id": "mxz1sq6fr3ik",
+   "title": "Diário De Uma Cidade Litorânea",
+   "type": "Mangá",
+   "series": "Diário De Uma Cidade Litorânea",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Diario-De-Uma-Cidade-Litoranea-04.webp",
+   "subtitle": "",
+   "author": "Akimi Yoshida",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964762780,
+   "file": "capas/Diario-De-Uma-Cidade-Litoranea-04.webp"
+  },
+  {
+   "id": "mxz1sq6fowa7",
+   "title": "Diário De Uma Cidade Litorânea",
+   "type": "Mangá",
+   "series": "Diário De Uma Cidade Litorânea",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Diario-De-Uma-Cidade-Litoranea-05.webp",
+   "subtitle": "",
+   "author": "Akimi Yoshida",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964762780,
+   "file": "capas/Diario-De-Uma-Cidade-Litoranea-05.webp"
+  },
+  {
+   "id": "mxz1sq6f93ko",
+   "title": "Diário De Uma Cidade Litorânea",
+   "type": "Mangá",
+   "series": "Diário De Uma Cidade Litorânea",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Diario-De-Uma-Cidade-Litoranea-06.webp",
+   "subtitle": "",
+   "author": "Akimi Yoshida",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964762780,
+   "file": "capas/Diario-De-Uma-Cidade-Litoranea-06.webp"
+  },
+  {
+   "id": "mxz1sq6fvvqn",
+   "title": "Diário De Uma Cidade Litorânea",
+   "type": "Mangá",
+   "series": "Diário De Uma Cidade Litorânea",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Diario-De-Uma-Cidade-Litoranea-07.webp",
+   "subtitle": "",
+   "author": "Akimi Yoshida",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964762780,
+   "file": "capas/Diario-De-Uma-Cidade-Litoranea-07.webp"
+  },
+  {
+   "id": "mxz1sq6fipoa",
+   "title": "Diário De Uma Cidade Litorânea",
+   "type": "Mangá",
+   "series": "Diário De Uma Cidade Litorânea",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Diario-De-Uma-Cidade-Litoranea-08.webp",
+   "subtitle": "",
+   "author": "Akimi Yoshida",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964762780,
+   "file": "capas/Diario-De-Uma-Cidade-Litoranea-08.webp"
+  },
+  {
+   "id": "mxz1sq6fril3",
+   "title": "Diário De Uma Cidade Litorânea",
+   "type": "Mangá",
+   "series": "Diário De Uma Cidade Litorânea",
+   "volume": 9,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Diario-De-Uma-Cidade-Litoranea-09.webp",
+   "subtitle": "",
+   "author": "Akimi Yoshida",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964762780,
+   "file": "capas/Diario-De-Uma-Cidade-Litoranea-09.webp"
+  },
+  {
+   "id": "mxz1t3nt84bs",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-01.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-01.webp"
+  },
+  {
+   "id": "mxz1t3ntpo76",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-02.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-02.webp"
+  },
+  {
+   "id": "mxz1t3nt4va7",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-03.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-03.webp"
+  },
+  {
+   "id": "mxz1t3ntlj21",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-04.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-04.webp"
+  },
+  {
+   "id": "mxz1t3ntxvdh",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-05.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-05.webp"
+  },
+  {
+   "id": "mxz1t3ntncwa",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-06.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-06.webp"
+  },
+  {
+   "id": "mxz1t3ntbve6",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-07.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-07.webp"
+  },
+  {
+   "id": "mxz1t3ntpbvr",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-08.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-08.webp"
+  },
+  {
+   "id": "mxz1t3ntrbz4",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 9,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-09.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-09.webp"
+  },
+  {
+   "id": "mxz1t3nto40z",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 10,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-10.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-10.webp"
+  },
+  {
+   "id": "mxz1t3nto0n3",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 11,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-11.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-11.webp"
+  },
+  {
+   "id": "mxz1t3nud8tb",
+   "title": "Perfect World",
+   "type": "Mangá",
+   "series": "Perfect World",
+   "volume": 12,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Perfect-World-12.webp",
+   "subtitle": "",
+   "author": "Rie Aruga",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964780167,
+   "file": "capas/Perfect-World-12.webp"
+  },
+  {
+   "id": "mxz1tlvyi4ol",
+   "title": "A Feiticeira do Castelo",
+   "type": "Mangá",
+   "series": "A Feiticeira do Castelo",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/A-Feiticeira-do-Castelo-01.webp",
+   "subtitle": "",
+   "author": "John Tarachine",
+   "publisher": "Mythos",
+   "notes": "",
+   "updated": 1797964804183,
+   "file": "capas/A-Feiticeira-do-Castelo-01.webp"
+  },
+  {
+   "id": "mxz1tlvz9il8",
+   "title": "A Feiticeira do Castelo",
+   "type": "Mangá",
+   "series": "A Feiticeira do Castelo",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/A-Feiticeira-do-Castelo-02.webp",
+   "subtitle": "",
+   "author": "John Tarachine",
+   "publisher": "Mythos",
+   "notes": "",
+   "updated": 1797964804183,
+   "file": "capas/A-Feiticeira-do-Castelo-02.webp"
+  },
+  {
+   "id": "mxz1tlvz72yn",
+   "title": "A Feiticeira do Castelo",
+   "type": "Mangá",
+   "series": "A Feiticeira do Castelo",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/A-Feiticeira-do-Castelo-03.webp",
+   "subtitle": "",
+   "author": "John Tarachine",
+   "publisher": "Mythos",
+   "notes": "",
+   "updated": 1797964804183,
+   "file": "capas/A-Feiticeira-do-Castelo-03.webp"
+  },
+  {
+   "id": "mxz1tlvz982p",
+   "title": "A Feiticeira do Castelo",
+   "type": "Mangá",
+   "series": "A Feiticeira do Castelo",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/A-Feiticeira-do-Castelo-04.webp",
+   "subtitle": "",
+   "author": "John Tarachine",
+   "publisher": "Mythos",
+   "notes": "",
+   "updated": 1797964804183,
+   "file": "capas/A-Feiticeira-do-Castelo-04.webp"
+  },
+  {
+   "id": "mxz1v6ysioa1",
+   "title": "Escamas Azuis: O Segredo da Cidade de Areia",
+   "type": "Mangá",
+   "series": "Escamas Azuis: O Segredo da Cidade de Areia",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Escamas-Azuis-O-Segredo-da-Cidade-de-Areia-01.webp",
+   "subtitle": "",
+   "author": "Yoko Komori",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964878149,
+   "file": "capas/Escamas-Azuis-O-Segredo-da-Cidade-de-Areia-01.webp"
+  },
+  {
+   "id": "mxz1v6ytmhk6",
+   "title": "Escamas Azuis: O Segredo da Cidade de Areia",
+   "type": "Mangá",
+   "series": "Escamas Azuis: O Segredo da Cidade de Areia",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Escamas-Azuis-O-Segredo-da-Cidade-de-Areia-02.webp",
+   "subtitle": "",
+   "author": "Yoko Komori",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964878149,
+   "file": "capas/Escamas-Azuis-O-Segredo-da-Cidade-de-Areia-02.webp"
+  },
+  {
+   "id": "mxz1veijc5kx",
+   "title": "Nas Montanhas do Terror",
+   "type": "Mangá",
+   "series": "Nas Montanhas do Terror",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nas-Montanhas-do-Terror-01.webp",
+   "subtitle": "",
+   "author": "Junpei Azumi; Junji Ito; Akihito Yoshitomi; Mimika Ito; Akemi Inokawa e Daisuke Imai.",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797964887944,
+   "file": "capas/Nas-Montanhas-do-Terror-01.webp"
+  },
+  {
+   "id": "mxz1vkmn2kq2",
+   "title": "Não chame de MISTÉRIO",
+   "type": "Mangá",
+   "series": "Não chame de MISTÉRIO",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nao-chame-de-MISTERIO-01.webp",
+   "subtitle": "",
+   "author": "Yumi Tamura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964895374,
+   "file": "capas/Nao-chame-de-MISTERIO-01.webp"
+  },
+  {
+   "id": "mxz1vkmoz3mr",
+   "title": "Não chame de MISTÉRIO",
+   "type": "Mangá",
+   "series": "Não chame de MISTÉRIO",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nao-chame-de-MISTERIO-02.webp",
+   "subtitle": "",
+   "author": "Yumi Tamura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964895374,
+   "file": "capas/Nao-chame-de-MISTERIO-02.webp"
+  },
+  {
+   "id": "mxz1vkmoqsz2",
+   "title": "Não chame de MISTÉRIO",
+   "type": "Mangá",
+   "series": "Não chame de MISTÉRIO",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nao-chame-de-MISTERIO-03.webp",
+   "subtitle": "",
+   "author": "Yumi Tamura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964895374,
+   "file": "capas/Nao-chame-de-MISTERIO-03.webp"
+  },
+  {
+   "id": "mxz1vkmotq8n",
+   "title": "Não chame de MISTÉRIO",
+   "type": "Mangá",
+   "series": "Não chame de MISTÉRIO",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nao-chame-de-MISTERIO-04.webp",
+   "subtitle": "",
+   "author": "Yumi Tamura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964895374,
+   "file": "capas/Nao-chame-de-MISTERIO-04.webp"
+  },
+  {
+   "id": "mxz1vkmo94u5",
+   "title": "Não chame de MISTÉRIO",
+   "type": "Mangá",
+   "series": "Não chame de MISTÉRIO",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nao-chame-de-MISTERIO-05.webp",
+   "subtitle": "",
+   "author": "Yumi Tamura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964895374,
+   "file": "capas/Nao-chame-de-MISTERIO-05.webp"
+  },
+  {
+   "id": "mxz1vkmo2rue",
+   "title": "Não chame de MISTÉRIO",
+   "type": "Mangá",
+   "series": "Não chame de MISTÉRIO",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nao-chame-de-MISTERIO-06.webp",
+   "subtitle": "",
+   "author": "Yumi Tamura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964895374,
+   "file": "capas/Nao-chame-de-MISTERIO-06.webp"
+  },
+  {
+   "id": "mxz1vkmo2cry",
+   "title": "Não chame de MISTÉRIO",
+   "type": "Mangá",
+   "series": "Não chame de MISTÉRIO",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nao-chame-de-MISTERIO-07.webp",
+   "subtitle": "",
+   "author": "Yumi Tamura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964895374,
+   "file": "capas/Nao-chame-de-MISTERIO-07.webp"
+  },
+  {
+   "id": "mxz1vkmox5db",
+   "title": "Não chame de MISTÉRIO",
+   "type": "Mangá",
+   "series": "Não chame de MISTÉRIO",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nao-chame-de-MISTERIO-08.webp",
+   "subtitle": "",
+   "author": "Yumi Tamura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964895374,
+   "file": "capas/Nao-chame-de-MISTERIO-08.webp"
+  },
+  {
+   "id": "mxz1vkmovddf",
+   "title": "Não chame de MISTÉRIO",
+   "type": "Mangá",
+   "series": "Não chame de MISTÉRIO",
+   "volume": 9,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nao-chame-de-MISTERIO-09.webp",
+   "subtitle": "",
+   "author": "Yumi Tamura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964895374,
+   "file": "capas/Nao-chame-de-MISTERIO-09.webp"
+  },
+  {
+   "id": "mxz1vkmouxpp",
+   "title": "Não chame de MISTÉRIO",
+   "type": "Mangá",
+   "series": "Não chame de MISTÉRIO",
+   "volume": 10,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nao-chame-de-MISTERIO-10.webp",
+   "subtitle": "",
+   "author": "Yumi Tamura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797964895374,
+   "file": "capas/Nao-chame-de-MISTERIO-10.webp"
+  },
+  {
+   "id": "mxz1vwx248op",
+   "title": "Centauros",
+   "type": "Mangá",
+   "series": "Centauros",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Centauros-01.webp",
+   "subtitle": "",
+   "author": "Ryo Sumiyoshi",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797964911789,
+   "file": "capas/Centauros-01.webp"
+  },
+  {
+   "id": "mxz1vwx322fn",
+   "title": "Centauros",
+   "type": "Mangá",
+   "series": "Centauros",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Centauros-02.webp",
+   "subtitle": "",
+   "author": "Ryo Sumiyoshi",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797964911789,
+   "file": "capas/Centauros-02.webp"
+  },
+  {
+   "id": "mxz1vwx3ra2z",
+   "title": "Centauros",
+   "type": "Mangá",
+   "series": "Centauros",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Centauros-03.webp",
+   "subtitle": "",
+   "author": "Ryo Sumiyoshi",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797964911789,
+   "file": "capas/Centauros-03.webp"
+  },
+  {
+   "id": "mxz1w547ds8q",
+   "title": "Magical Angel Creamy Mami e a Princesinha Mimada",
+   "type": "Mangá",
+   "series": "Magical Angel Creamy Mami e a Princesinha Mimada",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Magical-Angel-Creamy-Mami-e-a-Princesinha-Mimada-01.webp",
+   "subtitle": "",
+   "author": "Emi Mitsuki",
+   "publisher": "MPEG",
+   "notes": "",
+   "updated": 1797964922377,
+   "file": "capas/Magical-Angel-Creamy-Mami-e-a-Princesinha-Mimada-01.webp"
+  },
+  {
+   "id": "mxz1w548m8cz",
+   "title": "Magical Angel Creamy Mami e a Princesinha Mimada",
+   "type": "Mangá",
+   "series": "Magical Angel Creamy Mami e a Princesinha Mimada",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Magical-Angel-Creamy-Mami-e-a-Princesinha-Mimada-02.webp",
+   "subtitle": "",
+   "author": "Emi Mitsuki",
+   "publisher": "MPEG",
+   "notes": "",
+   "updated": 1797964922377,
+   "file": "capas/Magical-Angel-Creamy-Mami-e-a-Princesinha-Mimada-02.webp"
+  },
+  {
+   "id": "mxz1w5488bma",
+   "title": "Magical Angel Creamy Mami e a Princesinha Mimada",
+   "type": "Mangá",
+   "series": "Magical Angel Creamy Mami e a Princesinha Mimada",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Magical-Angel-Creamy-Mami-e-a-Princesinha-Mimada-03.webp",
+   "subtitle": "",
+   "author": "Emi Mitsuki",
+   "publisher": "MPEG",
+   "notes": "",
+   "updated": 1797964922377,
+   "file": "capas/Magical-Angel-Creamy-Mami-e-a-Princesinha-Mimada-03.webp"
+  },
+  {
+   "id": "mxz1w5484h1k",
+   "title": "Magical Angel Creamy Mami e a Princesinha Mimada",
+   "type": "Mangá",
+   "series": "Magical Angel Creamy Mami e a Princesinha Mimada",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Magical-Angel-Creamy-Mami-e-a-Princesinha-Mimada-04.webp",
+   "subtitle": "",
+   "author": "Emi Mitsuki",
+   "publisher": "MPEG",
+   "notes": "",
+   "updated": 1797964922377,
+   "file": "capas/Magical-Angel-Creamy-Mami-e-a-Princesinha-Mimada-04.webp"
+  },
+  {
+   "id": "mxz1wdbgqjvp",
+   "title": "Os Dias de Folga do Vilão",
+   "type": "Mangá",
+   "series": "Os Dias de Folga do Vilão",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Os-Dias-de-Folga-do-Vilao-01.webp",
+   "subtitle": "",
+   "author": "Yuu Morikawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964932806,
+   "file": "capas/Os-Dias-de-Folga-do-Vilao-01.webp"
+  },
+  {
+   "id": "mxz1wdbgxqgp",
+   "title": "Os Dias de Folga do Vilão",
+   "type": "Mangá",
+   "series": "Os Dias de Folga do Vilão",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Os-Dias-de-Folga-do-Vilao-02.webp",
+   "subtitle": "",
+   "author": "Yuu Morikawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964932806,
+   "file": "capas/Os-Dias-de-Folga-do-Vilao-02.webp"
+  },
+  {
+   "id": "mxz1wdbggc43",
+   "title": "Os Dias de Folga do Vilão",
+   "type": "Mangá",
+   "series": "Os Dias de Folga do Vilão",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Os-Dias-de-Folga-do-Vilao-03.webp",
+   "subtitle": "",
+   "author": "Yuu Morikawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964932806,
+   "file": "capas/Os-Dias-de-Folga-do-Vilao-03.webp"
+  },
+  {
+   "id": "mxz1wdbgx2i3",
+   "title": "Os Dias de Folga do Vilão",
+   "type": "Mangá",
+   "series": "Os Dias de Folga do Vilão",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Os-Dias-de-Folga-do-Vilao-04.webp",
+   "subtitle": "",
+   "author": "Yuu Morikawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964932806,
+   "file": "capas/Os-Dias-de-Folga-do-Vilao-04.webp"
+  },
+  {
+   "id": "mxz1wdbg1z6m",
+   "title": "Os Dias de Folga do Vilão",
+   "type": "Mangá",
+   "series": "Os Dias de Folga do Vilão",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Os-Dias-de-Folga-do-Vilao-05.webp",
+   "subtitle": "",
+   "author": "Yuu Morikawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964932806,
+   "file": "capas/Os-Dias-de-Folga-do-Vilao-05.webp"
+  },
+  {
+   "id": "mxz1wdbgx1ww",
+   "title": "Os Dias de Folga do Vilão",
+   "type": "Mangá",
+   "series": "Os Dias de Folga do Vilão",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Os-Dias-de-Folga-do-Vilao-06.webp",
+   "subtitle": "",
+   "author": "Yuu Morikawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964932806,
+   "file": "capas/Os-Dias-de-Folga-do-Vilao-06.webp"
+  },
+  {
+   "id": "mxz1wdbgver4",
+   "title": "Os Dias de Folga do Vilão",
+   "type": "Mangá",
+   "series": "Os Dias de Folga do Vilão",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Os-Dias-de-Folga-do-Vilao-07.webp",
+   "subtitle": "",
+   "author": "Yuu Morikawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964932806,
+   "file": "capas/Os-Dias-de-Folga-do-Vilao-07.webp"
+  },
+  {
+   "id": "mxz1wdbgsat1",
+   "title": "Os Dias de Folga do Vilão",
+   "type": "Mangá",
+   "series": "Os Dias de Folga do Vilão",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Os-Dias-de-Folga-do-Vilao-08.webp",
+   "subtitle": "",
+   "author": "Yuu Morikawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964932806,
+   "file": "capas/Os-Dias-de-Folga-do-Vilao-08.webp"
+  },
+  {
+   "id": "mxz1wnl2bh9t",
+   "title": "Blank Canvas",
+   "type": "Mangá",
+   "series": "Blank Canvas",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Blank-Canvas-01.webp",
+   "subtitle": "",
+   "author": "Akiko Higashimura",
+   "publisher": "Devir",
+   "notes": "",
+   "updated": 1797964945941,
+   "file": "capas/Blank-Canvas-01.webp"
+  },
+  {
+   "id": "mxz1wnl39o5l",
+   "title": "Blank Canvas",
+   "type": "Mangá",
+   "series": "Blank Canvas",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Blank-Canvas-02.webp",
+   "subtitle": "",
+   "author": "Akiko Higashimura",
+   "publisher": "Devir",
+   "notes": "",
+   "updated": 1797964945941,
+   "file": "capas/Blank-Canvas-02.webp"
+  },
+  {
+   "id": "mxz1wzxn2tsy",
+   "title": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "type": "Mangá",
+   "series": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-01.webp",
+   "subtitle": "",
+   "author": "Miyuki Tonogaya",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964961993,
+   "file": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-01.webp"
+  },
+  {
+   "id": "mxz1wzxnl2ou",
+   "title": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "type": "Mangá",
+   "series": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-02.webp",
+   "subtitle": "",
+   "author": "Miyuki Tonogaya",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964961993,
+   "file": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-02.webp"
+  },
+  {
+   "id": "mxz1wzxod3l2",
+   "title": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "type": "Mangá",
+   "series": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-03.webp",
+   "subtitle": "",
+   "author": "Miyuki Tonogaya",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964961993,
+   "file": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-03.webp"
+  },
+  {
+   "id": "mxz1wzxovc14",
+   "title": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "type": "Mangá",
+   "series": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-04.webp",
+   "subtitle": "",
+   "author": "Miyuki Tonogaya",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964961993,
+   "file": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-04.webp"
+  },
+  {
+   "id": "mxz1wzxopw6d",
+   "title": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "type": "Mangá",
+   "series": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-05.webp",
+   "subtitle": "",
+   "author": "Miyuki Tonogaya",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964961993,
+   "file": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-05.webp"
+  },
+  {
+   "id": "mxz1wzxoym8l",
+   "title": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "type": "Mangá",
+   "series": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-06.webp",
+   "subtitle": "",
+   "author": "Miyuki Tonogaya",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964961993,
+   "file": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-06.webp"
+  },
+  {
+   "id": "mxz1wzxop6d5",
+   "title": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "type": "Mangá",
+   "series": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-07.webp",
+   "subtitle": "",
+   "author": "Miyuki Tonogaya",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964961993,
+   "file": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-07.webp"
+  },
+  {
+   "id": "mxz1wzxoamia",
+   "title": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "type": "Mangá",
+   "series": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-08.webp",
+   "subtitle": "",
+   "author": "Miyuki Tonogaya",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964961993,
+   "file": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-08.webp"
+  },
+  {
+   "id": "mxz1wzxovk8j",
+   "title": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "type": "Mangá",
+   "series": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "volume": 9,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-09.webp",
+   "subtitle": "",
+   "author": "Miyuki Tonogaya",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964961993,
+   "file": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-09.webp"
+  },
+  {
+   "id": "mxz1wzxo2gqe",
+   "title": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "type": "Mangá",
+   "series": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "volume": 10,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-10.webp",
+   "subtitle": "",
+   "author": "Miyuki Tonogaya",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964961993,
+   "file": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-10.webp"
+  },
+  {
+   "id": "mxz1wzxoc283",
+   "title": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "type": "Mangá",
+   "series": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "volume": 11,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-11.webp",
+   "subtitle": "",
+   "author": "Miyuki Tonogaya",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797964961993,
+   "file": "capas/O-Homem-De-Gelo-E-Sua-Fria-Colega-De-Trabalho-11.webp"
+  },
+  {
+   "id": "mxz1xbpziavd",
+   "title": "Nodame Cantabile",
+   "type": "Mangá",
+   "series": "Nodame Cantabile",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nodame-Cantabile-01.webp",
+   "subtitle": "",
+   "author": "Tomoko Ninomiya",
+   "publisher": "MPEG",
+   "notes": "",
+   "updated": 1797964977429,
+   "file": "capas/Nodame-Cantabile-01.webp"
+  },
+  {
+   "id": "mxz1xbpz5vdf",
+   "title": "Nodame Cantabile",
+   "type": "Mangá",
+   "series": "Nodame Cantabile",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nodame-Cantabile-02.webp",
+   "subtitle": "",
+   "author": "Tomoko Ninomiya",
+   "publisher": "MPEG",
+   "notes": "",
+   "updated": 1797964977429,
+   "file": "capas/Nodame-Cantabile-02.webp"
+  },
+  {
+   "id": "mxz1xbpzt49e",
+   "title": "Nodame Cantabile",
+   "type": "Mangá",
+   "series": "Nodame Cantabile",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nodame-Cantabile-03.webp",
+   "subtitle": "",
+   "author": "Tomoko Ninomiya",
+   "publisher": "MPEG",
+   "notes": "",
+   "updated": 1797964977429,
+   "file": "capas/Nodame-Cantabile-03.webp"
+  },
+  {
+   "id": "mxz1xbpztrkp",
+   "title": "Nodame Cantabile",
+   "type": "Mangá",
+   "series": "Nodame Cantabile",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nodame-Cantabile-04.webp",
+   "subtitle": "",
+   "author": "Tomoko Ninomiya",
+   "publisher": "MPEG",
+   "notes": "",
+   "updated": 1797964977429,
+   "file": "capas/Nodame-Cantabile-04.webp"
+  },
+  {
+   "id": "mxz1xbpzq9yr",
+   "title": "Nodame Cantabile",
+   "type": "Mangá",
+   "series": "Nodame Cantabile",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Nodame-Cantabile-05.webp",
+   "subtitle": "",
+   "author": "Tomoko Ninomiya",
+   "publisher": "MPEG",
+   "notes": "",
+   "updated": 1797964977429,
+   "file": "capas/Nodame-Cantabile-05.webp"
+  },
+  {
+   "id": "mxz1xk2smjjb",
+   "title": "Minha Fuga Alcoólica da Realidade",
+   "type": "Mangá",
+   "series": "Minha Fuga Alcoólica da Realidade",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Minha-Fuga-Alcoolica-da-Realidade-01.webp",
+   "subtitle": "",
+   "author": "Kabi Nagata",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797964988449,
+   "file": "capas/Minha-Fuga-Alcoolica-da-Realidade-01.webp"
+  },
+  {
+   "id": "mxz1y3c69c99",
+   "title": "ON/OFF: Entre O Profissional e o Pessoal",
+   "type": "Mangá",
+   "series": "ON/OFF: Entre O Profissional e o Pessoal",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/ON-OFF-Entre-O-Profissional-e-o-Pessoal-01.webp",
+   "subtitle": "",
+   "author": "Shinnosuke Kanazawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797965013246,
+   "file": "capas/ON-OFF-Entre-O-Profissional-e-o-Pessoal-01.webp"
+  },
+  {
+   "id": "mxz1y3c65t5j",
+   "title": "ON/OFF: Entre O Profissional e o Pessoal",
+   "type": "Mangá",
+   "series": "ON/OFF: Entre O Profissional e o Pessoal",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/ON-OFF-Entre-O-Profissional-e-o-Pessoal-02.webp",
+   "subtitle": "",
+   "author": "Shinnosuke Kanazawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797965013246,
+   "file": "capas/ON-OFF-Entre-O-Profissional-e-o-Pessoal-02.webp"
+  },
+  {
+   "id": "mxz1y3c7zh1p",
+   "title": "ON/OFF: Entre O Profissional e o Pessoal",
+   "type": "Mangá",
+   "series": "ON/OFF: Entre O Profissional e o Pessoal",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/ON-OFF-Entre-O-Profissional-e-o-Pessoal-03.webp",
+   "subtitle": "",
+   "author": "Shinnosuke Kanazawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797965013246,
+   "file": "capas/ON-OFF-Entre-O-Profissional-e-o-Pessoal-03.webp"
+  },
+  {
+   "id": "mxz1y3c7y4ko",
+   "title": "ON/OFF: Entre O Profissional e o Pessoal",
+   "type": "Mangá",
+   "series": "ON/OFF: Entre O Profissional e o Pessoal",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/ON-OFF-Entre-O-Profissional-e-o-Pessoal-04.webp",
+   "subtitle": "",
+   "author": "Shinnosuke Kanazawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797965013246,
+   "file": "capas/ON-OFF-Entre-O-Profissional-e-o-Pessoal-04.webp"
+  },
+  {
+   "id": "mxz1y3c74bla",
+   "title": "ON/OFF: Entre O Profissional e o Pessoal",
+   "type": "Mangá",
+   "series": "ON/OFF: Entre O Profissional e o Pessoal",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/ON-OFF-Entre-O-Profissional-e-o-Pessoal-05.webp",
+   "subtitle": "",
+   "author": "Shinnosuke Kanazawa",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797965013246,
+   "file": "capas/ON-OFF-Entre-O-Profissional-e-o-Pessoal-05.webp"
+  },
+  {
+   "id": "mxz1yhapluy2",
+   "title": "Correspondência do Fim do Universo",
+   "type": "Mangá",
+   "series": "Correspondência do Fim do Universo",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Correspondencia-do-Fim-do-Universo-01.webp",
+   "subtitle": "",
+   "author": "Menota",
+   "publisher": "Baú Editora",
+   "notes": "",
+   "updated": 1797965031535,
+   "file": "capas/Correspondencia-do-Fim-do-Universo-01.webp"
+  },
+  {
+   "id": "mxz1yn3xsid5",
+   "title": "Dicas de Férias de Um Nobre Gentil",
+   "type": "Mangá",
+   "series": "Dicas de Férias de Um Nobre Gentil",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Dicas-de-Ferias-de-Um-Nobre-Gentil-01.webp",
+   "subtitle": "",
+   "author": "Misaki; Momochi; Sand",
+   "publisher": "MPEG",
+   "notes": "",
+   "updated": 1797965039051,
+   "file": "capas/Dicas-de-Ferias-de-Um-Nobre-Gentil-01.webp"
+  },
+  {
+   "id": "mxz1yn3xd1mc",
+   "title": "Dicas de Férias de Um Nobre Gentil",
+   "type": "Mangá",
+   "series": "Dicas de Férias de Um Nobre Gentil",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Dicas-de-Ferias-de-Um-Nobre-Gentil-02.webp",
+   "subtitle": "",
+   "author": "Misaki; Momochi; Sand",
+   "publisher": "MPEG",
+   "notes": "",
+   "updated": 1797965039051,
+   "file": "capas/Dicas-de-Ferias-de-Um-Nobre-Gentil-02.webp"
+  },
+  {
+   "id": "mxz1z6vgqzzn",
+   "title": "As Aventuras do Tubarãozinho",
+   "type": "Mangá",
+   "series": "As Aventuras do Tubarãozinho",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/As-Aventuras-do-Tubaraozinho-01.webp",
+   "subtitle": "",
+   "author": "Penguin Box",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797965064007,
+   "file": "capas/As-Aventuras-do-Tubaraozinho-01.webp"
+  },
+  {
+   "id": "mxz1z6vhmfgx",
+   "title": "As Aventuras do Tubarãozinho",
+   "type": "Mangá",
+   "series": "As Aventuras do Tubarãozinho",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/As-Aventuras-do-Tubaraozinho-02.webp",
+   "subtitle": "",
+   "author": "Penguin Box",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797965064007,
+   "file": "capas/As-Aventuras-do-Tubaraozinho-02.webp"
+  },
+  {
+   "id": "mxz1zguq0fiw",
+   "title": "Frau Faust",
+   "type": "Mangá",
+   "series": "Frau Faust",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Frau-Faust-01.webp",
+   "subtitle": "",
+   "author": "Kore Yamazaki",
+   "publisher": "Devir",
+   "notes": "",
+   "updated": 1797965076788,
+   "file": "capas/Frau-Faust-01.webp"
+  },
+  {
+   "id": "mxz1zgurexjw",
+   "title": "Frau Faust",
+   "type": "Mangá",
+   "series": "Frau Faust",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Frau-Faust-02.webp",
+   "subtitle": "",
+   "author": "Kore Yamazaki",
+   "publisher": "Devir",
+   "notes": "",
+   "updated": 1797965076788,
+   "file": "capas/Frau-Faust-02.webp"
+  },
+  {
+   "id": "mxz1zph43ie7",
+   "title": "Confins de um Sonho",
+   "type": "Mangá",
+   "series": "Confins de um Sonho",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Confins-de-um-Sonho-01.webp",
+   "subtitle": "",
+   "author": "Yumi Sudo",
+   "publisher": "Pipoca & Nanquim",
+   "notes": "",
+   "updated": 1797965088775,
+   "file": "capas/Confins-de-um-Sonho-01.webp"
+  },
+  {
+   "id": "mxz1zzt04t8t",
+   "title": "Fuja Comigo, Garota!",
+   "type": "Mangá",
+   "series": "Fuja Comigo, Garota!",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Fuja-Comigo-Garota-01.webp",
+   "subtitle": "",
+   "author": "Battan",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797965100698,
+   "file": "capas/Fuja-Comigo-Garota-01.webp"
+  },
+  {
+   "id": "mxz1zzt0cqhx",
+   "title": "Fuja Comigo, Garota!",
+   "type": "Mangá",
+   "series": "Fuja Comigo, Garota!",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Fuja-Comigo-Garota-02.webp",
+   "subtitle": "",
+   "author": "Battan",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797965100698,
+   "file": "capas/Fuja-Comigo-Garota-02.webp"
+  },
+  {
+   "id": "mxz1zzt0mzul",
+   "title": "Fuja Comigo, Garota!",
+   "type": "Mangá",
+   "series": "Fuja Comigo, Garota!",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Fuja-Comigo-Garota-03.webp",
+   "subtitle": "",
+   "author": "Battan",
+   "publisher": "NewPOP",
+   "notes": "",
+   "updated": 1797965100698,
+   "file": "capas/Fuja-Comigo-Garota-03.webp"
+  },
+  {
+   "id": "mxz224jz80w3",
+   "title": "Sua Majestade: O Imperador Hirohito",
+   "type": "Mangá",
+   "series": "Sua Majestade: O Imperador Hirohito",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Sua-Majestade-O-Imperador-Hirohito-01.webp",
+   "subtitle": "",
+   "author": "Haruhiko Shirato; Seigo Tsubaki",
+   "publisher": "Vox Editora",
+   "notes": "",
+   "updated": 1797965201604,
+   "file": "capas/Sua-Majestade-O-Imperador-Hirohito-01.webp"
+  },
+  {
+   "id": "mxz22pjrc79x",
+   "title": "A História de Buda em Mangá",
+   "type": "Mangá",
+   "series": "A História de Buda em Mangá",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/A-Historia-de-Buda-em-Manga-01.webp",
+   "subtitle": "",
+   "author": "Hisashi Ohta (太田 寿)",
+   "publisher": "Centro de Pesquisas Culturais do Oriente / Satry / Telucazu Edições",
+   "notes": "",
+   "updated": 1797965228830,
+   "file": "capas/A-Historia-de-Buda-em-Manga-01.webp"
+  },
+  {
+   "id": "mxz231b99aae",
+   "title": "Super Almanaque Mangá",
+   "type": "Mangá",
+   "series": "Super Almanaque Mangá",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Super-Almanaque-Manga-01.webp",
+   "subtitle": "",
+   "author": "Akihiro Ito; Satoru Akahori  e Rei Omishi ; Takeshi Okano",
+   "publisher": "Mythos",
+   "notes": "",
+   "updated": 1797965244044,
+   "file": "capas/Super-Almanaque-Manga-01.webp"
+  },
+  {
+   "id": "mxz23dr0wvys",
+   "title": "Guerreiros Errantes",
+   "type": "Mangá",
+   "series": "Guerreiros Errantes",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Guerreiros-Errantes-01.webp",
+   "subtitle": "",
+   "author": "Sumi Arisaka",
+   "publisher": "Mythos",
+   "notes": "",
+   "updated": 1797965260219,
+   "file": "capas/Guerreiros-Errantes-01.webp"
+  },
+  {
+   "id": "mxz23q59xy2h",
+   "title": "Speed Racer",
+   "type": "Mangá",
+   "series": "Speed Racer",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Speed-Racer-01.webp",
+   "subtitle": "",
+   "author": "Tatsuo Yoshida",
+   "publisher": "Conrad/ NewPOP",
+   "notes": "",
+   "updated": 1797965276214,
+   "file": "capas/Speed-Racer-01.webp"
+  },
+  {
+   "id": "mxz23q5aep14",
+   "title": "Speed Racer",
+   "type": "Mangá",
+   "series": "Speed Racer · Capas Brasileiras – 2ª Publicação",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Speed-Racer-Capas-Brasileiras-2-Publicacao-01.webp",
+   "subtitle": "",
+   "author": "Tatsuo Yoshida",
+   "publisher": "Conrad/ NewPOP",
+   "notes": "",
+   "updated": 1797965276214,
+   "file": "capas/Speed-Racer-Capas-Brasileiras-2-Publicacao-01.webp"
+  },
+  {
+   "id": "mxz23q5arwp7",
+   "title": "Speed Racer",
+   "type": "Mangá",
+   "series": "Speed Racer · Capas Brasileiras – 2ª Publicação",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Speed-Racer-Capas-Brasileiras-2-Publicacao-02.webp",
+   "subtitle": "",
+   "author": "Tatsuo Yoshida",
+   "publisher": "Conrad/ NewPOP",
+   "notes": "",
+   "updated": 1797965276214,
+   "file": "capas/Speed-Racer-Capas-Brasileiras-2-Publicacao-02.webp"
+  },
+  {
+   "id": "mxz23q5asqo7",
+   "title": "Speed Racer",
+   "type": "Mangá",
+   "series": "Speed Racer · Capas Brasileiras – 2ª Publicação",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Speed-Racer-Capas-Brasileiras-2-Publicacao-03.webp",
+   "subtitle": "",
+   "author": "Tatsuo Yoshida",
+   "publisher": "Conrad/ NewPOP",
+   "notes": "",
+   "updated": 1797965276214,
+   "file": "capas/Speed-Racer-Capas-Brasileiras-2-Publicacao-03.webp"
+  },
+  {
+   "id": "mxz244gzq5d6",
+   "title": "Jam – As Justiceiras",
+   "type": "Mangá",
+   "series": "Jam – As Justiceiras",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Jam-As-Justiceiras-01.webp",
+   "subtitle": "",
+   "author": "Sora Inoue",
+   "publisher": "Opera Gráphica",
+   "notes": "",
+   "updated": 1797965294848,
+   "file": "capas/Jam-As-Justiceiras-01.webp"
+  },
+  {
+   "id": "mxz2653ri5vq",
+   "title": "Star Wars – Uma Nova Esperança",
+   "type": "Mangá",
+   "series": "Star Wars – Uma Nova Esperança",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-Uma-Nova-Esperanca-01.webp",
+   "subtitle": "",
+   "author": "Hisao Tamaki",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965388717,
+   "file": "capas/Star-Wars-Uma-Nova-Esperanca-01.webp"
+  },
+  {
+   "id": "mxz2653rango",
+   "title": "Star Wars – Uma Nova Esperança",
+   "type": "Mangá",
+   "series": "Star Wars – Uma Nova Esperança",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-Uma-Nova-Esperanca-02.webp",
+   "subtitle": "",
+   "author": "Hisao Tamaki",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965388717,
+   "file": "capas/Star-Wars-Uma-Nova-Esperanca-02.webp"
+  },
+  {
+   "id": "mxz2653ssh2z",
+   "title": "Star Wars – Uma Nova Esperança",
+   "type": "Mangá",
+   "series": "Star Wars – Uma Nova Esperança",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-Uma-Nova-Esperanca-03.webp",
+   "subtitle": "",
+   "author": "Hisao Tamaki",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965388717,
+   "file": "capas/Star-Wars-Uma-Nova-Esperanca-03.webp"
+  },
+  {
+   "id": "mxz2653s5rts",
+   "title": "Star Wars – Uma Nova Esperança",
+   "type": "Mangá",
+   "series": "Star Wars – Uma Nova Esperança",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-Uma-Nova-Esperanca-04.webp",
+   "subtitle": "",
+   "author": "Hisao Tamaki",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965388717,
+   "file": "capas/Star-Wars-Uma-Nova-Esperanca-04.webp"
+  },
+  {
+   "id": "mxz2653s7ise",
+   "title": "Star Wars – Uma Nova Esperança",
+   "type": "Mangá",
+   "series": "Star Wars – Uma Nova Esperança · 2ª Publicação – Editora Abril",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-Uma-Nova-Esperanca-2-Publicacao-Editora-Abril-01.webp",
+   "subtitle": "",
+   "author": "Hisao Tamaki",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965388717,
+   "file": "capas/Star-Wars-Uma-Nova-Esperanca-2-Publicacao-Editora-Abril-01.webp"
+  },
+  {
+   "id": "mxz2653stiun",
+   "title": "Star Wars – Uma Nova Esperança",
+   "type": "Mangá",
+   "series": "Star Wars – Uma Nova Esperança · 2ª Publicação – Editora Abril",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-Uma-Nova-Esperanca-2-Publicacao-Editora-Abril-02.webp",
+   "subtitle": "",
+   "author": "Hisao Tamaki",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965388717,
+   "file": "capas/Star-Wars-Uma-Nova-Esperanca-2-Publicacao-Editora-Abril-02.webp"
+  },
+  {
+   "id": "mxz28kdhjbjk",
+   "title": "Star Wars – O Império Contra-Ataca",
+   "type": "Mangá",
+   "series": "Star Wars – O Império Contra-Ataca",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-O-Imperio-Contra-Ataca-01.webp",
+   "subtitle": "",
+   "author": "Toshiki Kudo",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965501846,
+   "file": "capas/Star-Wars-O-Imperio-Contra-Ataca-01.webp"
+  },
+  {
+   "id": "mxz28kdh0lid",
+   "title": "Star Wars – O Império Contra-Ataca",
+   "type": "Mangá",
+   "series": "Star Wars – O Império Contra-Ataca",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-O-Imperio-Contra-Ataca-02.webp",
+   "subtitle": "",
+   "author": "Toshiki Kudo",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965501846,
+   "file": "capas/Star-Wars-O-Imperio-Contra-Ataca-02.webp"
+  },
+  {
+   "id": "mxz28kdho928",
+   "title": "Star Wars – O Império Contra-Ataca",
+   "type": "Mangá",
+   "series": "Star Wars – O Império Contra-Ataca",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-O-Imperio-Contra-Ataca-03.webp",
+   "subtitle": "",
+   "author": "Toshiki Kudo",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965501846,
+   "file": "capas/Star-Wars-O-Imperio-Contra-Ataca-03.webp"
+  },
+  {
+   "id": "mxz28kdhhood",
+   "title": "Star Wars – O Império Contra-Ataca",
+   "type": "Mangá",
+   "series": "Star Wars – O Império Contra-Ataca",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-O-Imperio-Contra-Ataca-04.webp",
+   "subtitle": "",
+   "author": "Toshiki Kudo",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965501846,
+   "file": "capas/Star-Wars-O-Imperio-Contra-Ataca-04.webp"
+  },
+  {
+   "id": "mxz28kdh71q3",
+   "title": "Star Wars – O Império Contra-Ataca",
+   "type": "Mangá",
+   "series": "Star Wars – O Império Contra-Ataca · 2ª Publicação (Abril)",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-O-Imperio-Contra-Ataca-2-Publicacao-Abril-01.webp",
+   "subtitle": "",
+   "author": "Toshiki Kudo",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965501846,
+   "file": "capas/Star-Wars-O-Imperio-Contra-Ataca-2-Publicacao-Abril-01.webp"
+  },
+  {
+   "id": "mxz28kdha1i9",
+   "title": "Star Wars – O Império Contra-Ataca",
+   "type": "Mangá",
+   "series": "Star Wars – O Império Contra-Ataca · 2ª Publicação (Abril)",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-O-Imperio-Contra-Ataca-2-Publicacao-Abril-02.webp",
+   "subtitle": "",
+   "author": "Toshiki Kudo",
+   "publisher": "JBC / Abril",
+   "notes": "",
+   "updated": 1797965501846,
+   "file": "capas/Star-Wars-O-Imperio-Contra-Ataca-2-Publicacao-Abril-02.webp"
+  },
+  {
+   "id": "mxz295szc2uf",
+   "title": "Star Wars – O Retorno de Jedi",
+   "type": "Mangá",
+   "series": "Star Wars – O Retorno de Jedi",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-O-Retorno-de-Jedi-01.webp",
+   "subtitle": "",
+   "author": "Shin-ichi Hiromoto",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797965529834,
+   "file": "capas/Star-Wars-O-Retorno-de-Jedi-01.webp"
+  },
+  {
+   "id": "mxz295sz12r9",
+   "title": "Star Wars – O Retorno de Jedi",
+   "type": "Mangá",
+   "series": "Star Wars – O Retorno de Jedi",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-O-Retorno-de-Jedi-02.webp",
+   "subtitle": "",
+   "author": "Shin-ichi Hiromoto",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797965529834,
+   "file": "capas/Star-Wars-O-Retorno-de-Jedi-02.webp"
+  },
+  {
+   "id": "mxz295sz3ra4",
+   "title": "Star Wars – O Retorno de Jedi",
+   "type": "Mangá",
+   "series": "Star Wars – O Retorno de Jedi",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-O-Retorno-de-Jedi-03.webp",
+   "subtitle": "",
+   "author": "Shin-ichi Hiromoto",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797965529834,
+   "file": "capas/Star-Wars-O-Retorno-de-Jedi-03.webp"
+  },
+  {
+   "id": "mxz295sz6ed5",
+   "title": "Star Wars – O Retorno de Jedi",
+   "type": "Mangá",
+   "series": "Star Wars – O Retorno de Jedi",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-O-Retorno-de-Jedi-04.webp",
+   "subtitle": "",
+   "author": "Shin-ichi Hiromoto",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797965529834,
+   "file": "capas/Star-Wars-O-Retorno-de-Jedi-04.webp"
+  },
+  {
+   "id": "mxz2a06u6cms",
+   "title": "Mangaká: Lições de Akira Toriyama",
+   "type": "Mangá",
+   "series": "Mangaká: Lições de Akira Toriyama",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Mangaka-Licoes-de-Akira-Toriyama-01.webp",
+   "updated": 1797965581615,
+   "subtitle": "",
+   "author": "Akira Toriyama",
+   "publisher": "Conrad",
+   "notes": "",
+   "file": "capas/Mangaka-Licoes-de-Akira-Toriyama-01.webp"
+  },
+  {
+   "id": "mxz2ak0pvdzl",
+   "title": "Star Wars – A Ameaça Fantasma",
+   "type": "Mangá",
+   "series": "Star Wars – A Ameaça Fantasma",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-A-Ameaca-Fantasma-01.webp",
+   "subtitle": "",
+   "author": "Kia Asamiya",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797965594918,
+   "file": "capas/Star-Wars-A-Ameaca-Fantasma-01.webp"
+  },
+  {
+   "id": "mxz2ak0plxg1",
+   "title": "Star Wars – A Ameaça Fantasma",
+   "type": "Mangá",
+   "series": "Star Wars – A Ameaça Fantasma",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Star-Wars-A-Ameaca-Fantasma-02.webp",
+   "subtitle": "",
+   "author": "Kia Asamiya",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797965594918,
+   "file": "capas/Star-Wars-A-Ameaca-Fantasma-02.webp"
+  },
+  {
+   "id": "mxz2bbz95nn9",
+   "title": "O Xintoísmo em mangá",
+   "type": "Mangá",
+   "series": "O Xintoísmo em mangá",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Xintoismo-em-manga-01.webp",
+   "subtitle": "",
+   "author": "Haruhiko Shirahiko; Takashi Sasanuma",
+   "publisher": "Nsp-Hakkosha",
+   "notes": "",
+   "updated": 1797965631112,
+   "file": "capas/O-Xintoismo-em-manga-01.webp"
+  },
+  {
+   "id": "mxz2c5fwd0uy",
+   "title": "Osamu Tezuka: Uma Biografia Mangá",
+   "type": "Mangá",
+   "series": "Osamu Tezuka: Uma Biografia Mangá",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Osamu-Tezuka-Uma-Biografia-Manga-01.webp",
+   "subtitle": "",
+   "author": "",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797965669271,
+   "file": "capas/Osamu-Tezuka-Uma-Biografia-Manga-01.webp"
+  },
+  {
+   "id": "mxz2c5fw10de",
+   "title": "Osamu Tezuka: Uma Biografia Mangá",
+   "type": "Mangá",
+   "series": "Osamu Tezuka: Uma Biografia Mangá",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Osamu-Tezuka-Uma-Biografia-Manga-02.webp",
+   "subtitle": "",
+   "author": "",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797965669271,
+   "file": "capas/Osamu-Tezuka-Uma-Biografia-Manga-02.webp"
+  },
+  {
+   "id": "mxz2c5fwukdx",
+   "title": "Osamu Tezuka: Uma Biografia Mangá",
+   "type": "Mangá",
+   "series": "Osamu Tezuka: Uma Biografia Mangá",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Osamu-Tezuka-Uma-Biografia-Manga-03.webp",
+   "subtitle": "",
+   "author": "",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797965669271,
+   "file": "capas/Osamu-Tezuka-Uma-Biografia-Manga-03.webp"
+  },
+  {
+   "id": "mxz2c5fw7b6c",
+   "title": "Osamu Tezuka: Uma Biografia Mangá",
+   "type": "Mangá",
+   "series": "Osamu Tezuka: Uma Biografia Mangá",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Osamu-Tezuka-Uma-Biografia-Manga-04.webp",
+   "subtitle": "",
+   "author": "",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797965669271,
+   "file": "capas/Osamu-Tezuka-Uma-Biografia-Manga-04.webp"
+  },
+  {
+   "id": "mxz2chugstl6",
+   "title": "Ring – O Chamado",
+   "type": "Mangá",
+   "series": "Ring – O Chamado",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Ring-O-Chamado-01.webp",
+   "subtitle": "",
+   "author": "Hiroshi Takahashi; Misao Inagaki",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797965685420,
+   "file": "capas/Ring-O-Chamado-01.webp"
+  },
+  {
+   "id": "mxz2chui7bws",
+   "title": "Ring – O Chamado",
+   "type": "Mangá",
+   "series": "Ring – O Chamado",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Ring-O-Chamado-02.webp",
+   "subtitle": "",
+   "author": "Hiroshi Takahashi; Misao Inagaki",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797965685420,
+   "file": "capas/Ring-O-Chamado-02.webp"
+  },
+  {
+   "id": "mxz2deqg0st7",
+   "title": "Cinderalla",
+   "type": "Mangá",
+   "series": "Cinderalla",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Cinderalla-01.webp",
+   "subtitle": "",
+   "author": "Junko Mizuno",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797965727991,
+   "file": "capas/Cinderalla-01.webp"
+  },
+  {
+   "id": "mxz2uw1pz2w3",
+   "title": "Princess Ai",
+   "type": "Mangá",
+   "series": "Princess Ai",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Princess-Ai-01.webp",
+   "subtitle": "",
+   "author": "Courtney Love; DJ Milky; Misaho Kujiradou",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797966543623,
+   "file": "capas/Princess-Ai-01.webp"
+  },
+  {
+   "id": "mxz2uw1p7vlr",
+   "title": "Princess Ai",
+   "type": "Mangá",
+   "series": "Princess Ai",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Princess-Ai-02.webp",
+   "subtitle": "",
+   "author": "Courtney Love; DJ Milky; Misaho Kujiradou",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797966543623,
+   "file": "capas/Princess-Ai-02.webp"
+  },
+  {
+   "id": "mxz2uw1psohh",
+   "title": "Princess Ai",
+   "type": "Mangá",
+   "series": "Princess Ai",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Princess-Ai-03.webp",
+   "subtitle": "",
+   "author": "Courtney Love; DJ Milky; Misaho Kujiradou",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797966543623,
+   "file": "capas/Princess-Ai-03.webp"
+  },
+  {
+   "id": "mxz2vid0otm5",
+   "title": "Yuki – Vingança na Neve / Lady Snowblood",
+   "type": "Mangá",
+   "series": "Yuki – Vingança na Neve / Lady Snowblood",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-01.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797966572220,
+   "file": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-01.webp"
+  },
+  {
+   "id": "mxz2vid1e9u4",
+   "title": "Yuki – Vingança na Neve / Lady Snowblood",
+   "type": "Mangá",
+   "series": "Yuki – Vingança na Neve / Lady Snowblood",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-02.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797966572220,
+   "file": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-02.webp"
+  },
+  {
+   "id": "mxz2vid1vda1",
+   "title": "Yuki – Vingança na Neve / Lady Snowblood",
+   "type": "Mangá",
+   "series": "Yuki – Vingança na Neve / Lady Snowblood",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-03.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797966572220,
+   "file": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-03.webp"
+  },
+  {
+   "id": "mxz2vid1wo0b",
+   "title": "Yuki – Vingança na Neve / Lady Snowblood",
+   "type": "Mangá",
+   "series": "Yuki – Vingança na Neve / Lady Snowblood",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-04.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797966572220,
+   "file": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-04.webp"
+  },
+  {
+   "id": "mxz2vid1l9bh",
+   "title": "Yuki – Vingança na Neve / Lady Snowblood",
+   "type": "Mangá",
+   "series": "Yuki – Vingança na Neve / Lady Snowblood",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-05.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797966572220,
+   "file": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-05.webp"
+  },
+  {
+   "id": "mxz2vid1c9ax",
+   "title": "Yuki – Vingança na Neve / Lady Snowblood",
+   "type": "Mangá",
+   "series": "Yuki – Vingança na Neve / Lady Snowblood",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-06.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797966572220,
+   "file": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-06.webp"
+  },
+  {
+   "id": "mxz2vid1barf",
+   "title": "Yuki – Vingança na Neve / Lady Snowblood",
+   "type": "Mangá",
+   "series": "Yuki – Vingança na Neve / Lady Snowblood · 2ª Publicação (PANINI)",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-2-Publicacao-PANINI-01.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797966572220,
+   "file": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-2-Publicacao-PANINI-01.webp"
+  },
+  {
+   "id": "mxz2vid12bhk",
+   "title": "Yuki – Vingança na Neve / Lady Snowblood",
+   "type": "Mangá",
+   "series": "Yuki – Vingança na Neve / Lady Snowblood · 2ª Publicação (PANINI)",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-2-Publicacao-PANINI-02.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797966572220,
+   "file": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-2-Publicacao-PANINI-02.webp"
+  },
+  {
+   "id": "mxz2vid2ydp2",
+   "title": "Yuki – Vingança na Neve / Lady Snowblood",
+   "type": "Mangá",
+   "series": "Yuki – Vingança na Neve / Lady Snowblood · 2ª Publicação (PANINI)",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-2-Publicacao-PANINI-03.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797966572220,
+   "file": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-2-Publicacao-PANINI-03.webp"
+  },
+  {
+   "id": "mxz2vid2c7w4",
+   "title": "Yuki – Vingança na Neve / Lady Snowblood",
+   "type": "Mangá",
+   "series": "Yuki – Vingança na Neve / Lady Snowblood · 2ª Publicação (PANINI)",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-2-Publicacao-PANINI-04.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797966572220,
+   "file": "capas/Yuki-Vinganca-na-Neve-Lady-Snowblood-2-Publicacao-PANINI-04.webp"
+  },
+  {
+   "id": "mxz2w6nlbsjm",
+   "title": "O Vampiro que Ri / Paraíso – O sorriso do Vampiro",
+   "type": "Mangá",
+   "series": "O Vampiro que Ri / Paraíso – O sorriso do Vampiro",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Vampiro-que-Ri-Paraiso-O-sorriso-do-Vampiro-01.webp",
+   "subtitle": "",
+   "author": "Suehiro Maruo",
+   "publisher": "Conrad / Pipoca & Nanquim",
+   "notes": "",
+   "updated": 1797966603206,
+   "file": "capas/O-Vampiro-que-Ri-Paraiso-O-sorriso-do-Vampiro-01.webp"
+  },
+  {
+   "id": "mxz2w6nmj8tl",
+   "title": "O Vampiro que Ri / Paraíso – O sorriso do Vampiro",
+   "type": "Mangá",
+   "series": "O Vampiro que Ri / Paraíso – O sorriso do Vampiro",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Vampiro-que-Ri-Paraiso-O-sorriso-do-Vampiro-02.webp",
+   "subtitle": "",
+   "author": "Suehiro Maruo",
+   "publisher": "Conrad / Pipoca & Nanquim",
+   "notes": "",
+   "updated": 1797966603206,
+   "file": "capas/O-Vampiro-que-Ri-Paraiso-O-sorriso-do-Vampiro-02.webp"
+  },
+  {
+   "id": "mxz2w6nmchvc",
+   "title": "O Vampiro que Ri / Paraíso – O sorriso do Vampiro",
+   "type": "Mangá",
+   "series": "O Vampiro que Ri / Paraíso – O sorriso do Vampiro · 2ª Publicação (Pipoca & Nanquim)",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Vampiro-que-Ri-Paraiso-O-sorriso-do-Vampiro-2-Publicacao-P.webp",
+   "subtitle": "",
+   "author": "Suehiro Maruo",
+   "publisher": "Conrad / Pipoca & Nanquim",
+   "notes": "",
+   "updated": 1797966603206,
+   "file": "capas/O-Vampiro-que-Ri-Paraiso-O-sorriso-do-Vampiro-2-Publicacao-P.webp"
+  },
+  {
+   "id": "mxz2w6nmghi6",
+   "title": "O Vampiro que Ri / Paraíso – O sorriso do Vampiro",
+   "type": "Mangá",
+   "series": "O Vampiro que Ri / Paraíso – O sorriso do Vampiro · 2ª Publicação (Pipoca & Nanquim)",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Vampiro-que-Ri-Paraiso-O-sorriso-do-Vampiro-2-Publicacao-P-ghi6.webp",
+   "subtitle": "",
+   "author": "Suehiro Maruo",
+   "publisher": "Conrad / Pipoca & Nanquim",
+   "notes": "",
+   "updated": 1797966603206,
+   "file": "capas/O-Vampiro-que-Ri-Paraiso-O-sorriso-do-Vampiro-2-Publicacao-P-ghi6.webp"
+  },
+  {
+   "id": "mxz30on7wtgv",
+   "title": "El Hazard",
+   "type": "Mangá",
+   "series": "El Hazard",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/El-Hazard-01.webp",
+   "subtitle": "",
+   "author": "Hidetomo Tsubura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797966813682,
+   "file": "capas/El-Hazard-01.webp"
+  },
+  {
+   "id": "mxz30on8c7nc",
+   "title": "El Hazard",
+   "type": "Mangá",
+   "series": "El Hazard",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/El-Hazard-02.webp",
+   "subtitle": "",
+   "author": "Hidetomo Tsubura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797966813682,
+   "file": "capas/El-Hazard-02.webp"
+  },
+  {
+   "id": "mxz30on8qy1y",
+   "title": "El Hazard",
+   "type": "Mangá",
+   "series": "El Hazard",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/El-Hazard-03.webp",
+   "subtitle": "",
+   "author": "Hidetomo Tsubura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797966813682,
+   "file": "capas/El-Hazard-03.webp"
+  },
+  {
+   "id": "mxz30on8uk2k",
+   "title": "El Hazard",
+   "type": "Mangá",
+   "series": "El Hazard",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/El-Hazard-04.webp",
+   "subtitle": "",
+   "author": "Hidetomo Tsubura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797966813682,
+   "file": "capas/El-Hazard-04.webp"
+  },
+  {
+   "id": "mxz30on8lcy7",
+   "title": "El Hazard",
+   "type": "Mangá",
+   "series": "El Hazard",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/El-Hazard-05.webp",
+   "subtitle": "",
+   "author": "Hidetomo Tsubura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797966813682,
+   "file": "capas/El-Hazard-05.webp"
+  },
+  {
+   "id": "mxz30on89v54",
+   "title": "El Hazard",
+   "type": "Mangá",
+   "series": "El Hazard",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/El-Hazard-06.webp",
+   "subtitle": "",
+   "author": "Hidetomo Tsubura",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797966813682,
+   "file": "capas/El-Hazard-06.webp"
+  },
+  {
+   "id": "mxz312wd2lxs",
+   "title": "Tempest",
+   "type": "Mangá",
+   "series": "Tempest",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Tempest-01.webp",
+   "subtitle": "",
+   "author": "Senno Knife",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797966832452,
+   "file": "capas/Tempest-01.webp"
+  },
+  {
+   "id": "mxz31ukpsu64",
+   "title": "Lodoss War – A Lenda do Cavaleiro",
+   "type": "Mangá",
+   "series": "Lodoss War – A Lenda do Cavaleiro",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-01.webp",
+   "subtitle": "",
+   "author": "Ryo Mizuno; Masato Matsumoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797966868120,
+   "file": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-01.webp"
+  },
+  {
+   "id": "mxz31ukqbv4x",
+   "title": "Lodoss War – A Lenda do Cavaleiro",
+   "type": "Mangá",
+   "series": "Lodoss War – A Lenda do Cavaleiro",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-02.webp",
+   "subtitle": "",
+   "author": "Ryo Mizuno; Masato Matsumoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797966868120,
+   "file": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-02.webp"
+  },
+  {
+   "id": "mxz31ukqi4ua",
+   "title": "Lodoss War – A Lenda do Cavaleiro",
+   "type": "Mangá",
+   "series": "Lodoss War – A Lenda do Cavaleiro",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-03.webp",
+   "subtitle": "",
+   "author": "Ryo Mizuno; Masato Matsumoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797966868120,
+   "file": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-03.webp"
+  },
+  {
+   "id": "mxz31ukqc6i5",
+   "title": "Lodoss War – A Lenda do Cavaleiro",
+   "type": "Mangá",
+   "series": "Lodoss War – A Lenda do Cavaleiro",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-04.webp",
+   "subtitle": "",
+   "author": "Ryo Mizuno; Masato Matsumoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797966868120,
+   "file": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-04.webp"
+  },
+  {
+   "id": "mxz31ukqfccp",
+   "title": "Lodoss War – A Lenda do Cavaleiro",
+   "type": "Mangá",
+   "series": "Lodoss War – A Lenda do Cavaleiro",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-05.webp",
+   "subtitle": "",
+   "author": "Ryo Mizuno; Masato Matsumoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797966868120,
+   "file": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-05.webp"
+  },
+  {
+   "id": "mxz31ukqcmhs",
+   "title": "Lodoss War – A Lenda do Cavaleiro",
+   "type": "Mangá",
+   "series": "Lodoss War – A Lenda do Cavaleiro",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-06.webp",
+   "subtitle": "",
+   "author": "Ryo Mizuno; Masato Matsumoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797966868120,
+   "file": "capas/Lodoss-War-A-Lenda-do-Cavaleiro-06.webp"
+  },
+  {
+   "id": "mxz32hp6cw2c",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-01.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-01.webp"
+  },
+  {
+   "id": "mxz32hp6dw6x",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-02.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-02.webp"
+  },
+  {
+   "id": "mxz32hp6ryle",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-03.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-03.webp"
+  },
+  {
+   "id": "mxz32hp6qam3",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-04.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-04.webp"
+  },
+  {
+   "id": "mxz32hp7vvvz",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman · 2ª Publicação (Panini)",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-2-Publicacao-Panini-01.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-2-Publicacao-Panini-01.webp"
+  },
+  {
+   "id": "mxz32hp730nt",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman · 2ª Publicação (Panini)",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-2-Publicacao-Panini-02.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-2-Publicacao-Panini-02.webp"
+  },
+  {
+   "id": "mxz32hp7dhvz",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman · 2ª Publicação (Panini)",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-2-Publicacao-Panini-03.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-2-Publicacao-Panini-03.webp"
+  },
+  {
+   "id": "mxz32hp71acq",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman · 2ª Publicação (Panini)",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-2-Publicacao-Panini-04.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-2-Publicacao-Panini-04.webp"
+  },
+  {
+   "id": "mxz32hp7ua4m",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman · 2ª Publicação (Panini)",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-2-Publicacao-Panini-05.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-2-Publicacao-Panini-05.webp"
+  },
+  {
+   "id": "mxz32hp77cp4",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman · 2ª Publicação (Panini)",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-2-Publicacao-Panini-06.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-2-Publicacao-Panini-06.webp"
+  },
+  {
+   "id": "mxz32hp7kpun",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman · 2ª Publicação (Panini)",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-2-Publicacao-Panini-07.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-2-Publicacao-Panini-07.webp"
+  },
+  {
+   "id": "mxz32hp76vns",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman · 2ª Publicação (Panini)",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-2-Publicacao-Panini-08.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-2-Publicacao-Panini-08.webp"
+  },
+  {
+   "id": "mxz32hp7zkfa",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman · 2ª Publicação (Panini)",
+   "volume": 9,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-2-Publicacao-Panini-09.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-2-Publicacao-Panini-09.webp"
+  },
+  {
+   "id": "mxz32hp7cmm1",
+   "title": "Crying Freeman",
+   "type": "Mangá",
+   "series": "Crying Freeman · 2ª Publicação (Panini)",
+   "volume": 10,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Crying-Freeman-2-Publicacao-Panini-10.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Ryoichi Ikegami",
+   "publisher": "Nova Sampa/ Panini",
+   "notes": "",
+   "updated": 1797966897690,
+   "file": "capas/Crying-Freeman-2-Publicacao-Panini-10.webp"
+  },
+  {
+   "id": "mxz35pvcyhyb",
+   "title": "1945",
+   "type": "Mangá",
+   "series": "1945 · 1ª Publicação",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/1945-01.webp",
+   "updated": 1797967078005,
+   "subtitle": "",
+   "author": "Keiko Ichiguchi",
+   "publisher": "NewPOP",
+   "notes": "",
+   "file": "capas/1945-01.webp"
+  },
+  {
+   "id": "mxz37k5qbbka",
+   "title": "Colégio Feminino Bijinzaka",
+   "type": "Mangá",
+   "series": "Colégio Feminino Bijinzaka",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Colegio-Feminino-Bijinzaka-01.webp",
+   "subtitle": "",
+   "author": "Mayumi Yokoyama",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967134691,
+   "file": "capas/Colegio-Feminino-Bijinzaka-01.webp"
+  },
+  {
+   "id": "mxz37k5rxqtm",
+   "title": "Colégio Feminino Bijinzaka",
+   "type": "Mangá",
+   "series": "Colégio Feminino Bijinzaka",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Colegio-Feminino-Bijinzaka-02.webp",
+   "subtitle": "",
+   "author": "Mayumi Yokoyama",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967134691,
+   "file": "capas/Colegio-Feminino-Bijinzaka-02.webp"
+  },
+  {
+   "id": "mxz37k5rbs6l",
+   "title": "Colégio Feminino Bijinzaka",
+   "type": "Mangá",
+   "series": "Colégio Feminino Bijinzaka",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Colegio-Feminino-Bijinzaka-03.webp",
+   "subtitle": "",
+   "author": "Mayumi Yokoyama",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967134691,
+   "file": "capas/Colegio-Feminino-Bijinzaka-03.webp"
+  },
+  {
+   "id": "mxz3fj5uf6jn",
+   "title": "Lodoss War – A Bruxa Cinzenta",
+   "type": "Mangá",
+   "series": "Lodoss War – A Bruxa Cinzenta",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Lodoss-War-A-Bruxa-Cinzenta-01.webp",
+   "subtitle": "",
+   "author": "Ryo Mizuno; Yoshihiko Ochi",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967506653,
+   "file": "capas/Lodoss-War-A-Bruxa-Cinzenta-01.webp"
+  },
+  {
+   "id": "mxz3fj5u8zqk",
+   "title": "Lodoss War – A Bruxa Cinzenta",
+   "type": "Mangá",
+   "series": "Lodoss War – A Bruxa Cinzenta",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Lodoss-War-A-Bruxa-Cinzenta-02.webp",
+   "subtitle": "",
+   "author": "Ryo Mizuno; Yoshihiko Ochi",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967506653,
+   "file": "capas/Lodoss-War-A-Bruxa-Cinzenta-02.webp"
+  },
+  {
+   "id": "mxz3fj5vud5d",
+   "title": "Lodoss War – A Bruxa Cinzenta",
+   "type": "Mangá",
+   "series": "Lodoss War – A Bruxa Cinzenta",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Lodoss-War-A-Bruxa-Cinzenta-03.webp",
+   "subtitle": "",
+   "author": "Ryo Mizuno; Yoshihiko Ochi",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967506653,
+   "file": "capas/Lodoss-War-A-Bruxa-Cinzenta-03.webp"
+  },
+  {
+   "id": "mxz3fvo9ua5z",
+   "title": "Inu-Neko",
+   "type": "Mangá",
+   "series": "Inu-Neko",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Inu-Neko-01.webp",
+   "subtitle": "",
+   "author": "Kyo Hatsuki",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967522884,
+   "file": "capas/Inu-Neko-01.webp"
+  },
+  {
+   "id": "mxz3fvo9zjxa",
+   "title": "Inu-Neko",
+   "type": "Mangá",
+   "series": "Inu-Neko",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Inu-Neko-02.webp",
+   "subtitle": "",
+   "author": "Kyo Hatsuki",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967522884,
+   "file": "capas/Inu-Neko-02.webp"
+  },
+  {
+   "id": "mxz3fvo9qu79",
+   "title": "Inu-Neko",
+   "type": "Mangá",
+   "series": "Inu-Neko",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Inu-Neko-03.webp",
+   "subtitle": "",
+   "author": "Kyo Hatsuki",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967522884,
+   "file": "capas/Inu-Neko-03.webp"
+  },
+  {
+   "id": "mxz3gm1kq46f",
+   "title": "Samurai Executor",
+   "type": "Mangá",
+   "series": "Samurai Executor",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Samurai-Executor-01.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Goseki Kojima",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967556800,
+   "file": "capas/Samurai-Executor-01.webp"
+  },
+  {
+   "id": "mxz3gm1kix85",
+   "title": "Samurai Executor",
+   "type": "Mangá",
+   "series": "Samurai Executor",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Samurai-Executor-02.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Goseki Kojima",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967556800,
+   "file": "capas/Samurai-Executor-02.webp"
+  },
+  {
+   "id": "mxz3gm1knzhv",
+   "title": "Samurai Executor",
+   "type": "Mangá",
+   "series": "Samurai Executor",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Samurai-Executor-03.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Goseki Kojima",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967556800,
+   "file": "capas/Samurai-Executor-03.webp"
+  },
+  {
+   "id": "mxz3gm1kxald",
+   "title": "Samurai Executor",
+   "type": "Mangá",
+   "series": "Samurai Executor",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Samurai-Executor-04.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Goseki Kojima",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967556800,
+   "file": "capas/Samurai-Executor-04.webp"
+  },
+  {
+   "id": "mxz3gm1krd26",
+   "title": "Samurai Executor",
+   "type": "Mangá",
+   "series": "Samurai Executor",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Samurai-Executor-05.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Goseki Kojima",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967556800,
+   "file": "capas/Samurai-Executor-05.webp"
+  },
+  {
+   "id": "mxz3gm1kvvyg",
+   "title": "Samurai Executor",
+   "type": "Mangá",
+   "series": "Samurai Executor",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Samurai-Executor-06.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Goseki Kojima",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967556800,
+   "file": "capas/Samurai-Executor-06.webp"
+  },
+  {
+   "id": "mxz3gm1ktx68",
+   "title": "Samurai Executor",
+   "type": "Mangá",
+   "series": "Samurai Executor",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Samurai-Executor-07.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Goseki Kojima",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967556800,
+   "file": "capas/Samurai-Executor-07.webp"
+  },
+  {
+   "id": "mxz3gm1koogs",
+   "title": "Samurai Executor",
+   "type": "Mangá",
+   "series": "Samurai Executor",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Samurai-Executor-08.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Goseki Kojima",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967556800,
+   "file": "capas/Samurai-Executor-08.webp"
+  },
+  {
+   "id": "mxz3hdhzwehx",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-01.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-01.webp"
+  },
+  {
+   "id": "mxz3hdhz7ilf",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-02.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-02.webp"
+  },
+  {
+   "id": "mxz3hdhz0u67",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-03.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-03.webp"
+  },
+  {
+   "id": "mxz3hdhzxmvg",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-04.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-04.webp"
+  },
+  {
+   "id": "mxz3hdhzxsrh",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-05.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-05.webp"
+  },
+  {
+   "id": "mxz3hdhzn9j4",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-06.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-06.webp"
+  },
+  {
+   "id": "mxz3hdhzaw20",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-07.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-07.webp"
+  },
+  {
+   "id": "mxz3hdhz9tft",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-08.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-08.webp"
+  },
+  {
+   "id": "mxz3hdi0ivhd",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 9,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-09.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-09.webp"
+  },
+  {
+   "id": "mxz3hdi06nug",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 10,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-10.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-10.webp"
+  },
+  {
+   "id": "mxz3hdi0ls9x",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 11,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-11.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-11.webp"
+  },
+  {
+   "id": "mxz3hdi01gxt",
+   "title": "Death Note",
+   "type": "Mangá",
+   "series": "Death Note",
+   "volume": 12,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Death-Note-12.webp",
+   "subtitle": "",
+   "author": "Tsugumi Ohba; Takeshi Obata",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1797967618368,
+   "file": "capas/Death-Note-12.webp"
+  },
+  {
+   "id": "mxz3igsc06ls",
+   "title": "Zettai Kareshi – O Namorado Perfeito",
+   "type": "Mangá",
+   "series": "Zettai Kareshi – O Namorado Perfeito",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Zettai-Kareshi-O-Namorado-Perfeito-01.webp",
+   "subtitle": "",
+   "author": "Yuu Watase",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797967643373,
+   "file": "capas/Zettai-Kareshi-O-Namorado-Perfeito-01.webp"
+  },
+  {
+   "id": "mxz3igscd3yb",
+   "title": "Zettai Kareshi – O Namorado Perfeito",
+   "type": "Mangá",
+   "series": "Zettai Kareshi – O Namorado Perfeito",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Zettai-Kareshi-O-Namorado-Perfeito-02.webp",
+   "subtitle": "",
+   "author": "Yuu Watase",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797967643373,
+   "file": "capas/Zettai-Kareshi-O-Namorado-Perfeito-02.webp"
+  },
+  {
+   "id": "mxz3igsc3pwj",
+   "title": "Zettai Kareshi – O Namorado Perfeito",
+   "type": "Mangá",
+   "series": "Zettai Kareshi – O Namorado Perfeito",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Zettai-Kareshi-O-Namorado-Perfeito-03.webp",
+   "subtitle": "",
+   "author": "Yuu Watase",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797967643373,
+   "file": "capas/Zettai-Kareshi-O-Namorado-Perfeito-03.webp"
+  },
+  {
+   "id": "mxz3igsc2kq2",
+   "title": "Zettai Kareshi – O Namorado Perfeito",
+   "type": "Mangá",
+   "series": "Zettai Kareshi – O Namorado Perfeito",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Zettai-Kareshi-O-Namorado-Perfeito-04.webp",
+   "subtitle": "",
+   "author": "Yuu Watase",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797967643373,
+   "file": "capas/Zettai-Kareshi-O-Namorado-Perfeito-04.webp"
+  },
+  {
+   "id": "mxz3igscjhlp",
+   "title": "Zettai Kareshi – O Namorado Perfeito",
+   "type": "Mangá",
+   "series": "Zettai Kareshi – O Namorado Perfeito",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Zettai-Kareshi-O-Namorado-Perfeito-05.webp",
+   "subtitle": "",
+   "author": "Yuu Watase",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797967643373,
+   "file": "capas/Zettai-Kareshi-O-Namorado-Perfeito-05.webp"
+  },
+  {
+   "id": "mxz3igsc0dh6",
+   "title": "Zettai Kareshi – O Namorado Perfeito",
+   "type": "Mangá",
+   "series": "Zettai Kareshi – O Namorado Perfeito",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Zettai-Kareshi-O-Namorado-Perfeito-06.webp",
+   "subtitle": "",
+   "author": "Yuu Watase",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1797967643373,
+   "file": "capas/Zettai-Kareshi-O-Namorado-Perfeito-06.webp"
+  },
+  {
+   "id": "mxz3ivehar9x",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-01.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-01.webp"
+  },
+  {
+   "id": "mxz3ivehvszf",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-02.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-02.webp"
+  },
+  {
+   "id": "mxz3ivehsp09",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-03.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-03.webp"
+  },
+  {
+   "id": "mxz3iveiavh7",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-04.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-04.webp"
+  },
+  {
+   "id": "mxz3iveiqtr2",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-05.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-05.webp"
+  },
+  {
+   "id": "mxz3ivei1auf",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-06.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-06.webp"
+  },
+  {
+   "id": "mxz3ivei1ulw",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-07.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-07.webp"
+  },
+  {
+   "id": "mxz3iveirysg",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-08.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-08.webp"
+  },
+  {
+   "id": "mxz3iveigtlu",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 9,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-09.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-09.webp"
+  },
+  {
+   "id": "mxz3iveikcuv",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 10,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-10.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-10.webp"
+  },
+  {
+   "id": "mxz3ivei9i6f",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 11,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-11.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-11.webp"
+  },
+  {
+   "id": "mxz3iveibsrq",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 12,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-12.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-12.webp"
+  },
+  {
+   "id": "mxz3ivei08o9",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 13,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-13.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-13.webp"
+  },
+  {
+   "id": "mxz3iveissj9",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 14,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-14.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-14.webp"
+  },
+  {
+   "id": "mxz3ivejpdgd",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 15,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-15.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-15.webp"
+  },
+  {
+   "id": "mxz3iveji3om",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 16,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-16.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-16.webp"
+  },
+  {
+   "id": "mxz3ivejxsfx",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 17,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-17.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-17.webp"
+  },
+  {
+   "id": "mxz3ivejzzt5",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 18,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-18.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-18.webp"
+  },
+  {
+   "id": "mxz3ivejhc16",
+   "title": "Vampire Knight",
+   "type": "Mangá",
+   "series": "Vampire Knight",
+   "volume": 19,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Vampire-Knight-19.webp",
+   "subtitle": "",
+   "author": "Matsuri Hino",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967661549,
+   "file": "capas/Vampire-Knight-19.webp"
+  },
+  {
+   "id": "mxz3labv53s8",
+   "title": "O Estranho Mundo de Jack",
+   "type": "Mangá",
+   "series": "O Estranho Mundo de Jack",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Estranho-Mundo-de-Jack-01.webp",
+   "subtitle": "",
+   "author": "Jun Asuka",
+   "publisher": "",
+   "notes": "",
+   "updated": 1797967775165,
+   "file": "capas/O-Estranho-Mundo-de-Jack-01.webp"
+  },
+  {
+   "id": "mxz3labwqkk4",
+   "title": "O Estranho Mundo de Jack",
+   "type": "Mangá",
+   "series": "O Estranho Mundo de Jack · Capa Brasileira – 2ª Publicação",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Estranho-Mundo-de-Jack-Capa-Brasileira-2-Publicacao-01.webp",
+   "subtitle": "",
+   "author": "Jun Asuka",
+   "publisher": "",
+   "notes": "",
+   "updated": 1797967775165,
+   "file": "capas/O-Estranho-Mundo-de-Jack-Capa-Brasileira-2-Publicacao-01.webp"
+  },
+  {
+   "id": "mxz3mfgw02i1",
+   "title": "Lodoss War – A história de Deedlit",
+   "type": "Mangá",
+   "series": "Lodoss War – A história de Deedlit",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Lodoss-War-A-historia-de-Deedlit-01.webp",
+   "subtitle": "",
+   "author": "Ryo Mizuno ; Setsuko Yoneyama",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967828515,
+   "file": "capas/Lodoss-War-A-historia-de-Deedlit-01.webp"
+  },
+  {
+   "id": "mxz3mfgwabtn",
+   "title": "Lodoss War – A história de Deedlit",
+   "type": "Mangá",
+   "series": "Lodoss War – A história de Deedlit",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Lodoss-War-A-historia-de-Deedlit-02.webp",
+   "subtitle": "",
+   "author": "Ryo Mizuno ; Setsuko Yoneyama",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967828515,
+   "file": "capas/Lodoss-War-A-historia-de-Deedlit-02.webp"
+  },
+  {
+   "id": "mxz3mto0zz73",
+   "title": "Witchblade",
+   "type": "Mangá",
+   "series": "Witchblade",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Witchblade-01.webp",
+   "subtitle": "",
+   "author": "Yasuko Kobayashi ; Kazasa Sumita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967846889,
+   "file": "capas/Witchblade-01.webp"
+  },
+  {
+   "id": "mxz3mto0mgu9",
+   "title": "Witchblade",
+   "type": "Mangá",
+   "series": "Witchblade",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Witchblade-02.webp",
+   "subtitle": "",
+   "author": "Yasuko Kobayashi ; Kazasa Sumita",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1797967846889,
+   "file": "capas/Witchblade-02.webp"
+  },
+  {
+   "id": "mxz3n7yaiv4z",
+   "title": "Cowa!",
+   "type": "Mangá",
+   "series": "Cowa!",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Cowa-01.webp",
+   "subtitle": "",
+   "author": "Akira Toriyama",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797967865424,
+   "file": "capas/Cowa-01.webp"
+  },
+  {
+   "id": "mxz3n7ya4nw3",
+   "title": "Cowa!",
+   "type": "Mangá",
+   "series": "Cowa! · 2ª Publicação (Editora Panini, 2027)",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Cowa-2-Publicacao-Editora-Panini-2027-01.webp",
+   "subtitle": "",
+   "author": "Akira Toriyama",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1797967865424,
+   "file": "capas/Cowa-2-Publicacao-Editora-Panini-2027-01.webp"
   }
  ],
  "meta": {
@@ -82364,6 +86588,1190 @@
    "edition": "Amostra",
    "ord": 2,
    "total": 1
+  },
+  "Socrates In Love": {
+   "work": "Socrates In Love",
+   "edition": "JBC",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/socrates/",
+    "label": "Capa Brasileira",
+    "chk": 1797964442981
+   },
+   "bank": true
+  },
+  "Unordinary Life": {
+   "work": "Unordinary Life",
+   "edition": "Savana",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/unordinary-life/",
+    "label": "Capa Brasileira",
+    "chk": 1797964493482
+   },
+   "bank": true
+  },
+  "Spicy Pink": {
+   "work": "Spicy Pink",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 2,
+   "titles": [
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/spicy-pink/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964558827
+   },
+   "bank": true
+  },
+  "Dawn – Tsumetai-te": {
+   "work": "Dawn – Tsumetai-te",
+   "edition": "Nova Sampa",
+   "ord": 1,
+   "total": 6,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/dawn/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964593893
+   },
+   "bank": true
+  },
+  "The Wedding Eve – A Véspera do Casamento e Outras Histórias": {
+   "work": "The Wedding Eve – A Véspera do Casamento e Outras Histórias",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/wedding/",
+    "label": "Capa Brasileira",
+    "chk": 1797964643034
+   },
+   "bank": true
+  },
+  "Helter Skelter": {
+   "work": "Helter Skelter",
+   "edition": "NewPOP",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/helter/",
+    "label": "Capa Brasileira",
+    "chk": 1797964661181
+   },
+   "bank": true
+  },
+  "Wotakoi – O Amor é Difícil para Otakus": {
+   "work": "Wotakoi – O Amor é Difícil para Otakus",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 14,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/wotakoi/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964684235
+   }
+  },
+  "Game – Jogo Proibido": {
+   "work": "Game – Jogo Proibido",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 5,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/game/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964717327
+   },
+   "bank": true
+  },
+  "A Sala de Aula que Derreteu": {
+   "work": "A Sala de Aula que Derreteu",
+   "edition": "Pipoca & Nanquim",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/dissolving/",
+    "label": "Capa Brasileira",
+    "chk": 1797964732058
+   },
+   "bank": true
+  },
+  "My Broken Mariko": {
+   "work": "My Broken Mariko",
+   "edition": "JBC",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/mariko/",
+    "label": "Capa Brasileira",
+    "chk": 1797964749132
+   },
+   "bank": true
+  },
+  "Diário De Uma Cidade Litorânea": {
+   "work": "Diário De Uma Cidade Litorânea",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 9,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/umimachi/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964773114
+   },
+   "bank": true
+  },
+  "Perfect World": {
+   "work": "Perfect World",
+   "edition": "NewPOP",
+   "ord": 1,
+   "total": 12,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/perfect-world/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964790718
+   },
+   "bank": true
+  },
+  "A Feiticeira do Castelo": {
+   "work": "A Feiticeira do Castelo",
+   "edition": "Mythos",
+   "ord": 1,
+   "total": 4,
+   "titles": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/feiticeira/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964808535
+   },
+   "bank": true
+  },
+  "Escamas Azuis: O Segredo da Cidade de Areia": {
+   "work": "Escamas Azuis: O Segredo da Cidade de Areia",
+   "edition": "JBC",
+   "ord": 1,
+   "total": 2,
+   "titles": [
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/aoi/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964879311
+   },
+   "bank": true
+  },
+  "Nas Montanhas do Terror": {
+   "work": "Nas Montanhas do Terror",
+   "edition": "Conrad",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/yamakaidan/",
+    "label": "Capa Brasileira",
+    "chk": 1797964888801
+   }
+  },
+  "Não chame de MISTÉRIO": {
+   "work": "Não chame de MISTÉRIO",
+   "edition": "JBC",
+   "ord": 1,
+   "total": 10,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/mystery/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964903497
+   },
+   "bank": true
+  },
+  "Centauros": {
+   "work": "Centauros",
+   "edition": "Conrad",
+   "ord": 1,
+   "total": 3,
+   "titles": [
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/centauros/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964915204
+   },
+   "bank": true
+  },
+  "Magical Angel Creamy Mami e a Princesinha Mimada": {
+   "work": "Magical Angel Creamy Mami e a Princesinha Mimada",
+   "edition": "MPEG",
+   "ord": 1,
+   "total": 4,
+   "titles": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/creamy-mami/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964926117
+   },
+   "bank": true
+  },
+  "Os Dias de Folga do Vilão": {
+   "work": "Os Dias de Folga do Vilão",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 8,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/vilao/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964939723
+   },
+   "bank": true
+  },
+  "Blank Canvas": {
+   "work": "Blank Canvas",
+   "edition": "Devir",
+   "ord": 1,
+   "total": 2,
+   "titles": [
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/kakukaku/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964946570
+   },
+   "bank": true
+  },
+  "O Homem De Gelo E Sua Fria Colega De Trabalho": {
+   "work": "O Homem De Gelo E Sua Fria Colega De Trabalho",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 11,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/gelo/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964970728
+   },
+   "bank": true
+  },
+  "Nodame Cantabile": {
+   "work": "Nodame Cantabile",
+   "edition": "MPEG",
+   "ord": 1,
+   "total": 5,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/nodame-cantabile/",
+    "label": "Capas Brasileiras",
+    "chk": 1797964982977
+   },
+   "bank": true
+  },
+  "Minha Fuga Alcoólica da Realidade": {
+   "work": "Minha Fuga Alcoólica da Realidade",
+   "edition": "NewPOP",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/alcoolica/",
+    "label": "Capa Brasileira",
+    "chk": 1797964989209
+   },
+   "bank": true
+  },
+  "ON/OFF: Entre O Profissional e o Pessoal": {
+   "work": "ON/OFF: Entre O Profissional e o Pessoal",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 5,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/kaisha/",
+    "label": "Capas Brasileiras",
+    "chk": 1797965018675
+   }
+  },
+  "Correspondência do Fim do Universo": {
+   "work": "Correspondência do Fim do Universo",
+   "edition": "Baú Editora",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/correspondencia/",
+    "label": "Capas Brasileiras",
+    "chk": 1797965032336
+   },
+   "bank": true
+  },
+  "Dicas de Férias de Um Nobre Gentil": {
+   "work": "Dicas de Férias de Um Nobre Gentil",
+   "edition": "MPEG",
+   "ord": 1,
+   "total": 2,
+   "titles": [
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/odayaka/",
+    "label": "Capas Brasileiras",
+    "chk": 1797965041510
+   },
+   "bank": true
+  },
+  "As Aventuras do Tubarãozinho": {
+   "work": "As Aventuras do Tubarãozinho",
+   "edition": "JBC",
+   "ord": 1,
+   "total": 2,
+   "titles": [
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/tubarao/",
+    "label": "Capas Brasileiras",
+    "chk": 1797965064882
+   },
+   "bank": true
+  },
+  "Frau Faust": {
+   "work": "Frau Faust",
+   "edition": "Devir",
+   "ord": 1,
+   "total": 2,
+   "titles": [
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/frau-faust/",
+    "label": "Capas Brasileiras",
+    "chk": 1797965077796
+   },
+   "bank": true
+  },
+  "Confins de um Sonho": {
+   "work": "Confins de um Sonho",
+   "edition": "Pipoca & Nanquim",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/confins/",
+    "label": "Capa Brasileira",
+    "chk": 1797965089568
+   },
+   "bank": true
+  },
+  "Fuja Comigo, Garota!": {
+   "work": "Fuja Comigo, Garota!",
+   "edition": "NewPOP",
+   "ord": 1,
+   "total": 3,
+   "titles": [
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/kakeochi/",
+    "label": "Capas Brasileiras",
+    "chk": 1797965102367
+   },
+   "bank": true
+  },
+  "Sua Majestade: O Imperador Hirohito": {
+   "work": "Sua Majestade: O Imperador Hirohito",
+   "edition": "Vox Editora",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/hirohito/",
+    "label": "Capa Brasileira",
+    "chk": 1797965202584
+   },
+   "bank": true
+  },
+  "A História de Buda em Mangá": {
+   "work": "A História de Buda em Mangá",
+   "edition": "Centro de Pesquisas Culturais do Oriente / Satry / Telucazu Edições",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/a-historia-de-buda-em-manga/",
+    "label": "Telucazu Edições",
+    "chk": 1797965230117
+   },
+   "bank": true
+  },
+  "Super Almanaque Mangá": {
+   "work": "Super Almanaque Mangá",
+   "edition": "Mythos",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/super/",
+    "label": "Capa Brasileira",
+    "chk": 1797965245340
+   },
+   "bank": true
+  },
+  "Guerreiros Errantes": {
+   "work": "Guerreiros Errantes",
+   "edition": "Mythos",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/guerreiros/",
+    "label": "Capa Brasileira",
+    "chk": 1797965261404
+   },
+   "bank": true
+  },
+  "Speed Racer": {
+   "work": "Speed Racer",
+   "edition": "Capa Brasileira – 1ª Publicação",
+   "ord": 1,
+   "src": {
+    "url": "https://blogbbm.com/manga/speed-racer/",
+    "label": "Capa Brasileira – 1ª Publicação",
+    "chk": 1797965276215
+   },
+   "total": 1,
+   "bank": true
+  },
+  "Speed Racer · Capas Brasileiras – 2ª Publicação": {
+   "work": "Speed Racer",
+   "edition": "Capas Brasileiras – 2ª Publicação",
+   "ord": 2,
+   "src": {
+    "url": "https://blogbbm.com/manga/speed-racer/",
+    "label": "Capas Brasileiras – 2ª Publicação",
+    "chk": 1797965276216
+   },
+   "total": 3,
+   "bank": true
+  },
+  "Jam – As Justiceiras": {
+   "work": "Jam – As Justiceiras",
+   "edition": "Opera Gráphica",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/jam/",
+    "label": "Capa Brasileira",
+    "chk": 1797965295515
+   },
+   "bank": true
+  },
+  "Star Wars – Uma Nova Esperança": {
+   "work": "Star Wars – Uma Nova Esperança",
+   "edition": "1ª Publicação – Editora JBC",
+   "ord": 1,
+   "src": {
+    "url": "https://blogbbm.com/manga/esperanca/",
+    "label": "1ª Publicação – Editora JBC",
+    "chk": 1797965388718
+   },
+   "total": 4,
+   "bank": true
+  },
+  "Star Wars – Uma Nova Esperança · 2ª Publicação – Editora Abril": {
+   "work": "Star Wars – Uma Nova Esperança",
+   "edition": "2ª Publicação – Editora Abril",
+   "ord": 2,
+   "src": {
+    "url": "https://blogbbm.com/manga/esperanca/",
+    "label": "2ª Publicação – Editora Abril",
+    "chk": 1797965388719
+   },
+   "total": 2,
+   "bank": true
+  },
+  "Star Wars – O Império Contra-Ataca": {
+   "work": "Star Wars – O Império Contra-Ataca",
+   "edition": "1ª Publicação (JBC)",
+   "ord": 1,
+   "src": {
+    "url": "https://blogbbm.com/manga/imperio/",
+    "label": "1ª Publicação (JBC)",
+    "chk": 1797965501848
+   },
+   "total": 4,
+   "bank": true
+  },
+  "Star Wars – O Império Contra-Ataca · 2ª Publicação (Abril)": {
+   "work": "Star Wars – O Império Contra-Ataca",
+   "edition": "2ª Publicação (Abril)",
+   "ord": 2,
+   "src": {
+    "url": "https://blogbbm.com/manga/imperio/",
+    "label": "2ª Publicação (Abril)",
+    "chk": 1797965501849
+   },
+   "total": 2,
+   "bank": true
+  },
+  "Star Wars – O Retorno de Jedi": {
+   "work": "Star Wars – O Retorno de Jedi",
+   "edition": "JBC",
+   "ord": 1,
+   "total": 4,
+   "titles": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/jedi/",
+    "label": "Capas Brasileiras",
+    "chk": 1797965532254
+   },
+   "bank": true
+  },
+  "Mangaká: Lições de Akira Toriyama": {
+   "work": "Mangaká: Lições de Akira Toriyama",
+   "edition": "Conrad",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/mangaka/",
+    "label": "Capa Brasileira",
+    "chk": 1797965570429
+   },
+   "bank": true
+  },
+  "Star Wars – A Ameaça Fantasma": {
+   "work": "Star Wars – A Ameaça Fantasma",
+   "edition": "JBC",
+   "ord": 1,
+   "total": 2,
+   "titles": [
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/fantasma/",
+    "label": "Capas Brasileiras",
+    "chk": 1797965596010
+   },
+   "bank": true
+  },
+  "O Xintoísmo em mangá": {
+   "work": "O Xintoísmo em mangá",
+   "edition": "Nsp-Hakkosha",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/xintoismo/",
+    "label": "Capa Brasileira",
+    "chk": 1797965632493
+   },
+   "bank": true
+  },
+  "Osamu Tezuka: Uma Biografia Mangá": {
+   "work": "Osamu Tezuka: Uma Biografia Mangá",
+   "edition": "Conrad",
+   "ord": 1,
+   "total": 4,
+   "titles": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/osamu/",
+    "label": "Capas Brasileiras",
+    "chk": 1797965671889
+   },
+   "bank": true
+  },
+  "Ring – O Chamado": {
+   "work": "Ring – O Chamado",
+   "edition": "Conrad",
+   "ord": 1,
+   "total": 2,
+   "titles": [
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/ring/",
+    "label": "Capas Brasileiras",
+    "chk": 1797965687130
+   },
+   "bank": true
+  },
+  "Cinderalla": {
+   "work": "Cinderalla",
+   "edition": "Conrad",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/cinderalla/",
+    "label": "Capa Brasileira",
+    "chk": 1797965728785
+   },
+   "bank": true
+  },
+  "Princess Ai": {
+   "work": "Princess Ai",
+   "edition": "Conrad",
+   "ord": 1,
+   "total": 3,
+   "titles": [
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/princess-ai/",
+    "label": "Capas Brasileiras",
+    "chk": 1797966545499
+   },
+   "bank": true
+  },
+  "Yuki – Vingança na Neve / Lady Snowblood": {
+   "work": "Yuki – Vingança na Neve / Lady Snowblood",
+   "edition": "1ª Publicação (CONRAD)",
+   "ord": 1,
+   "src": {
+    "url": "https://blogbbm.com/manga/yuki/",
+    "label": "1ª Publicação (CONRAD)",
+    "chk": 1797966572221
+   },
+   "total": 6,
+   "bank": true
+  },
+  "Yuki – Vingança na Neve / Lady Snowblood · 2ª Publicação (PANINI)": {
+   "work": "Yuki – Vingança na Neve / Lady Snowblood",
+   "edition": "2ª Publicação (PANINI)",
+   "ord": 2,
+   "src": {
+    "url": "https://blogbbm.com/manga/yuki/",
+    "label": "2ª Publicação (PANINI)",
+    "chk": 1797966572222
+   },
+   "total": 4,
+   "bank": true
+  },
+  "O Vampiro que Ri / Paraíso – O sorriso do Vampiro": {
+   "work": "O Vampiro que Ri / Paraíso – O sorriso do Vampiro",
+   "edition": "1ª Publicação (Conrad)",
+   "ord": 1,
+   "src": {
+    "url": "https://blogbbm.com/manga/vampiro/",
+    "label": "1ª Publicação (Conrad)",
+    "chk": 1797966603207
+   },
+   "total": 2,
+   "bank": true
+  },
+  "O Vampiro que Ri / Paraíso – O sorriso do Vampiro · 2ª Publicação (Pipoca & Nanquim)": {
+   "work": "O Vampiro que Ri / Paraíso – O sorriso do Vampiro",
+   "edition": "2ª Publicação (Pipoca & Nanquim)",
+   "ord": 2,
+   "src": {
+    "url": "https://blogbbm.com/manga/vampiro/",
+    "label": "2ª Publicação (Pipoca & Nanquim)",
+    "chk": 1797966603208
+   },
+   "total": 2,
+   "bank": true
+  },
+  "El Hazard": {
+   "work": "El Hazard",
+   "edition": "JBC",
+   "ord": 1,
+   "total": 6,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/el-hazard/",
+    "label": "Capas Brasileiras",
+    "chk": 1797966817454
+   },
+   "bank": true
+  },
+  "Tempest": {
+   "work": "Tempest",
+   "edition": "Conrad",
+   "ord": 1,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/tempest/",
+    "label": "Capa Brasileira",
+    "chk": 1797966833072
+   },
+   "bank": true
+  },
+  "Lodoss War – A Lenda do Cavaleiro": {
+   "work": "Lodoss War – A Lenda do Cavaleiro",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 6,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/lodoss-war/",
+    "label": "Capas Brasileiras",
+    "chk": 1797966871865
+   },
+   "bank": true
+  },
+  "Crying Freeman": {
+   "work": "Crying Freeman",
+   "edition": "1ª Publicação (Nova Sampa)",
+   "ord": 1,
+   "src": {
+    "url": "https://blogbbm.com/manga/freeman/",
+    "label": "1ª Publicação (Nova Sampa)",
+    "chk": 1797966897691
+   },
+   "total": 4,
+   "bank": true
+  },
+  "Crying Freeman · 2ª Publicação (Panini)": {
+   "work": "Crying Freeman",
+   "edition": "2ª Publicação (Panini)",
+   "ord": 2,
+   "src": {
+    "url": "https://blogbbm.com/manga/freeman/",
+    "label": "2ª Publicação (Panini)",
+    "chk": 1797966897692
+   },
+   "total": 10,
+   "bank": true
+  },
+  "1945 · 2ª Publicação": {
+   "work": "1945",
+   "edition": "2ª Publicação",
+   "ord": 2
+  },
+  "1945 · 1ª Publicação": {
+   "work": "1945",
+   "edition": "1ª Publicação",
+   "ord": 1,
+   "total": 1
+  },
+  "Colégio Feminino Bijinzaka": {
+   "work": "Colégio Feminino Bijinzaka",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 3,
+   "titles": [
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/bijinzaka/",
+    "label": "Capas Brasileiras",
+    "chk": 1797967136999
+   }
+  },
+  "Lodoss War – A Bruxa Cinzenta": {
+   "work": "Lodoss War – A Bruxa Cinzenta",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 3,
+   "titles": [
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/bruxa/",
+    "label": "Capas Brasileiras",
+    "chk": 1797967509739
+   },
+   "bank": true
+  },
+  "Inu-Neko": {
+   "work": "Inu-Neko",
+   "edition": "JBC",
+   "ord": 1,
+   "total": 3,
+   "titles": [
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/inu-neko/",
+    "label": "Capas Brasileiras",
+    "chk": 1797967524981
+   },
+   "bank": true
+  },
+  "Samurai Executor": {
+   "work": "Samurai Executor",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 8,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/samurai-executor/",
+    "label": "Capas Brasileiras",
+    "chk": 1797967561738
+   },
+   "bank": true
+  },
+  "Death Note": {
+   "work": "Death Note",
+   "edition": "1ª edição",
+   "ord": 2,
+   "total": 12,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/death-note/",
+    "label": "1ª Publicação",
+    "chk": 1797967598714
+   },
+   "bank": true
+  },
+  "Zettai Kareshi – O Namorado Perfeito": {
+   "work": "Zettai Kareshi – O Namorado Perfeito",
+   "edition": "Conrad",
+   "ord": 1,
+   "total": 6,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/zettai/",
+    "label": "Capas Brasileiras",
+    "chk": 1797967648247
+   },
+   "bank": true
+  },
+  "Vampire Knight": {
+   "work": "Vampire Knight",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 19,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/vampire-knight/",
+    "label": "Capas Brasileiras",
+    "chk": 1797967675488
+   },
+   "bank": true
+  },
+  "O Estranho Mundo de Jack": {
+   "work": "O Estranho Mundo de Jack",
+   "edition": "Capa Brasileira – 1ª Publicação",
+   "ord": 1,
+   "src": {
+    "url": "https://blogbbm.com/manga/jack/",
+    "label": "Capa Brasileira – 1ª Publicação",
+    "chk": 1797967775168
+   },
+   "total": 1,
+   "bank": true
+  },
+  "O Estranho Mundo de Jack · Capa Brasileira – 2ª Publicação": {
+   "work": "O Estranho Mundo de Jack",
+   "edition": "Capa Brasileira – 2ª Publicação",
+   "ord": 2,
+   "src": {
+    "url": "https://blogbbm.com/manga/jack/",
+    "label": "Capa Brasileira – 2ª Publicação",
+    "chk": 1797967775169
+   },
+   "total": 1,
+   "bank": true
+  },
+  "Lodoss War – A história de Deedlit": {
+   "work": "Lodoss War – A história de Deedlit",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 2,
+   "titles": [
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/deedlit/",
+    "label": "Capas Brasileiras",
+    "chk": 1797967830658
+   },
+   "bank": true
+  },
+  "Witchblade": {
+   "work": "Witchblade",
+   "edition": "Panini",
+   "ord": 1,
+   "total": 2,
+   "titles": [
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/witchblade/",
+    "label": "Capas Brasileiras",
+    "chk": 1797967848704
+   },
+   "bank": true
+  },
+  "Cowa!": {
+   "work": "Cowa!",
+   "edition": "1ª Publicação (Editora Conrad, 2007)",
+   "ord": 1,
+   "src": {
+    "url": "https://blogbbm.com/manga/cowa/",
+    "label": "1ª Publicação (Editora Conrad, 2007)",
+    "chk": 1797967865425
+   },
+   "total": 1,
+   "bank": true
+  },
+  "Cowa! · 2ª Publicação (Editora Panini, 2027)": {
+   "work": "Cowa!",
+   "edition": "2ª Publicação (Editora Panini, 2027)",
+   "ord": 2,
+   "src": {
+    "url": "https://blogbbm.com/manga/cowa/",
+    "label": "2ª Publicação (Editora Panini, 2027)",
+    "chk": 1797967865426
+   },
+   "total": 1,
+   "bank": true
   }
  },
  "works": {
@@ -83285,7 +88693,412 @@
    "orders": {
     "Blood": 6
    }
-  }
+  },
+  "Socrates In Love": {
+   "universes": [
+    "Socrates In Love"
+   ],
+   "orders": {
+    "Socrates In Love": 1
+   }
+  },
+  "Unordinary Life": {
+   "universes": [
+    "Unordinary Life"
+   ],
+   "orders": {
+    "Unordinary Life": 1
+   }
+  },
+  "Spicy Pink": {
+   "universes": [
+    "Spicy Pink"
+   ],
+   "orders": {
+    "Spicy Pink": 1
+   }
+  },
+  "Dawn – Tsumetai-te": {
+   "universes": [
+    "Dawn – Tsumetai-te"
+   ],
+   "orders": {
+    "Dawn – Tsumetai-te": 1
+   }
+  },
+  "The Wedding Eve – A Véspera do Casamento e Outras Histórias": {
+   "universes": [
+    "The Wedding Eve – A Véspera do Casamento e Outras Histórias"
+   ],
+   "orders": {
+    "The Wedding Eve – A Véspera do Casamento e Outras Histórias": 1
+   }
+  },
+  "Helter Skelter": {
+   "universes": [
+    "Helter Skelter"
+   ],
+   "orders": {
+    "Helter Skelter": 1
+   }
+  },
+  "Wotakoi – O Amor é Difícil para Otakus": {
+   "universes": [
+    "Wotakoi – O Amor é Difícil para Otakus"
+   ],
+   "orders": {
+    "Wotakoi – O Amor é Difícil para Otakus": 1
+   }
+  },
+  "Game – Jogo Proibido": {
+   "universes": [
+    "Game – Jogo Proibido"
+   ],
+   "orders": {
+    "Game – Jogo Proibido": 1
+   }
+  },
+  "A Sala de Aula que Derreteu": {
+   "universes": [
+    "A Sala de Aula que Derreteu"
+   ],
+   "orders": {
+    "A Sala de Aula que Derreteu": 1
+   }
+  },
+  "My Broken Mariko": {
+   "universes": [
+    "My Broken Mariko"
+   ],
+   "orders": {
+    "My Broken Mariko": 1
+   }
+  },
+  "Diário De Uma Cidade Litorânea": {
+   "universes": [
+    "Diário De Uma Cidade Litorânea"
+   ],
+   "orders": {
+    "Diário De Uma Cidade Litorânea": 1
+   }
+  },
+  "Perfect World": {
+   "universes": [
+    "Perfect World"
+   ],
+   "orders": {
+    "Perfect World": 1
+   }
+  },
+  "A Feiticeira do Castelo": {
+   "universes": [
+    "A Feiticeira do Castelo"
+   ],
+   "orders": {
+    "A Feiticeira do Castelo": 1
+   }
+  },
+  "Escamas Azuis: O Segredo da Cidade de Areia": {
+   "universes": [
+    "Escamas Azuis: O Segredo da Cidade de Areia"
+   ],
+   "orders": {
+    "Escamas Azuis: O Segredo da Cidade de Areia": 1
+   }
+  },
+  "Nas Montanhas do Terror": {
+   "universes": [
+    "Nas Montanhas do Terror"
+   ],
+   "orders": {
+    "Nas Montanhas do Terror": 1
+   }
+  },
+  "Não chame de MISTÉRIO": {
+   "universes": [
+    "Não chame de MISTÉRIO"
+   ],
+   "orders": {
+    "Não chame de MISTÉRIO": 1
+   }
+  },
+  "Centauros": {
+   "universes": [
+    "Centauros"
+   ],
+   "orders": {
+    "Centauros": 1
+   }
+  },
+  "Magical Angel Creamy Mami e a Princesinha Mimada": {
+   "universes": [
+    "Magical Angel Creamy Mami e a Princesinha Mimada"
+   ],
+   "orders": {
+    "Magical Angel Creamy Mami e a Princesinha Mimada": 1
+   }
+  },
+  "Os Dias de Folga do Vilão": {
+   "universes": [
+    "Os Dias de Folga do Vilão"
+   ],
+   "orders": {
+    "Os Dias de Folga do Vilão": 1
+   }
+  },
+  "Blank Canvas": {
+   "universes": [
+    "Blank Canvas"
+   ],
+   "orders": {
+    "Blank Canvas": 1
+   }
+  },
+  "O Homem De Gelo E Sua Fria Colega De Trabalho": {
+   "universes": [
+    "O Homem De Gelo E Sua Fria Colega De Trabalho"
+   ],
+   "orders": {
+    "O Homem De Gelo E Sua Fria Colega De Trabalho": 1
+   }
+  },
+  "Nodame Cantabile": {
+   "universes": [
+    "Nodame Cantabile"
+   ],
+   "orders": {
+    "Nodame Cantabile": 1
+   }
+  },
+  "Minha Fuga Alcoólica da Realidade": {
+   "universes": [
+    "Minha Fuga Alcoólica da Realidade"
+   ],
+   "orders": {
+    "Minha Fuga Alcoólica da Realidade": 1
+   }
+  },
+  "ON/OFF: Entre O Profissional e o Pessoal": {
+   "universes": [
+    "ON/OFF: Entre O Profissional e o Pessoal"
+   ],
+   "orders": {
+    "ON/OFF: Entre O Profissional e o Pessoal": 1
+   }
+  },
+  "Correspondência do Fim do Universo": {
+   "universes": [
+    "Correspondência do Fim do Universo"
+   ],
+   "orders": {
+    "Correspondência do Fim do Universo": 1
+   }
+  },
+  "Dicas de Férias de Um Nobre Gentil": {
+   "universes": [
+    "Dicas de Férias de Um Nobre Gentil"
+   ],
+   "orders": {
+    "Dicas de Férias de Um Nobre Gentil": 1
+   }
+  },
+  "As Aventuras do Tubarãozinho": {
+   "universes": [
+    "As Aventuras do Tubarãozinho"
+   ],
+   "orders": {
+    "As Aventuras do Tubarãozinho": 1
+   }
+  },
+  "Frau Faust": {
+   "universes": [
+    "Frau Faust"
+   ],
+   "orders": {
+    "Frau Faust": 1
+   }
+  },
+  "Confins de um Sonho": {
+   "universes": [
+    "Confins de um Sonho"
+   ],
+   "orders": {
+    "Confins de um Sonho": 1
+   }
+  },
+  "Fuja Comigo, Garota!": {
+   "universes": [
+    "Fuja Comigo, Garota!"
+   ],
+   "orders": {
+    "Fuja Comigo, Garota!": 1
+   }
+  },
+  "Sua Majestade: O Imperador Hirohito": {
+   "universes": [
+    "Sua Majestade: O Imperador Hirohito"
+   ],
+   "orders": {
+    "Sua Majestade: O Imperador Hirohito": 1
+   }
+  },
+  "A História de Buda em Mangá": {
+   "universes": [
+    "A História de Buda em Mangá"
+   ],
+   "orders": {
+    "A História de Buda em Mangá": 1
+   }
+  },
+  "Super Almanaque Mangá": {
+   "universes": [
+    "Super Almanaque Mangá"
+   ],
+   "orders": {
+    "Super Almanaque Mangá": 1
+   }
+  },
+  "Guerreiros Errantes": {
+   "universes": [
+    "Guerreiros Errantes"
+   ],
+   "orders": {
+    "Guerreiros Errantes": 1
+   }
+  },
+  "Speed Racer": {
+   "universes": [
+    "Speed Racer"
+   ],
+   "orders": {
+    "Speed Racer": 1
+   }
+  },
+  "Jam – As Justiceiras": {
+   "universes": [
+    "Jam – As Justiceiras"
+   ],
+   "orders": {
+    "Jam – As Justiceiras": 1
+   }
+  },
+  "Star Wars – Uma Nova Esperança": {
+   "universes": [
+    "Star Wars"
+   ],
+   "orders": {
+    "Star Wars": 1
+   }
+  },
+  "Star Wars – O Império Contra-Ataca": {
+   "universes": [
+    "Star Wars"
+   ],
+   "orders": {
+    "Star Wars": 2
+   }
+  },
+  "Star Wars – O Retorno de Jedi": {
+   "universes": [
+    "Star Wars"
+   ],
+   "orders": {
+    "Star Wars": 3
+   }
+  },
+  "Mangaká: Lições de Akira Toriyama": {
+   "universes": [
+    "Mangaká: Lições de Akira Toriyama"
+   ],
+   "orders": {
+    "Mangaká: Lições de Akira Toriyama": 1
+   },
+   "related": [
+    "Dragon Ball Super",
+    "Dragon Ball",
+    "SandLand"
+   ]
+  },
+  "Star Wars – A Ameaça Fantasma": {
+   "universes": [
+    "Star Wars"
+   ],
+   "orders": {
+    "Star Wars": 4
+   }
+  },
+  "Osamu Tezuka: Uma Biografia Mangá": {
+   "related": [
+    "Astro Boy (de Akira Himekawa)"
+   ]
+  },
+  "Ring – O Chamado": {
+   "universes": [
+    "Ring – O Chamado"
+   ],
+   "orders": {
+    "Ring – O Chamado": 1
+   }
+  },
+  "Cinderalla": {
+   "universes": [
+    "Cinderalla"
+   ],
+   "orders": {
+    "Cinderalla": 1
+   }
+  },
+  "Panorama do Inferno": {
+   "universes": [
+    "Panorama do Inferno"
+   ],
+   "orders": {
+    "Panorama do Inferno": 1
+   }
+  },
+  "Princess Ai": {
+   "universes": [
+    "Princess Ai"
+   ],
+   "orders": {
+    "Princess Ai": 1
+   }
+  },
+  "Lodoss War – A Bruxa Cinzenta": {
+   "universes": [
+    "Lodoss War – A Bruxa Cinzenta"
+   ],
+   "orders": {
+    "Lodoss War – A Bruxa Cinzenta": 1
+   }
+  },
+  "Zettai Kareshi – O Namorado Perfeito": {
+   "universes": [
+    "Zettai Kareshi – O Namorado Perfeito"
+   ],
+   "orders": {
+    "Zettai Kareshi – O Namorado Perfeito": 1
+   }
+  },
+  "Vampire Knight": {
+   "universes": [
+    "Vampire Knight"
+   ],
+   "orders": {
+    "Vampire Knight": 1
+   }
+  },
+  "O Estranho Mundo de Jack": {},
+  "Lodoss War – A história de Deedlit": {},
+  "Witchblade": {
+   "universes": [
+    "Witchblade"
+   ],
+   "orders": {
+    "Witchblade": 1
+   }
+  },
+  "Cowa!": {}
  },
  "franq": {
   "Clínica Veterinária": {
