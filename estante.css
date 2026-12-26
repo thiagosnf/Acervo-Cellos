@@ -1020,7 +1020,7 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
 }
 
 /* ---------- coração de "adicionar à lista de desejos": vazio, com borda vermelha ---------- */
-.addb{filter:drop-shadow(0 0 1.5px rgba(255,255,255,.95)) drop-shadow(0 1px 3px rgba(0,0,0,.45))}
+.addb{filter:drop-shadow(0 1px 3px rgba(0,0,0,.45))}
 .addb svg{fill:rgba(255,255,255,.45);stroke:#e5384f;stroke-width:2.2px;stroke-linejoin:round}
 .addb:hover svg,.addb:focus-visible svg{fill:rgba(229,56,79,.4)}
 
@@ -1193,3 +1193,6 @@ aside .sbody{scrollbar-width:none}
 @keyframes soOpacidade{from{opacity:0}to{opacity:1}}
 @media(min-width:700px) and (prefers-reduced-motion:no-preference){.ov:not([hidden])>.box:has(>.ivn:not([hidden])){animation-name:soOpacidade}}
 @media(min-width:900px){:root:not([data-sb=min]) aside>.sbh{min-width:calc(var(--sbw) - 1px - 2*var(--f3))}}   /* o topo tem margem lateral: sem descontá-la a seta saía da barra */
+@media(min-width:900px){:root:not([data-sb=min]) aside>.mbadge{min-width:calc(var(--sbw) - 1px - 2*var(--f3))}}   /* mesmo desconto das margens para o aviso de manutenção */
+#col_own{grid-template-columns:repeat(3,1fr)}
+#col .seg button[data-v="2"].on{background:var(--ac);color:var(--acfg)}

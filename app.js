@@ -1179,7 +1179,7 @@ async function openBulk(ref){
   bulk.src=ref.src||(ek&&edOf(ek).src)||null;
   bSt={main:wU(ref.name)[0]||ref.name,rel:[...wR(ref.name)]};bAuto=wU(ref.name).length?'':ref.name;$('#col_uniw').hidden=!!ref.fill;drawBU();
   $('#col_wsub').value=wk(ref.name).sub||'';bAlt=[...wAlt(ref.name)];tagEd($('#col_alt'),bAlt,'Digite outro nome e aperte Enter');
-  setOwn(false);$('#col_own').hidden=!!ref.fill;
+  setOwn(srv||maint?'2':'0');$('#col_own').hidden=!!ref.fill;
   bulk.rows=list.map(c=>({e:{fuzzy:c.fuzzy,vol:c.vol,title:c.title,subtitle:c.subtitle||c.rest||'',isbn:c.isbn||'',thumb:c.thumb,big:c.big,bigs:c.bigs,authors:c.authors}}));
   $('#col_m').textContent='Achei '+list.length+(list.length===1?' volume':' volumes')+' (até o '+found+').'+note+' Confira e desmarque o que não for da sua edição.'+(list.some(c=>c.fuzzy)?' Os “nº incerto” não bateram com os títulos da edição: confira o número antes de marcar.':'');
   progEnd('c');$('#col_form').hidden=false;drawRows();$('#col_ok').disabled=false;
@@ -1188,8 +1188,8 @@ let bSt={main:'',rel:[]},bAuto='';
 const drawBU=()=>drawUR($('#b_main'),$('#b_rel'),bSt,()=>$('#col_name').value.trim()||'esta obra');
 /* a franquia acompanha o título enquanto você não mexer nela */
 $('#col_name').addEventListener('input',()=>{const n=$('#col_name').value.trim();if(bAuto&&bSt.main===bAuto){bSt.main=n;bAuto=n;drawBU()}});
-function setOwn(v){[...$('#col_own').children].forEach(b=>b.classList.toggle('on',(b.dataset.v==='1')===v))}
-$('#col_own').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setOwn(b.dataset.v==='1')});
+function setOwn(v){[...$('#col_own').children].forEach(b=>b.classList.toggle('on',b.dataset.v===v))}
+$('#col_own').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setOwn(b.dataset.v)});
 function drawRows(){const name=$('#col_name').value.trim(),L=$('#col_list');L.innerHTML='';fillEdList(name);const ek=bulkEd();
  bulk.rows.forEach(r=>{const e=r.e,ex=ek?items.find(i=>i.series===ek&&i.volume===e.vol):null,needs=!ex||!ex.cover||(!ex.subtitle&&!!e.subtitle)||(!ex.isbn&&!!e.isbn);
   if(!r.touched)r.on=needs&&!e.fuzzy;r.ex=ex;
@@ -1209,10 +1209,11 @@ async function bulkCover(e){const b=await getImg(coverUrls(e));
  return e.thumb||null}
 $('#col_ok').onclick=async()=>{const PK='c';
  const name=$('#col_name').value.trim(),type=$('#col_type').value,aut=$('#col_aut').value.trim(),pub=$('#col_pub').value.trim(),tot=+$('#col_tot').value||0,own=!!$('#col_own .on')&&$('#col_own .on').dataset.v==='1'&&!bulk.ref.fill,
+  lib=!bulk.ref.fill&&!!$('#col_own .on')&&$('#col_own .on').dataset.v==='2',
   sel=bulk.rows.filter(r=>r.on);let lab=normEd($('#col_ed').value);
  if(!name){ui.alert('Dê um título (o nome da obra).');return}
  if(!sel.length&&!tot){ui.alert('Marque pelo menos um volume.');return}
- let ek=bulkEd();if(!lab)lab=ek?edName(ek):suggestEd(name,pub);
+ let ek=bulkEd();const nova=!ek;if(!lab)lab=ek?edName(ek):suggestEd(name,pub);
  if(!bulk.ref.fill&&ek&&items.some(i=>i.series===ek)&&!await ui.confirm('Já existe a edição “'+edFull(ek)+'”.\n\nIsso adiciona só os volumes que ainda não estão cadastrados e completa capas e subtítulos vazios. Se for outra edição da mesma obra, volte e mude o nome da edição.',{ok:'Adicionar na que já existe'}))return;
  $('#col_ok').disabled=true;
  try{
@@ -1239,14 +1240,15 @@ $('#col_ok').onclick=async()=>{const PK='c';
   prog(PK,'Salvando na estante…');await tx('items','readwrite',s=>out.forEach(i=>s.put(i)));
   if(await ready(true)){const ds=out.filter(i=>isData(i.cover));let q=0;for(const it of ds){prog(PK,'Gravando capas na pasta…',++q,ds.length);await put(fname(it),await (await fetch(it.cover)).blob())}}
   prog(PK,'Finalizando…');
-  const m={...edOf(ek),work:name,edition:lab};if(!bulk.ref.fill)delete m.bank;m.total=Math.max(m.total||0,tot,...sel.map(r=>r.e.vol));
+  const m={...edOf(ek),work:name,edition:lab};/* “Só biblioteca”: edição nova (ou que já estava só lá) fica na Biblioteca; uma que já é da estante não muda de lugar */
+  if(lib){if(nova||m.bank)m.bank=true}else if(!bulk.ref.fill)delete m.bank;m.total=Math.max(m.total||0,tot,...sel.map(r=>r.e.vol));
   const tl=[...(m.titles||[])];bulk.rows.forEach(r=>{const l=r.e.subtitle||(bulk.numbered?'':subOf(r.e.title,name));if(l&&!tl[r.e.vol-1])tl[r.e.vol-1]=l});
   m.titles=Array.from({length:Math.max(tl.length,m.total)},(_,i)=>tl[i]||'');
   if(bulk.src&&bulk.src.url){m.src={...bulk.src,chk:Date.now()}}
   meta[ek]=m;await saveMeta();
-  $('#col').hidden=true;openWork=name;openUni=null;render();irY(0);
+  $('#col').hidden=true;openWork=lib&&m.bank&&!maint?null:name;openUni=null;render();irY(0);
   const nn=out.filter(i=>!jobs.some(j=>j.ex&&j.ex.id===i.id)).length;
-  toast('“'+edFull(ek)+'”: '+nn+' volume(s) adicionado(s)'+(out.length-nn?' e '+(out.length-nn)+' completado(s)':'')+'.'+(nofile?' '+nofile+' capa(s) não baixaram agora ('+imgErr+') e ficaram como link; tento de novo ao abrir o app.':''),nofile?9000:4000)
+  toast('“'+edFull(ek)+'”: '+nn+' volume(s) adicionado(s)'+(lib&&m.bank?' só na '+BANCO:'')+(out.length-nn?' e '+(out.length-nn)+' completado(s)':'')+'.'+(nofile?' '+nofile+' capa(s) não baixaram agora ('+imgErr+') e ficaram como link; tento de novo ao abrir o app.':''),nofile?9000:4000)
  }catch(err){ui.alert('Não deu certo: '+(err.message||err))}
  finally{progEnd('c');$('#col_ok').disabled=false}};
 
