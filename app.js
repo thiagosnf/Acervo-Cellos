@@ -514,7 +514,7 @@ function drawerExtras(){
  const sc=$('#sumc'),dn=$('#dnav');if(!sc)return;
  const nf=n=>n.toLocaleString('pt-BR'),own=items.filter(i=>i.owned).length,tot=items.filter(i=>!bankItem(i)).length,pc=tot?Math.round(100*own/tot):0,md=missData(),ed=md.filter(r=>r.kind==='ed').length;
  sc.innerHTML='<div class="sn"><b>'+nf(own)+'</b><span>de '+nf(tot)+' itens na estante</span></div><div class="pb"><i style="width:'+pc+'%"></i></div><div class="sl"><span>'+pc+'% possuído</span></div>'
-  +'<div class="swl">'+IC.heart+'<span><b>'+nf(wishN())+'</b> na lista de desejos'+(md.length?' · '+md.length+(md.length===1?' título':' títulos'):'')+'</span></div><div class="more">Ver estatísticas <i>›</i></div>';sc.onclick=openStats;sc.tabIndex=0;sc.setAttribute('role','button');sc.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openStats()}};
+  +'<div class="swl">'+IC.heart+'<span><b>'+nf(wishN())+'</b> na lista de desejos</span></div><div class="more">Ver estatísticas <i>›</i></div>';sc.onclick=openStats;sc.tabIndex=0;sc.setAttribute('role','button');sc.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openStats()}};
  dn.innerHTML='';[...$('#chips').children].forEach(b=>{if(b.hidden)return;const r=mk('button','dn'+(b.classList.contains('on')?' on':'')),cl=b.querySelector('span:first-child');
   r.innerHTML='<span class="cl">'+(cl?cl.innerHTML:'')+'</span><span class="n">'+(b.querySelector('.n')?.textContent||'')+'</span>';r.onclick=()=>{drawer(false);b.click()};dn.append(r)});}
 function _render(){
@@ -2080,9 +2080,9 @@ matchMedia('(max-width:899px)').addEventListener('change',()=>render());
  const ajusta=()=>{raf=0;delete sd.dataset.fit;[...sb.children,sec,res].forEach(c=>{c.style.zoom='';c.style.marginTop=''});
   document.querySelectorAll('#chips button,#dnav .dn').forEach(x=>x.style.height='');
   if(!sb.clientHeight)return;   /* barra recolhida */
-  for(const n of ['1','2']){if(!sobra())break;sd.dataset.fit=n}
-  /* limite de 65% para o texto continuar legível; só em tela baixíssima (celular deitado) sobra rolagem */
-  if(sobra()){for(let z=.96;z>=.65&&sobra();z-=.04)[...sb.children].forEach(c=>c.style.zoom=z)}else reparte()};
+  for(const n of ['1','2','3']){if(!sobra())break;sd.dataset.fit=n}
+  /* nível 3: menu em duas colunas. Se ainda faltar (celular deitado), reduz tudo, até 50% */
+  if(sobra()){for(let z=.96;z>=.5&&sobra();z-=.04)[...sb.children].forEach(c=>c.style.zoom=z)}else reparte()};
  const agenda=()=>{if(!raf)raf=requestAnimationFrame(ajusta)};
  if(window.ResizeObserver)new ResizeObserver(agenda).observe(sb);
  new MutationObserver(agenda).observe(sb,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','class']});

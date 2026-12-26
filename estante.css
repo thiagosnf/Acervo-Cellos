@@ -1169,3 +1169,19 @@ aside[data-fit="2"] .sumc .sl{display:none}
  aside>.sbody{padding-top:calc(var(--f4) + env(safe-area-inset-top))}
  aside .sbody>.sect.mob{margin-top:0}
 }
+
+/* nível 3 (tela muito baixa): menu em duas colunas, para nunca precisar rolar a barra lateral.
+   O fit="3" também recebe os apertos do nível 2 */
+aside[data-fit="3"]{gap:var(--f1)}
+aside[data-fit="3"] .sect{margin-top:var(--f1);font-size:11px}
+aside[data-fit="3"] #chipsD .chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px var(--f1)}
+@media(max-width:899px){aside[data-fit="3"] .dnav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px var(--f1)}}
+aside[data-fit="3"] .chips button,aside[data-fit="3"] .dn{height:28px;min-height:0;padding:0 var(--f2);gap:var(--f1);font-size:12px}
+aside[data-fit="3"] .dn .cl,aside[data-fit="3"] .chips button>span:first-child{min-width:0;gap:var(--f1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+aside[data-fit="3"] .dn svg,aside[data-fit="3"] .chips svg{display:none}   /* sem ícones, os nomes cabem inteiros */
+aside[data-fit="3"] .dn .n,aside[data-fit="3"] .chips .n{font-size:11px}
+aside[data-fit="3"] .sbb{padding:var(--f1) var(--f3)}
+aside[data-fit="3"] .sbb button{height:var(--f5);min-height:0}
+aside[data-fit="3"] .sumc .sn b{font-size:22px}
+aside[data-fit="3"] .sumc .sl{display:none}
+aside[data-fit="3"] .dn:last-child,aside[data-fit="3"] #chipsD .mchip{grid-column:1/-1}   /* “Lista de desejos” na linha inteira */
