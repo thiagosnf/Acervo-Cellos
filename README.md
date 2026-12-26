@@ -36,7 +36,7 @@ Depois de cada manutenção: `git add -A`, `git commit -m "atualiza biblioteca"`
 ## Usar sem servidor (celular, site publicado)
 
 - Tudo o que você muda fica **só no aparelho** (marcar que tem, lista de desejos, itens novos, apagar). Quando o `dados.json` do site for atualizado, essas mudanças continuam valendo por cima da versão nova.
-- Em **Configurações → Exportar backup** o aparelho baixa um arquivo `acervo-backup-AAAA-MM-DD.json` com tudo, incluindo a marcação do que mudou só ali. O botão mostra quantas alterações novas existem desde o último backup, e um pontinho vermelho aparece na engrenagem.
+- Em **Configurações → Exportar backup** o aparelho baixa um arquivo `Acervo Cellos backup - DD MM AA.json` com tudo, incluindo a marcação do que mudou só ali. O botão mostra quantas alterações novas existem desde o último backup, e um pontinho vermelho aparece na engrenagem.
 - Para levar essas mudanças para a biblioteca de verdade: abra o servidor, vá em **Configurações → Importar backup** e escolha o arquivo. Só entram as alterações marcadas; o que no servidor for mais novo não é sobrescrito. Depois é só publicar de novo.
 
 ### Cuidados
