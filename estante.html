@@ -47,7 +47,7 @@
 <div class="ov" id="modal" hidden><div class="box wide">
  <button type="button" id="b_back" class="bkl" hidden>← Voltar à busca</button>
  <div class="nav"><button type="button" id="b_prev" title="Volume anterior (←)">◀</button><h3 id="mt">Novo item</h3><button type="button" id="b_next" title="Próximo volume (→)">▶</button></div>
- <div class="seg" id="ownseg"><button type="button" data-v="1"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tenho</button><button type="button" data-v="0">Não tenho</button></div><input type="checkbox" id="f_own" hidden checked>
+ <div class="seg" id="ownseg"><button type="button" data-v="1"><svg class="bi" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tenho</button><button type="button" data-v="0">Desejos</button><button type="button" data-v="2" title="Só cadastra na Biblioteca">Biblioteca</button></div><input type="checkbox" id="f_own" hidden checked>
  <div class="fg fib">
   <label class="g8">Título (nome da obra)<input id="f_title" list="wl"></label><datalist id="wl"></datalist>
   <label class="g5">Subtítulo (opcional)<input id="f_sub"></label>
@@ -156,6 +156,7 @@
  <label>Subtítulo da obra (opcional)<input id="am_sub" placeholder="ex.: Que chegue a você"></label>
  <div class="fl"><span>Também conhecida como (opcional)</span><div class="chipsF tg" id="am_alt"></div><small class="ch">Outros nomes da obra, como o título original ou o de outro país. Ex.: “Samurai X” também é “Rurouni Kenshin”.</small></div>
  <div class="fl"><span>Franquia principal</span><div class="chipsF" id="am_main"></div></div><div class="fl"><span>Relacionados</span><div class="chipsF" id="am_rel"></div></div>
+ <div class="seg" id="am_own"><button type="button" data-v="0">Lista de desejos</button><button type="button" data-v="2">Biblioteca</button></div>
  <div class="btns"><button type="button" id="am_cx">Cancelar</button><button class="pri" type="button" id="am_ok">Adicionar</button></div>
 </div></div>
 <div class="ov" id="web" hidden><div class="box web">
@@ -182,7 +183,7 @@
    <div class="g13 fg2" id="col_uniw"><div class="fl"><span>Franquia principal</span><div class="chipsF" id="b_main"></div></div><div class="fl"><span>Relacionados</span><div class="chipsF" id="b_rel"></div></div></div>
   </div>
   <small class="ch">Subtítulo e outros nomes são opcionais. Ex.: “Samurai X” também é “Rurouni Kenshin”; a busca da estante acha a obra por qualquer um.</small>
-  <div class="seg" id="col_own"><button type="button" data-v="0" class="on">Lista de desejos</button><button type="button" data-v="1">Já tenho</button><button type="button" data-v="2" title="Só cadastra na Biblioteca: não entra na lista de desejos nem como seu">Só biblioteca</button></div>
+  <div class="seg" id="col_own"><button type="button" data-v="0" class="on">Lista de desejos</button><button type="button" data-v="1">Já tenho</button><button type="button" data-v="2" title="Só cadastra na Biblioteca: não entra na lista de desejos nem como seu">Biblioteca</button></div>
   <div class="row"><input id="col_bbm" placeholder="Capas melhores? Cole o link de uma página (BlogBBM, Comic Vine…)"><button id="col_bbmgo">Buscar</button></div>
   <div class="row" id="col_bbmsel" hidden><select id="col_bbmset"></select><button id="col_bbmap">Usar estas capas</button></div>
   <div id="col_list"></div>

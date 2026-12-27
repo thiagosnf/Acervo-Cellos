@@ -6729,9 +6729,9 @@
    "series": "The Legend of Zelda - Perfect Edition",
    "volume": 1,
    "isbn": "",
-   "owned": false,
+   "owned": true,
    "cover": "capas/The-Legend-of-Zelda-Perfect-Edition-01.webp",
-   "updated": 1796191952308,
+   "updated": 1797879405661,
    "subtitle": "Ocarina of Time",
    "author": "Akira Himekawa",
    "publisher": "Panini",
@@ -7417,9 +7417,9 @@
    "series": "Assombrações do Pernambuco Velho",
    "volume": 2,
    "isbn": "",
-   "owned": false,
+   "owned": true,
    "cover": "capas/Assombracoes-do-Pernambuco-Velho-02.webp",
-   "updated": 1796193386473,
+   "updated": 1797879298899,
    "subtitle": "",
    "author": "Roberta Cirne",
    "publisher": "",
@@ -82754,12 +82754,13 @@
    "isbn": "",
    "owned": false,
    "cover": "capas/Marvel-Miau.webp",
-   "updated": 1798321795449,
+   "updated": 1798337505168,
    "subtitle": "",
    "author": "Nao Fuji",
    "publisher": "Marvel",
    "notes": "",
-   "file": "capas/Marvel-Miau.webp"
+   "file": "capas/Marvel-Miau.webp",
+   "bank": true
   },
   {
    "id": "my4ydjwcfnkd",
@@ -87474,12 +87475,13 @@
    "isbn": "",
    "owned": false,
    "cover": "capas/O-Bombastico-Diario-dos-Herois.webp",
-   "updated": 1798322985542,
+   "updated": 1798337753657,
    "subtitle": "por Shocker Ohno",
    "author": "",
    "publisher": "",
    "notes": "",
-   "file": "capas/O-Bombastico-Diario-dos-Herois.webp"
+   "file": "capas/O-Bombastico-Diario-dos-Herois.webp",
+   "bank": true
   },
   {
    "id": "my4z2zvl53ws",
@@ -88631,7 +88633,7 @@
   },
   "Tokyo Crazy Paradise": {
    "work": "Tokyo Crazy Paradise",
-   "edition": "Edição única",
+   "edition": "Edição Italiana",
    "ord": 1,
    "total": 6
   },
@@ -88740,7 +88742,7 @@
    "total": 19,
    "work": "Yu Yu Hakusho",
    "edition": "Edição Japonesa",
-   "ord": 3
+   "ord": 2
   },
   "Yu Yu Hakusho (Anime Comics)": {
    "total": 0,
@@ -88773,7 +88775,7 @@
    ],
    "work": "Yu Yu Hakusho",
    "edition": "2ª edição",
-   "ord": 2,
+   "ord": 3,
    "bank": true
   },
   "Yu Yu Hakusho br": {
@@ -93051,7 +93053,8 @@
     "label": "Capas Brasileiras",
     "chk": 1797880945998
    },
-   "total": 9
+   "total": 9,
+   "bank": true
   },
   "Full Metal Panic! Sigma! · Capas Japonesas": {
    "work": "Full Metal Panic! Sigma!",
@@ -93062,7 +93065,8 @@
     "label": "Capas Japonesas",
     "chk": 1797880945999
    },
-   "total": 19
+   "total": 19,
+   "bank": true
   },
   "Blood – The Last Vampire": {
    "work": "Blood – The Last Vampire",
@@ -93242,7 +93246,8 @@
     "url": "https://blogbbm.com/manga/wotakoi/",
     "label": "Capas Brasileiras",
     "chk": 1797964684235
-   }
+   },
+   "bank": true
   },
   "Game – Jogo Proibido": {
    "work": "Game – Jogo Proibido",
@@ -93388,7 +93393,8 @@
     "url": "https://blogbbm.com/manga/yamakaidan/",
     "label": "Capa Brasileira",
     "chk": 1797964888801
-   }
+   },
+   "bank": true
   },
   "Não chame de MISTÉRIO": {
    "work": "Não chame de MISTÉRIO",
@@ -93562,7 +93568,8 @@
     "url": "https://blogbbm.com/manga/kaisha/",
     "label": "Capas Brasileiras",
     "chk": 1797965018675
-   }
+   },
+   "bank": true
   },
   "Correspondência do Fim do Universo": {
    "work": "Correspondência do Fim do Universo",
@@ -94072,7 +94079,8 @@
    "work": "1945",
    "edition": "1ª Publicação",
    "ord": 1,
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "Colégio Feminino Bijinzaka": {
    "work": "Colégio Feminino Bijinzaka",
@@ -94088,7 +94096,8 @@
     "url": "https://blogbbm.com/manga/bijinzaka/",
     "label": "Capas Brasileiras",
     "chk": 1797967136999
-   }
+   },
+   "bank": true
   },
   "Lodoss War – A Bruxa Cinzenta": {
    "work": "Lodoss War – A Bruxa Cinzenta",
@@ -94441,7 +94450,8 @@
    "work": "Guia Mangá",
    "edition": "Edição única",
    "ord": 1,
-   "total": 18
+   "total": 18,
+   "bank": true
   },
   "Metrópolis": {
    "work": "Metrópolis",
@@ -94467,7 +94477,8 @@
     "label": "Capa Brasileira – 1ª Publicação",
     "chk": 1798319613694
    },
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "Vídia e o Sumiço da Coroa · Capa Brasileira – 2ª Publicação": {
    "work": "Vídia e o Sumiço da Coroa",
@@ -94478,7 +94489,8 @@
     "label": "Capa Brasileira – 2ª Publicação",
     "chk": 1798319613695
    },
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "Amar e ser amado": {
    "work": "Amar e ser amado",
@@ -94716,7 +94728,8 @@
     "label": "1ª Publicação",
     "chk": 1798321745177
    },
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "O Cão de Caça e Outras Histórias · 2ª Publicação": {
    "work": "O Cão de Caça e Outras Histórias",
@@ -94727,7 +94740,8 @@
     "label": "2ª Publicação",
     "chk": 1798321745178
    },
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "Em Busca do Tempo Perdido": {
    "work": "Em Busca do Tempo Perdido",
@@ -94874,7 +94888,8 @@
     "label": "1ª Publicação (2014)",
     "chk": 1798321253829
    },
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "Batman: A Máscara da Morte · 2ª Publicação (2023)": {
    "work": "Batman: A Máscara da Morte",
@@ -94885,7 +94900,8 @@
     "label": "2ª Publicação (2023)",
     "chk": 1798321253830
    },
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "Coringa: Operação Babá": {
    "work": "Coringa: Operação Babá",
@@ -94948,7 +94964,8 @@
     "label": "1ª Publicação",
     "chk": 1798321279003
    },
-   "total": 4
+   "total": 4,
+   "bank": true
   },
   "Batman – A Criança dos Sonhos · 2ª Publicação": {
    "work": "Batman – A Criança dos Sonhos",
@@ -94959,7 +94976,8 @@
     "label": "2ª Publicação",
     "chk": 1798321279006
    },
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "Batman e a Liga da Justiça": {
    "work": "Batman e a Liga da Justiça",
@@ -95387,7 +95405,8 @@
     "label": "1ª Publicação",
     "chk": 1798321851773
    },
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "Minha Experiência Lésbica com a Solidão · 2ª Publicação": {
    "work": "Minha Experiência Lésbica com a Solidão",
@@ -95398,7 +95417,8 @@
     "label": "2ª Publicação",
     "chk": 1798321851774
    },
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "A Magia Continua": {
    "work": "A Magia Continua",
@@ -95424,7 +95444,8 @@
     "label": "1ª Publicação (Script)",
     "chk": 1798321878166
    },
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "Ryuko · 2ª Publicação (Tábula)": {
    "work": "Ryuko",
@@ -95435,7 +95456,8 @@
     "label": "2ª Publicação (Tábula)",
     "chk": 1798321878167
    },
-   "total": 2
+   "total": 2,
+   "bank": true
   },
   "A Princesa e o Cavaleiro – A Noite da Princesa": {
    "work": "A Princesa e o Cavaleiro – A Noite da Princesa",
@@ -95665,7 +95687,8 @@
     "label": "1ª Publicação (Conrad)",
     "chk": 1798322378381
    },
-   "total": 38
+   "total": 38,
+   "bank": true
   },
   "Blade · 2ª Publicação (JBC)": {
    "work": "Blade",
@@ -95676,7 +95699,8 @@
     "label": "2ª Publicação (JBC)",
     "chk": 1798322378384
    },
-   "total": 15
+   "total": 15,
+   "bank": true
   },
   "Love Junkies": {
    "work": "Love Junkies",
@@ -95753,7 +95777,8 @@
     "label": "1ª Publicação (Conrad)",
     "chk": 1798322476434
    },
-   "total": 3
+   "total": 3,
+   "bank": true
   },
   "Gon · 2ª Publicação (NewPOP)": {
    "work": "Gon",
@@ -95764,7 +95789,8 @@
     "label": "2ª Publicação (NewPOP)",
     "chk": 1798322476436
    },
-   "total": 4
+   "total": 4,
+   "bank": true
   },
   "Éden – Um Mundo Infinito · 2ª edição": {
    "work": "Éden – Um Mundo Infinito",
@@ -95798,7 +95824,8 @@
     "label": "2ª publicação (JBC)",
     "chk": 1798322620904
    },
-   "total": 18
+   "total": 18,
+   "bank": true
   },
   "Battle Angel Alita · 3ª publicação (JBC)": {
    "work": "Battle Angel Alita",
@@ -95809,7 +95836,8 @@
     "label": "3ª publicação (JBC)",
     "chk": 1798322620906
    },
-   "total": 4
+   "total": 4,
+   "bank": true
   },
   "Battle Angel Alita · Edição Digital (JBC)": {
    "work": "Battle Angel Alita",
@@ -95820,7 +95848,8 @@
     "label": "Edição Digital (JBC)",
     "chk": 1798322620907
    },
-   "total": 9
+   "total": 9,
+   "bank": true
   },
   "Combat / Pineapple Army": {
    "work": "Combat / Pineapple Army",
@@ -95875,7 +95904,8 @@
     "label": "1ª Publicação (CONRAD)",
     "chk": 1798322698627
    },
-   "total": 3
+   "total": 3,
+   "bank": true
   },
   "Preto & Branco · 2ª Publicação (DEVIR)": {
    "work": "Preto & Branco",
@@ -95886,7 +95916,8 @@
     "label": "2ª Publicação (DEVIR)",
     "chk": 1798322698628
    },
-   "total": 1
+   "total": 1,
+   "bank": true
   },
   "A Lenda de Kamui": {
    "work": "A Lenda de Kamui",
@@ -95914,7 +95945,8 @@
     "label": "1ª Publicação (Globo)",
     "chk": 1798322750534
    },
-   "total": 38
+   "total": 38,
+   "bank": true
   },
   "AKIRA · 2ª Publicação (JBC)": {
    "work": "AKIRA",
@@ -95925,7 +95957,8 @@
     "label": "2ª Publicação (JBC)",
     "chk": 1798322750537
    },
-   "total": 6
+   "total": 6,
+   "bank": true
   },
   "Clássicos Realistas de Contos e Quadrinhos": {
    "work": "Clássicos Realistas de Contos e Quadrinhos",

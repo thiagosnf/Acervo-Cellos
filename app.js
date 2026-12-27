@@ -197,7 +197,9 @@ const workItems=w=>memo('w:'+w,()=>{if(!RM)return items.filter(i=>i.series&&work
 function oneVol(w,k){const its=k?items.filter(i=>i.series===k):workItems(w);if(its.length!==1)return null;if(!k&&edsOf(w).length>1)return null;return seriesTotal(its[0].series)<=1?its[0]:null}
 function openWE(w,k){const one=oneVol(w,k);if(one){openView(one);return}
  marcar('w:'+w,k&&'e:'+k);
- const u=k&&wU(w).find(x=>uniCount(x)>1);
+ /* conta a franquia como a estante vai desenhar: sem o que está só na Biblioteca (senão ela “some” e a tela volta ao topo) */
+ const vis=x=>{const a=uniItems(x).filter(i=>q||bank||!bankItem(i));return new Set(a.filter(i=>i.series).map(i=>i.series)).size+a.filter(i=>!i.series).length};
+ const u=k&&wU(w).find(x=>vis(x)>1);
  if(u){openWork=null;openEd=null;openUni=u;render();focusSec(k);return}
  openWork=w;openEd=null;render();if(k)focusSec(k);else irY(0)}
 /* abre a franquia já rolada até a edição escolhida, com um destaque rápido */
@@ -423,7 +425,7 @@ const reordEds=box=>wireReorder(box,{sel:'.sec',grip:':scope>.sec>.eh>.grip',cls
 /* ---------- desfazer exclusões: a exclusão vale na hora, mas os arquivos de capa só são apagados depois de 10 s ---------- */
 const cloneJ=o=>o==null?o:JSON.parse(JSON.stringify(o));
 let undoP=null;
-function offerUndo(msg,undo,commit){flushUndo();undoP={undo,commit,timer:setTimeout(flushUndo,10000)};toast(msg,10000,{label:'Desfazer',fn:runUndo})}
+function offerUndo(msg,undo,commit){flushUndo();undoP={undo,commit,timer:setTimeout(flushUndo,5000)};toast(msg,5000,{label:'Desfazer',fn:runUndo})}
 function flushUndo(){const p=undoP;if(!p)return;undoP=null;clearTimeout(p.timer);if(p.commit)try{p.commit()}catch(e){warn('concluir exclusão',e)}}
 async function runUndo(){const p=undoP;if(!p)return;undoP=null;clearTimeout(p.timer);try{await p.undo()}catch(e){ui.alert('Não consegui desfazer: '+e.message)}}
 addEventListener('pagehide',flushUndo);
@@ -625,7 +627,7 @@ function openForm(it,pre){
  $('#f_title').value=it?workOf(it):(p.title||'');$('#f_sub').value=it?.subtitle||p.subtitle||'';autoS=it?'':(p.subtitle||'');$('#f_type').value=p.type||'Mangá';
  $('#f_ed').value=it?(it.series&&edName(it.series)!==DEFED?edName(it.series):''):(p.edition&&p.edition!==DEFED?p.edition:'');$('#f_vol').value=p.volume??'';
  $('#f_tot').value=(p.series&&edOf(p.series).total)||p.total||'';$('#f_tot').placeholder=p.series&&seriesTotal(p.series)?String(seriesTotal(p.series)):'automático';
- $('#f_isbn').value=it?.isbn||'';$('#f_own').checked=it?it.owned:!!p.owned;syncOwn();$('#f_aut').value=it?.author||p.author||'';$('#f_pub').value=it?.publisher||p.publisher||'';$('#f_obs').value=it?.notes||'';
+ $('#f_isbn').value=it?.isbn||'';$('#f_own').checked=it?it.owned:!!p.owned;fLib=it?!it.owned&&bankItem(it):!p.owned&&(srv||maint);syncOwn();$('#f_aut').value=it?.author||p.author||'';$('#f_pub').value=it?.publisher||p.publisher||'';$('#f_obs').value=it?.notes||'';
  iSt={main:(it?itU(it):(p.universes||[]))[0]||'',rel:[...(it?itR(it):(p.related||[]))]};drawIU();
  $('#isbnmsg').textContent='';fready=false;pending=it?.cover||null;showCover();fready=true;dirty=false;clearTimeout(tm);
  setDel(!!it);
@@ -703,7 +705,8 @@ async function doSave(o){
   else if(!sameU(unis,wU(work))||!sameU(rels,wR(work))){setWorkUnis(work,unis);setWorkRel(work,rels);mc=true}
  }else{if(unis.length)it.universes=unis;if(rels.length)it.related=rels}
  if(isHttp(it.cover)){if(await localize(it))pending=it.cover;else toast('Não consegui baixar a capa agora ('+imgErr+'). Ela fica como link e tento de novo ao abrir o app.',6000)}
- if(!key&&editing&&editing.bank&&!it.owned)it.bank=true;
+ if(!key&&fLib&&!it.owned)it.bank=true;
+ const nova=!!key&&!items.some(x=>x.series===key);   /* a edição ainda não tinha item */
  const oldF=editing?diskFile(editing):null;it.file=editing?.file;
  if(isData(it.cover)&&(!it.file||!it.file.endsWith(ext(it))))it.file=niceName(it);if(!it.cover)it.file=null;
  const curF=it.cover?diskFile(it):null;if(oldF&&oldF!==curF)await delFile(oldF);
@@ -713,7 +716,9 @@ async function doSave(o){
  {const old=editing?.series;if(old&&old!==key&&meta[old]&&!items.some(i=>i.series===old)){const om=meta[old];
   if(created&&meta[key]){meta[key]={...meta[key],ord:om.ord||meta[key].ord,total:Math.max(om.total||0,meta[key].total||0)};if((om.titles||[]).some(Boolean))meta[key].titles=om.titles;delete meta[old];mc=true}
   else if((om.total||0)<=1&&!(om.titles||[]).some(Boolean)){delete meta[old];mc=true}}}
- if(key&&meta[key]&&meta[key].bank&&(!editing||it.owned)){const m={...meta[key]};delete m.bank;meta[key]=m;mc=true}
+ if(key&&meta[key]&&meta[key].bank&&(it.owned||!fLib)){const m={...meta[key]};delete m.bank;meta[key]=m;mc=true}
+  /* “Biblioteca”: vale para edição nova, ou para a edição do item que está sendo editado */
+  if(key&&fLib&&!it.owned&&(editing||nova)){meta[key]={...edOf(key),bank:true};mc=true}
  if(gcEds())mc=true;
  if(mc)await saveMeta();
  syncItem(it).then(dirLabel).catch(e=>{if(dir||srv)ui.alert('Não salvou na pasta: '+e.message)});
@@ -1008,8 +1013,9 @@ $('#b_fill').onclick=async()=>{
   touch();updNav()};
  $('#s_ok').onclick=apply;
  $('#s_col').onclick=async()=>{if(sel<0)return;const c=cands[sel];await apply();bulkFromForm(c)}};
-const syncOwn=()=>[...$('#ownseg').children].forEach(b=>b.classList.toggle('on',(b.dataset.v==='1')===$('#f_own').checked));
-$('#ownseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#f_own').checked=b.dataset.v==='1';syncOwn();$('#f_own').dispatchEvent(new Event('change',{bubbles:true}))});
+let fLib=false;   /* cadastro manual em “Biblioteca” */
+const syncOwn=()=>[...$('#ownseg').children].forEach(b=>b.classList.toggle('on',b.dataset.v===($('#f_own').checked?'1':fLib?'2':'0')));
+$('#ownseg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#f_own').checked=b.dataset.v==='1';fLib=b.dataset.v==='2';syncOwn();$('#f_own').dispatchEvent(new Event('change',{bubbles:true}))});
 
 /* ---------- buscar na internet e montar coleções inteiras ---------- */
 const nkey=s=>norm(s).replace(/[^a-z0-9]+/g,' ').trim();
@@ -1240,7 +1246,7 @@ $('#col_ok').onclick=async()=>{const PK='c';
   prog(PK,'Salvando na estante…');await tx('items','readwrite',s=>out.forEach(i=>s.put(i)));
   if(await ready(true)){const ds=out.filter(i=>isData(i.cover));let q=0;for(const it of ds){prog(PK,'Gravando capas na pasta…',++q,ds.length);await put(fname(it),await (await fetch(it.cover)).blob())}}
   prog(PK,'Finalizando…');
-  const m={...edOf(ek),work:name,edition:lab};/* “Só biblioteca”: edição nova (ou que já estava só lá) fica na Biblioteca; uma que já é da estante não muda de lugar */
+  const m={...edOf(ek),work:name,edition:lab};/* “Biblioteca”: edição nova (ou que já estava só lá) fica na Biblioteca; uma que já é da estante não muda de lugar */
   if(lib){if(nova||m.bank)m.bank=true}else if(!bulk.ref.fill)delete m.bank;m.total=Math.max(m.total||0,tot,...sel.map(r=>r.e.vol));
   const tl=[...(m.titles||[])];bulk.rows.forEach(r=>{const l=r.e.subtitle||(bulk.numbered?'':subOf(r.e.title,name));if(l&&!tl[r.e.vol-1])tl[r.e.vol-1]=l});
   m.titles=Array.from({length:Math.max(tl.length,m.total)},(_,i)=>tl[i]||'');
@@ -1503,18 +1509,21 @@ async function addMulti(jobs,type){
 let amAlt=[],aSt={main:'',rel:[]},aAuto='';
 const drawAU=()=>drawUR($('#am_main'),$('#am_rel'),aSt,()=>$('#am_name').value.trim()||'esta obra');
 function amAsk(n,def){return new Promise(res=>{const o=$('#am'),w0=(def||'').trim();
- $('#am_h').textContent=n===1?'Adicionar a edição marcada':'Adicionar as '+n+' edições marcadas';$('#am_m').textContent='Elas entram na mesma obra, como “não tenho”.';
+ $('#am_h').textContent=n===1?'Adicionar a edição marcada':'Adicionar as '+n+' edições marcadas';$('#am_m').textContent='Elas entram na mesma obra, como “não tenho”. Escolha onde ficam:';
  $('#am_name').value=w0;$('#am_sub').value=wk(w0).sub||'';amAlt=[...wAlt(w0)];tagEd($('#am_alt'),amAlt,'Digite outro nome e aperte Enter');
  const done=v=>{o.hidden=true;res(v)};
  aSt={main:wU(w0)[0]||w0,rel:[...wR(w0)]};aAuto=wU(w0).length?'':w0;drawAU();
  $('#am_name').oninput=()=>{const n=$('#am_name').value.trim();if(aAuto&&aSt.main===aAuto){aSt.main=n;aAuto=n;drawAU()}};
  $('#am_name').onchange=()=>{const w=$('#am_name').value.trim();if(w&&workKnown(w)){if(wU(w).length||wR(w).length){aSt={main:wU(w)[0]||'',rel:[...wR(w)]};aAuto='';drawAU()}if(!$('#am_sub').value)$('#am_sub').value=wk(w).sub||'';wAlt(w).forEach(a=>{if(!amAlt.some(y=>norm(y)===norm(a)))amAlt.push(a)});tagEd($('#am_alt'),amAlt,'Digite outro nome e aperte Enter')}};
- $('#am_ok').onclick=()=>{const w=$('#am_name').value.trim();if(!w){ui.alert('Dê um título (o nome da obra).');return}done({work:w,sub:$('#am_sub').value.trim(),alt:amAlt.slice(),main:aSt.main,rel:aSt.rel.slice()})};
+ const seg=v=>[...$('#am_own').children].forEach(b=>b.classList.toggle('on',b.dataset.v===v));seg(srv||maint?'2':'0');
+ $('#am_own').onclick=e=>{const b=e.target.closest('button');if(b)seg(b.dataset.v)};
+ $('#am_ok').onclick=()=>{const w=$('#am_name').value.trim();if(!w){ui.alert('Dê um título (o nome da obra).');return}done({lib:$('#am_own .on').dataset.v==='2',work:w,sub:$('#am_sub').value.trim(),alt:amAlt.slice(),main:aSt.main,rel:aSt.rel.slice()})};
  $('#am_cx').onclick=()=>done(null);o.hidden=false;$('#am_name').focus()})}
 async function addEditions(eds,work,type,bad,nm){const PK='w';
  const M=$('#w_msg'),used=new Set(),now=Date.now(),jobs=[],out=[];
  /* “1ª Publicação”, “2ª edição”…: o número define a ordem em que as edições entram (as sem número vêm depois, na ordem da página) */
  const ordN=l=>{const m=String(l||'').match(/(\d+)\s*[ªa°º]?\s*(?:publica|edi[cç]|impress)/i);return m?+m[1]:1e6};
+ const lib=!!(nm&&nm.lib),antes=new Set(edsOf(work));
  eds=eds.map((r,n)=>({r,n})).sort((a,b)=>ordN(a.r.label)-ordN(b.r.label)||a.n-b.n).map(x=>x.r);
  for(const r of eds){const base=(r.label||DEFED).slice(0,60);let l=base,n=2;while(used.has(norm(l)))l=base+' ('+(n++)+')';used.add(norm(l));
   let ek=edsOf(work).find(k=>norm(edName(k))===norm(l))||null;
@@ -1535,12 +1544,12 @@ async function addEditions(eds,work,type,bad,nm){const PK='w';
   prog(PK,'Salvando na estante…');await tx('items','readwrite',s=>out.forEach(i=>s.put(i)));
   if(await ready(true)){const ds=out.filter(i=>isData(i.cover));let q=0;for(const it of ds){prog(PK,'Gravando capas na pasta…',++q,ds.length);await put(fname(it),await (await fetch(it.cover)).blob())}}
   prog(PK,'Finalizando…');
-  for(const ek of new Set(jobs.map(j=>j.ek))){const m={...edOf(ek)};delete m.bank;m.total=Math.max(m.total||0,...jobs.filter(j=>j.ek===ek).map(j=>j.e.vol));meta[ek]=m}
+  for(const ek of new Set(jobs.map(j=>j.ek))){const m={...edOf(ek)};if(!lib)delete m.bank;else if(!antes.has(ek))m.bank=true;m.total=Math.max(m.total||0,...jobs.filter(j=>j.ek===ek).map(j=>j.e.vol));meta[ek]=m}
   if(nm){setWorkNames(work,nm.sub||wk(work).sub||'',[...wAlt(work),...nm.alt]);setWorkUnis(work,nm.main?[nm.main]:[]);setWorkRel(work,nm.rel||[])}
   await saveMeta();
   progEnd('w');
-  $('#web').hidden=true;openWork=work;openUni=null;render();irY(0);
-  toast(eds.length+(eds.length===1?' edição':' edições')+' de “'+work+'” adicionada'+(eds.length===1?'':'s')+' ('+out.length+' volumes).'+(bad&&bad.length?' Não consegui ler: '+bad.join('; ')+'.':'')+(nofile?' '+nofile+' capa(s) ficaram como link ('+imgErr+') e tento de novo ao abrir o app.':''),(nofile||(bad&&bad.length))?10000:5000)
+  $('#web').hidden=true;openWork=lib&&!maint&&!q?null:work;openUni=null;render();irY(0);
+  toast(eds.length+(eds.length===1?' edição':' edições')+' de “'+work+'” adicionada'+(eds.length===1?'':'s')+' ('+out.length+' volumes)'+(lib?', só na '+BANCO:'')+'.'+(bad&&bad.length?' Não consegui ler: '+bad.join('; ')+'.':'')+(nofile?' '+nofile+' capa(s) ficaram como link ('+imgErr+') e tento de novo ao abrir o app.':''),(nofile||(bad&&bad.length))?10000:5000)
  }catch(err){ui.alert('Não deu certo: '+(err.message||err))}}
 
 /* ---------- engrenagem: tema, exportar, importar e pasta ---------- */
