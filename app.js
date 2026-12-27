@@ -155,6 +155,11 @@ const dropTomb=id=>{if(tombs.some(t=>t.id===id)){tombs=tombs.filter(t=>t.id!==id
 const clone=o=>JSON.parse(JSON.stringify(o||{}));
 const diffKeys=(cur,base)=>Object.keys(cur||{}).filter(k=>!base||JSON.stringify(cur[k])!==JSON.stringify(base[k]));
 const merge3=(loc,base,rem)=>{if(!base)return rem;const o={...rem};for(const k of new Set([...Object.keys(loc||{}),...Object.keys(base)])){if(JSON.stringify((loc||{})[k])!==JSON.stringify(base[k])){if(loc&&loc[k]!==undefined)o[k]=loc[k];else delete o[k]}}return o};
+/* edições: junta campo a campo (um detalhe mudado no aparelho não segura o resto). E o que o site diz estar só na Biblioteca
+   só vai para os desejos se você pediu neste aparelho (marca “des”), marcou como seu ou acrescentou volume aqui */
+const mergeMeta=(loc,base,rem,its)=>{const o=merge3(loc,base,rem);if(!base)return o;const fica=new Set(its.filter(i=>i.series&&(i.owned||i.local)).map(i=>i.series));
+ for(const k of Object.keys(rem||{})){if(k==='_bk')continue;const l=(loc||{})[k],r=rem[k];if(l&&base[k])o[k]=merge3(l,base[k],r);
+  if(r&&r.bank&&!(l&&l.des)&&!fica.has(k))o[k]={...(o[k]||r),bank:true}}return o};
 const pendingN=()=>{const t=+ls.get('estante.exportedAt')||0;return items.filter(i=>i.local&&(i.updated||0)>t).length+tombs.filter(x=>x.at>t).length};
 function updExpLabel(){const b=$('#exp');if(!b)return;const n=localMode()?pendingN():0,l='Exportar backup'+(n?' · '+n+(n===1?' alteração nova':' alterações novas'):'');$('#gear').classList.toggle('pend',n>0);const h=$('#gmHint');if(h)h.hidden=!localMode();if(l===expLbl)return;expLbl=l;setBtn(b,IC.up,l)}
 const saveMeta=async()=>{await tx('meta','readwrite',s=>{s.put(meta,'series');s.put(works,'works');return s.put(franq,'franq')});syncJson().then(dirLabel).catch(e=>{if(dir||srv)ui.alert('Não salvou na pasta: '+e.message)})};
@@ -1652,7 +1657,7 @@ async function setBank(r,on){
  if(r.kind==='solo'){const it=r.it;if(on)it.bank=true;else delete it.bank;it.updated=Date.now();it.local=!srv&&!dir;
   try{await tx('items','readwrite',s=>s.put(it))}catch(e){warn('mover no banco',e)}
   syncItem(it).then(dirLabel).catch(e=>{if(dir||srv)ui.alert('Não salvou na pasta: '+e.message)})}
- else{const m={...meta[r.k]};if(on)m.bank=true;else delete m.bank;meta[r.k]=m;marcar('e:'+r.k,'w:'+workKey(r.k));await saveMeta()}}
+ else{const m={...meta[r.k]};if(on){m.bank=true;delete m.des}else{delete m.bank;if(localMode())m.des=Date.now()}meta[r.k]=m;marcar('e:'+r.k,'w:'+workKey(r.k));await saveMeta()}}
 async function toWish(r){await setBank(r,false);render();offerUndo('“'+r.title+'” foi para a lista de desejos.',async()=>{await setBank(r,true);render();toast('Desfeito.')})}
 async function toBank(r){await setBank(r,true);render();offerUndo('“'+r.title+'” voltou para a '+BANCO+'.',async()=>{await setBank(r,false);render();toast('Desfeito.')})}
 /* no modo manutenção, uma obra cujas edições estão todas no Banco ganha a etiqueta e o coração */
@@ -1947,9 +1952,9 @@ async function pull(){if(dir&&!srv)return;try{const r=await fetch('dados.json?'+
   const loc=items.filter(i=>i.local),gone=new Set(tombs.map(t=>t.id));
   items=rN.items.filter(r=>!gone.has(r.id)).map(r=>{const l=loc.find(x=>x.id===r.id);return l&&(l.updated||0)>(r.updated||0)?l:r});
   loc.forEach(l=>{if(!rN.items.some(r=>r.id===l.id)&&!gone.has(l.id))items.push(l)});
-  const b=baseMeta;meta=merge3(old.meta,b&&b.meta,rN.meta);works=merge3(old.works,b&&b.works,rN.works);franq=merge3(old.franq,b&&b.franq,rN.franq);
+  const b=baseMeta;meta=mergeMeta(old.meta,b&&b.meta,rN.meta,items);works=merge3(old.works,b&&b.works,rN.works);franq=merge3(old.franq,b&&b.franq,rN.franq);
   baseMeta={meta:rN.meta,works:rN.works,franq:rN.franq}}
- const mg=migrateModel(),fo=fixOrders();if(!srv){await tx('meta','readwrite',st=>st.put(baseMeta,'base'));await saveTombs()}if(!mg&&!fo&&sigData()===before){items=old.items;meta=old.meta;works=old.works;franq=old.franq;checkDupes();return}await tx('items','readwrite',s=>{s.clear();items.forEach(i=>s.put(i))});await tx('meta','readwrite',s=>{s.put(meta,'series');s.put(works,'works');return s.put(franq,'franq')});if(fo||mg)await saveMeta();render();checkDupes()}catch{}}
+ const mg=migrateModel(),fo=fixOrders();if(!srv)await saveTombs();if(!mg&&!fo&&sigData()===before){items=old.items;meta=old.meta;works=old.works;franq=old.franq;if(!srv)await tx('meta','readwrite',st=>st.put(baseMeta,'base'));checkDupes();return}await tx('items','readwrite',s=>{s.clear();items.forEach(i=>s.put(i))});await tx('meta','readwrite',s=>{if(!srv)s.put(baseMeta,'base');s.put(meta,'series');s.put(works,'works');return s.put(franq,'franq')});if(fo||mg)await saveMeta();render();checkDupes()}catch{}}
 (async()=>{try{db=await idb();items=await tx('items','readonly',s=>s.getAll())||[];meta=(await tx('meta','readonly',s=>s.get('series')))||{};works=(await tx('meta','readonly',s=>s.get('works')))||{};franq=(await tx('meta','readonly',s=>s.get('franq')))||{};dir=(await tx('meta','readonly',s=>s.get('dir')))||null;tombs=(await tx('meta','readonly',s=>s.get('removed')))||[];baseMeta=(await tx('meta','readonly',s=>s.get('base')))||null}
  catch{ui.alert('Seu navegador bloqueou o armazenamento local, então nada será salvo.')}
  try{srv=(await fetch('api/ping',{cache:'no-store'})).ok}catch{/* sem servidor.py: modo navegador */}
