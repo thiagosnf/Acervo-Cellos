@@ -48789,7 +48789,7 @@
    "author": "Kohta Hirano",
    "publisher": "JBC",
    "notes": "",
-   "updated": 1796669448739,
+   "updated": 1798340490342,
    "file": "capas/Hellsing-2-Publicacao-01.webp"
   },
   {
@@ -48821,7 +48821,7 @@
    "author": "Kohta Hirano",
    "publisher": "JBC",
    "notes": "",
-   "updated": 1796669448739,
+   "updated": 1798340490342,
    "file": "capas/Hellsing-2-Publicacao-06.webp"
   },
   {
@@ -48837,7 +48837,7 @@
    "author": "Kohta Hirano",
    "publisher": "JBC",
    "notes": "",
-   "updated": 1796669448739,
+   "updated": 1798340490342,
    "file": "capas/Hellsing-2-Publicacao-02.webp"
   },
   {
@@ -48853,7 +48853,7 @@
    "author": "Kohta Hirano",
    "publisher": "JBC",
    "notes": "",
-   "updated": 1796669448739,
+   "updated": 1798340490342,
    "file": "capas/Hellsing-2-Publicacao-05.webp"
   },
   {
@@ -48869,7 +48869,7 @@
    "author": "Kohta Hirano",
    "publisher": "JBC",
    "notes": "",
-   "updated": 1796669448739,
+   "updated": 1798340490342,
    "file": "capas/Hellsing-2-Publicacao-04.webp"
   },
   {
@@ -48885,24 +48885,8 @@
    "author": "Kohta Hirano",
    "publisher": "JBC",
    "notes": "",
-   "updated": 1796669448739,
+   "updated": 1798340490342,
    "file": "capas/Hellsing-2-Publicacao-03.webp"
-  },
-  {
-   "id": "mxdmlq7w2ns4",
-   "title": "Hellsing",
-   "type": "Mangá",
-   "series": "Hellsing · 2ª Publicação",
-   "volume": 11,
-   "isbn": "",
-   "owned": false,
-   "cover": "capas/Hellsing-2-Publicacao-11.webp",
-   "subtitle": "",
-   "author": "Kohta Hirano",
-   "publisher": "JBC",
-   "notes": "",
-   "updated": 1796669448739,
-   "file": "capas/Hellsing-2-Publicacao-11.webp"
   },
   {
    "id": "mxdmlq7wdfz2",
@@ -48917,7 +48901,7 @@
    "author": "Kohta Hirano",
    "publisher": "JBC",
    "notes": "",
-   "updated": 1796669448739,
+   "updated": 1798340490342,
    "file": "capas/Hellsing-2-Publicacao-07.webp"
   },
   {
@@ -48933,7 +48917,7 @@
    "author": "Kohta Hirano",
    "publisher": "JBC",
    "notes": "",
-   "updated": 1796669448739,
+   "updated": 1798340490342,
    "file": "capas/Hellsing-2-Publicacao-10.webp"
   },
   {
@@ -48949,7 +48933,7 @@
    "author": "Kohta Hirano",
    "publisher": "JBC",
    "notes": "",
-   "updated": 1796669448739,
+   "updated": 1798340490342,
    "file": "capas/Hellsing-2-Publicacao-08.webp"
   },
   {
@@ -48965,7 +48949,7 @@
    "author": "Kohta Hirano",
    "publisher": "JBC",
    "notes": "",
-   "updated": 1796669448739,
+   "updated": 1798340490342,
    "file": "capas/Hellsing-2-Publicacao-09.webp"
   },
   {
@@ -87546,6 +87530,1046 @@
    "notes": "",
    "updated": 1798323077183,
    "file": "capas/Harem-End-01.webp"
+  },
+  {
+   "id": "my594yke2jqc",
+   "title": "Ero-Goru: O Erótico Grotesco",
+   "type": "Mangá",
+   "series": "Ero-Goru: O Erótico Grotesco",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Ero-Goru-O-Erotico-Grotesco-01.webp",
+   "subtitle": "",
+   "author": "Suehiro Maruo",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798339888204,
+   "file": "capas/Ero-Goru-O-Erotico-Grotesco-01.webp"
+  },
+  {
+   "id": "my596ubcw0y1",
+   "title": "XXX Holic",
+   "type": "Mangá",
+   "series": "XXX Holic · 2ª edição",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/XXX-Holic-2-edicao-01.webp",
+   "subtitle": "",
+   "author": "CLAMP",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1798339975862,
+   "file": "capas/XXX-Holic-2-edicao-01.webp"
+  },
+  {
+   "id": "my596ubc0onr",
+   "title": "XXX Holic",
+   "type": "Mangá",
+   "series": "XXX Holic · 2ª edição",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/XXX-Holic-2-edicao-02.webp",
+   "subtitle": "",
+   "author": "CLAMP",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1798339975862,
+   "file": "capas/XXX-Holic-2-edicao-02.webp"
+  },
+  {
+   "id": "my596ubct877",
+   "title": "XXX Holic",
+   "type": "Mangá",
+   "series": "XXX Holic · 2ª edição",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/XXX-Holic-2-edicao-03.webp",
+   "subtitle": "",
+   "author": "CLAMP",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1798339975862,
+   "file": "capas/XXX-Holic-2-edicao-03.webp"
+  },
+  {
+   "id": "my596ubcirn6",
+   "title": "XXX Holic",
+   "type": "Mangá",
+   "series": "XXX Holic · 2ª edição",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/XXX-Holic-2-edicao-04.webp",
+   "subtitle": "",
+   "author": "CLAMP",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1798339975862,
+   "file": "capas/XXX-Holic-2-edicao-04.webp"
+  },
+  {
+   "id": "my596ubc2oo7",
+   "title": "XXX Holic",
+   "type": "Mangá",
+   "series": "XXX Holic · 2ª edição",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/XXX-Holic-2-edicao-05.webp",
+   "subtitle": "",
+   "author": "CLAMP",
+   "publisher": "JBC",
+   "notes": "",
+   "updated": 1798339975862,
+   "file": "capas/XXX-Holic-2-edicao-05.webp"
+  },
+  {
+   "id": "my598a5ur1uo",
+   "title": "Adolf",
+   "type": "Mangá",
+   "series": "Adolf",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Adolf-01.webp",
+   "subtitle": "",
+   "author": "Osamu Tezuka",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340043023,
+   "file": "capas/Adolf-01.webp"
+  },
+  {
+   "id": "my598a5usbkd",
+   "title": "Adolf",
+   "type": "Mangá",
+   "series": "Adolf",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Adolf-02.webp",
+   "subtitle": "",
+   "author": "Osamu Tezuka",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340043023,
+   "file": "capas/Adolf-02.webp"
+  },
+  {
+   "id": "my598a5ujkpo",
+   "title": "Adolf",
+   "type": "Mangá",
+   "series": "Adolf",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Adolf-03.webp",
+   "subtitle": "",
+   "author": "Osamu Tezuka",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340043023,
+   "file": "capas/Adolf-03.webp"
+  },
+  {
+   "id": "my598a5uuyg5",
+   "title": "Adolf",
+   "type": "Mangá",
+   "series": "Adolf",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Adolf-04.webp",
+   "subtitle": "",
+   "author": "Osamu Tezuka",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340043023,
+   "file": "capas/Adolf-04.webp"
+  },
+  {
+   "id": "my598a5u6r6f",
+   "title": "Adolf",
+   "type": "Mangá",
+   "series": "Adolf",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Adolf-05.webp",
+   "subtitle": "",
+   "author": "Osamu Tezuka",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340043023,
+   "file": "capas/Adolf-05.webp"
+  },
+  {
+   "id": "my598a5uc6i1",
+   "title": "Adolf",
+   "type": "Mangá",
+   "series": "Adolf · 2ª Publicação",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Adolf-2-Publicacao-01.webp",
+   "subtitle": "",
+   "author": "Osamu Tezuka",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340043023,
+   "file": "capas/Adolf-2-Publicacao-01.webp"
+  },
+  {
+   "id": "my598a5u1b0r",
+   "title": "Adolf",
+   "type": "Mangá",
+   "series": "Adolf · 2ª Publicação",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Adolf-2-Publicacao-02.webp",
+   "subtitle": "",
+   "author": "Osamu Tezuka",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340043023,
+   "file": "capas/Adolf-2-Publicacao-02.webp"
+  },
+  {
+   "id": "my598jckbj31",
+   "title": "Bambi",
+   "type": "Mangá",
+   "series": "Bambi",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Bambi-01.webp",
+   "subtitle": "",
+   "author": "Atsushi Kaneko",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340054988,
+   "file": "capas/Bambi-01.webp"
+  },
+  {
+   "id": "my598jckajth",
+   "title": "Bambi",
+   "type": "Mangá",
+   "series": "Bambi",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Bambi-02.webp",
+   "subtitle": "",
+   "author": "Atsushi Kaneko",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340054988,
+   "file": "capas/Bambi-02.webp"
+  },
+  {
+   "id": "my598jclh6xn",
+   "title": "Bambi",
+   "type": "Mangá",
+   "series": "Bambi",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Bambi-03.webp",
+   "subtitle": "",
+   "author": "Atsushi Kaneko",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340054988,
+   "file": "capas/Bambi-03.webp"
+  },
+  {
+   "id": "my598jcl5xxb",
+   "title": "Bambi",
+   "type": "Mangá",
+   "series": "Bambi",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Bambi-04.webp",
+   "subtitle": "",
+   "author": "Atsushi Kaneko",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340054988,
+   "file": "capas/Bambi-04.webp"
+  },
+  {
+   "id": "my5995qwfy0g",
+   "title": "O Livro do Vento",
+   "type": "Mangá",
+   "series": "O Livro do Vento · 2ª edição",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/O-Livro-do-Vento-2-edicao-01.webp",
+   "subtitle": "",
+   "author": "Kan Furuyama; Jiro Taniguchi",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340084120,
+   "file": "capas/O-Livro-do-Vento-2-edicao-01.webp"
+  },
+  {
+   "id": "my59a9ux03vg",
+   "title": "Yuki",
+   "type": "Mangá",
+   "series": "Yuki",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-01.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1798340135655,
+   "file": "capas/Yuki-01.webp"
+  },
+  {
+   "id": "my59a9uyd144",
+   "title": "Yuki",
+   "type": "Mangá",
+   "series": "Yuki",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-02.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1798340135655,
+   "file": "capas/Yuki-02.webp"
+  },
+  {
+   "id": "my59a9uy650e",
+   "title": "Yuki",
+   "type": "Mangá",
+   "series": "Yuki",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-03.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1798340135655,
+   "file": "capas/Yuki-03.webp"
+  },
+  {
+   "id": "my59a9uyfkg8",
+   "title": "Yuki",
+   "type": "Mangá",
+   "series": "Yuki",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-04.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1798340135655,
+   "file": "capas/Yuki-04.webp"
+  },
+  {
+   "id": "my59a9uy16xu",
+   "title": "Yuki",
+   "type": "Mangá",
+   "series": "Yuki",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-05.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1798340135655,
+   "file": "capas/Yuki-05.webp"
+  },
+  {
+   "id": "my59a9uyvr3f",
+   "title": "Yuki",
+   "type": "Mangá",
+   "series": "Yuki",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-06.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1798340135655,
+   "file": "capas/Yuki-06.webp"
+  },
+  {
+   "id": "my59a9uyfori",
+   "title": "Yuki",
+   "type": "Mangá",
+   "series": "Yuki · 2ª Publicação (PANINI)",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-2-Publicacao-PANINI-01.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1798340135655,
+   "file": "capas/Yuki-2-Publicacao-PANINI-01.webp"
+  },
+  {
+   "id": "my59a9uyeeen",
+   "title": "Yuki",
+   "type": "Mangá",
+   "series": "Yuki · 2ª Publicação (PANINI)",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-2-Publicacao-PANINI-02.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1798340135655,
+   "file": "capas/Yuki-2-Publicacao-PANINI-02.webp"
+  },
+  {
+   "id": "my59a9uyhmzb",
+   "title": "Yuki",
+   "type": "Mangá",
+   "series": "Yuki · 2ª Publicação (PANINI)",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-2-Publicacao-PANINI-03.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1798340135655,
+   "file": "capas/Yuki-2-Publicacao-PANINI-03.webp"
+  },
+  {
+   "id": "my59a9uyykfy",
+   "title": "Yuki",
+   "type": "Mangá",
+   "series": "Yuki · 2ª Publicação (PANINI)",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Yuki-2-Publicacao-PANINI-04.webp",
+   "subtitle": "",
+   "author": "Kazuo Koike; Kazuo Kamimura",
+   "publisher": "Conrad / Panini",
+   "notes": "",
+   "updated": 1798340135655,
+   "file": "capas/Yuki-2-Publicacao-PANINI-04.webp"
+  },
+  {
+   "id": "my59bvyqctd6",
+   "title": "Battle Royale",
+   "type": "Mangá",
+   "series": "Battle Royale · 2ª edição",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Battle-Royale-2-edicao-01.webp",
+   "subtitle": "",
+   "author": "Koushun Takami; Masayuki Taguchi",
+   "publisher": "Conrad / Pipoca & Nanquim",
+   "notes": "",
+   "updated": 1798340211146,
+   "file": "capas/Battle-Royale-2-edicao-01.webp"
+  },
+  {
+   "id": "my59bvyq72tq",
+   "title": "Battle Royale",
+   "type": "Mangá",
+   "series": "Battle Royale · 2ª edição",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Battle-Royale-2-edicao-02.webp",
+   "subtitle": "",
+   "author": "Koushun Takami; Masayuki Taguchi",
+   "publisher": "Conrad / Pipoca & Nanquim",
+   "notes": "",
+   "updated": 1798340211146,
+   "file": "capas/Battle-Royale-2-edicao-02.webp"
+  },
+  {
+   "id": "my59bvyqkzhw",
+   "title": "Battle Royale",
+   "type": "Mangá",
+   "series": "Battle Royale · 2ª edição",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Battle-Royale-2-edicao-03.webp",
+   "subtitle": "",
+   "author": "Koushun Takami; Masayuki Taguchi",
+   "publisher": "Conrad / Pipoca & Nanquim",
+   "notes": "",
+   "updated": 1798340211146,
+   "file": "capas/Battle-Royale-2-edicao-03.webp"
+  },
+  {
+   "id": "my59bvyqfr6g",
+   "title": "Battle Royale",
+   "type": "Mangá",
+   "series": "Battle Royale · 2ª edição",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Battle-Royale-2-edicao-04.webp",
+   "subtitle": "",
+   "author": "Koushun Takami; Masayuki Taguchi",
+   "publisher": "Conrad / Pipoca & Nanquim",
+   "notes": "",
+   "updated": 1798340211146,
+   "file": "capas/Battle-Royale-2-edicao-04.webp"
+  },
+  {
+   "id": "my59bvyqhdmw",
+   "title": "Battle Royale",
+   "type": "Mangá",
+   "series": "Battle Royale · 2ª edição",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Battle-Royale-2-edicao-05.webp",
+   "subtitle": "",
+   "author": "Koushun Takami; Masayuki Taguchi",
+   "publisher": "Conrad / Pipoca & Nanquim",
+   "notes": "",
+   "updated": 1798340211146,
+   "file": "capas/Battle-Royale-2-edicao-05.webp"
+  },
+  {
+   "id": "my59cpwwmdtl",
+   "title": "Seton",
+   "type": "Mangá",
+   "series": "Seton",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Seton-01.webp",
+   "subtitle": "",
+   "author": "Yoshiharu Imaizumi; Jiro Taniguchi",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340250216,
+   "file": "capas/Seton-01.webp"
+  },
+  {
+   "id": "my59d8yubwdt",
+   "title": "Delivery Service of Corpse",
+   "type": "Mangá",
+   "series": "Delivery Service of Corpse",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Delivery-Service-of-Corpse-01.webp",
+   "subtitle": "",
+   "author": "Eiji Otsuka; Housui Yamazaki",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340273901,
+   "file": "capas/Delivery-Service-of-Corpse-01.webp"
+  },
+  {
+   "id": "my59d8yvgtib",
+   "title": "Delivery Service of Corpse",
+   "type": "Mangá",
+   "series": "Delivery Service of Corpse",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Delivery-Service-of-Corpse-02.webp",
+   "subtitle": "",
+   "author": "Eiji Otsuka; Housui Yamazaki",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340273901,
+   "file": "capas/Delivery-Service-of-Corpse-02.webp"
+  },
+  {
+   "id": "my59d8yvm2hn",
+   "title": "Delivery Service of Corpse",
+   "type": "Mangá",
+   "series": "Delivery Service of Corpse",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Delivery-Service-of-Corpse-03.webp",
+   "subtitle": "",
+   "author": "Eiji Otsuka; Housui Yamazaki",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340273901,
+   "file": "capas/Delivery-Service-of-Corpse-03.webp"
+  },
+  {
+   "id": "my59dg9pm2rl",
+   "title": "Ooru",
+   "type": "Mangá",
+   "series": "Ooru",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Ooru-01.webp",
+   "subtitle": "",
+   "author": "Jun Hanyunyuu",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340284324,
+   "file": "capas/Ooru-01.webp"
+  },
+  {
+   "id": "my59dg9p87mn",
+   "title": "Ooru",
+   "type": "Mangá",
+   "series": "Ooru",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Ooru-02.webp",
+   "subtitle": "",
+   "author": "Jun Hanyunyuu",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340284324,
+   "file": "capas/Ooru-02.webp"
+  },
+  {
+   "id": "my59dg9qkzxz",
+   "title": "Ooru",
+   "type": "Mangá",
+   "series": "Ooru",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Ooru-03.webp",
+   "subtitle": "",
+   "author": "Jun Hanyunyuu",
+   "publisher": "Conrad",
+   "notes": "",
+   "updated": 1798340284324,
+   "file": "capas/Ooru-03.webp"
+  },
+  {
+   "id": "my59dr1wrvj8",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-01.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-01.webp"
+  },
+  {
+   "id": "my59dr1wiwa3",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-02.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-02.webp"
+  },
+  {
+   "id": "my59dr1wq3gn",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-03.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-03.webp"
+  },
+  {
+   "id": "my59dr1wb0wr",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-04.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-04.webp"
+  },
+  {
+   "id": "my59dr1wq7g3",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-05.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-05.webp"
+  },
+  {
+   "id": "my59dr1wtpnn",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-06.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-06.webp"
+  },
+  {
+   "id": "my59dr1xuo7p",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-07.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-07.webp"
+  },
+  {
+   "id": "my59dr1xazl8",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-08.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-08.webp"
+  },
+  {
+   "id": "my59dr1x73dr",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 9,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-09.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-09.webp"
+  },
+  {
+   "id": "my59dr1x8jo7",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 10,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-10.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-10.webp"
+  },
+  {
+   "id": "my59dr1xx0qq",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 11,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-11.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-11.webp"
+  },
+  {
+   "id": "my59dr1xoxvq",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 12,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-12.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-12.webp"
+  },
+  {
+   "id": "my59dr1xc4gz",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 13,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-13.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-13.webp"
+  },
+  {
+   "id": "my59dr1xwuqp",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 14,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-14.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-14.webp"
+  },
+  {
+   "id": "my59dr1xrw47",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus",
+   "volume": 15,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-15.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-15.webp"
+  },
+  {
+   "id": "my59dr1x66up",
+   "title": "Homunculus",
+   "type": "Mangá",
+   "series": "Homunculus · 2ª Publicação",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Homunculus-2-Publicacao-01.webp",
+   "subtitle": "",
+   "author": "Hideo Yamamoto",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340297739,
+   "file": "capas/Homunculus-2-Publicacao-01.webp"
+  },
+  {
+   "id": "my59gio76l23",
+   "title": "Black Lagoon",
+   "type": "Mangá",
+   "series": "Black Lagoon",
+   "volume": 1,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Black-Lagoon-01.webp",
+   "subtitle": "",
+   "author": "Rei Hiroe",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340427134,
+   "file": "capas/Black-Lagoon-01.webp"
+  },
+  {
+   "id": "my59gio78gu1",
+   "title": "Black Lagoon",
+   "type": "Mangá",
+   "series": "Black Lagoon",
+   "volume": 2,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Black-Lagoon-02.webp",
+   "subtitle": "",
+   "author": "Rei Hiroe",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340427134,
+   "file": "capas/Black-Lagoon-02.webp"
+  },
+  {
+   "id": "my59gio7ldn1",
+   "title": "Black Lagoon",
+   "type": "Mangá",
+   "series": "Black Lagoon",
+   "volume": 3,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Black-Lagoon-03.webp",
+   "subtitle": "",
+   "author": "Rei Hiroe",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340427134,
+   "file": "capas/Black-Lagoon-03.webp"
+  },
+  {
+   "id": "my59gio7yd48",
+   "title": "Black Lagoon",
+   "type": "Mangá",
+   "series": "Black Lagoon",
+   "volume": 4,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Black-Lagoon-04.webp",
+   "subtitle": "",
+   "author": "Rei Hiroe",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340427134,
+   "file": "capas/Black-Lagoon-04.webp"
+  },
+  {
+   "id": "my59gio8t3iw",
+   "title": "Black Lagoon",
+   "type": "Mangá",
+   "series": "Black Lagoon",
+   "volume": 5,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Black-Lagoon-05.webp",
+   "subtitle": "",
+   "author": "Rei Hiroe",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340427134,
+   "file": "capas/Black-Lagoon-05.webp"
+  },
+  {
+   "id": "my59gio8e4ko",
+   "title": "Black Lagoon",
+   "type": "Mangá",
+   "series": "Black Lagoon",
+   "volume": 6,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Black-Lagoon-06.webp",
+   "subtitle": "",
+   "author": "Rei Hiroe",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340427134,
+   "file": "capas/Black-Lagoon-06.webp"
+  },
+  {
+   "id": "my59gio8av9q",
+   "title": "Black Lagoon",
+   "type": "Mangá",
+   "series": "Black Lagoon",
+   "volume": 7,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Black-Lagoon-07.webp",
+   "subtitle": "",
+   "author": "Rei Hiroe",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340427134,
+   "file": "capas/Black-Lagoon-07.webp"
+  },
+  {
+   "id": "my59gio8squi",
+   "title": "Black Lagoon",
+   "type": "Mangá",
+   "series": "Black Lagoon",
+   "volume": 8,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Black-Lagoon-08.webp",
+   "subtitle": "",
+   "author": "Rei Hiroe",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340427134,
+   "file": "capas/Black-Lagoon-08.webp"
+  },
+  {
+   "id": "my59gio8z2hg",
+   "title": "Black Lagoon",
+   "type": "Mangá",
+   "series": "Black Lagoon",
+   "volume": 9,
+   "isbn": "",
+   "owned": false,
+   "cover": "capas/Black-Lagoon-09.webp",
+   "subtitle": "",
+   "author": "Rei Hiroe",
+   "publisher": "Panini",
+   "notes": "",
+   "updated": 1798340427134,
+   "file": "capas/Black-Lagoon-09.webp"
   }
  ],
  "meta": {
@@ -90105,14 +91129,24 @@
    "edition": "1ª Publicação",
    "ord": 1,
    "total": 20,
-   "bank": true
+   "bank": true,
+   "src": {
+    "url": "https://blogbbm.com/manga/hellsing/",
+    "label": "1ª Publicação",
+    "chk": 1798340458216
+   }
   },
   "Hellsing · 2ª Publicação": {
    "work": "Hellsing",
    "edition": "2ª Publicação",
    "ord": 2,
-   "total": 11,
-   "bank": true
+   "total": 10,
+   "bank": true,
+   "src": {
+    "url": "https://blogbbm.com/manga/hellsing/",
+    "label": "2ª Publicação",
+    "chk": 1798340458217
+   }
   },
   "Claymore": {
    "work": "Claymore",
@@ -92856,7 +93890,7 @@
    "src": {
     "url": "https://blogbbm.com/manga/sanctuary/",
     "label": "1ª Publicação (Conrad)",
-    "chk": 1796750506257
+    "chk": 1798340073274
    },
    "total": 6,
    "bank": true
@@ -92868,7 +93902,7 @@
    "src": {
     "url": "https://blogbbm.com/manga/sanctuary/",
     "label": "2ª Publicação (JBC)",
-    "chk": 1796750506258
+    "chk": 1798340073275
    },
    "total": 5,
    "bank": true
@@ -96034,6 +97068,236 @@
     "label": "Capa Brasileira",
     "chk": 1798323078001
    }
+  },
+  "Ero-Goru: O Erótico Grotesco": {
+   "work": "Ero-Goru: O Erótico Grotesco",
+   "edition": "Conrad",
+   "ord": 1,
+   "bank": true,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/ero-goru/",
+    "label": "Capa Brasileira",
+    "chk": 1798339888992
+   }
+  },
+  "XXX Holic · 2ª edição": {
+   "work": "XXX Holic",
+   "edition": "2ª edição",
+   "ord": 2,
+   "bank": true,
+   "total": 5,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/holic/",
+    "label": "2ª Publicação",
+    "chk": 1798339979826
+   }
+  },
+  "Adolf": {
+   "work": "Adolf",
+   "edition": "1ª Publicação",
+   "ord": 1,
+   "src": {
+    "url": "https://blogbbm.com/manga/adolf/",
+    "label": "1ª Publicação",
+    "chk": 1798340043024
+   },
+   "bank": true,
+   "total": 5
+  },
+  "Adolf · 2ª Publicação": {
+   "work": "Adolf",
+   "edition": "2ª Publicação",
+   "ord": 2,
+   "src": {
+    "url": "https://blogbbm.com/manga/adolf/",
+    "label": "2ª Publicação",
+    "chk": 1798340043025
+   },
+   "bank": true,
+   "total": 2
+  },
+  "Bambi": {
+   "work": "Bambi",
+   "edition": "Conrad",
+   "ord": 1,
+   "bank": true,
+   "total": 4,
+   "titles": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/bambi/",
+    "label": "Capas Brasileiras",
+    "chk": 1798340058059
+   }
+  },
+  "O Livro do Vento · 2ª edição": {
+   "work": "O Livro do Vento",
+   "edition": "2ª edição",
+   "ord": 2,
+   "bank": true,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/o-livro-do-vento/",
+    "label": "Capa Brasileira",
+    "chk": 1798340084789
+   }
+  },
+  "Yuki": {
+   "work": "Yuki",
+   "edition": "1ª Publicação (CONRAD)",
+   "ord": 1,
+   "src": {
+    "url": "https://blogbbm.com/manga/yuki/",
+    "label": "1ª Publicação (CONRAD)",
+    "chk": 1798340135657
+   },
+   "bank": true,
+   "total": 6
+  },
+  "Yuki · 2ª Publicação (PANINI)": {
+   "work": "Yuki",
+   "edition": "2ª Publicação (PANINI)",
+   "ord": 2,
+   "src": {
+    "url": "https://blogbbm.com/manga/yuki/",
+    "label": "2ª Publicação (PANINI)",
+    "chk": 1798340135658
+   },
+   "bank": true,
+   "total": 4
+  },
+  "Battle Royale · 2ª edição": {
+   "work": "Battle Royale",
+   "edition": "2ª edição",
+   "ord": 2,
+   "bank": true,
+   "total": 5,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/battle-royale/",
+    "label": "2ª Publicação (Pipoca & Nanquim)",
+    "chk": 1798340216592
+   }
+  },
+  "Seton": {
+   "work": "Seton",
+   "edition": "Panini",
+   "ord": 1,
+   "bank": true,
+   "total": 1,
+   "titles": [
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/seton/",
+    "label": "Capa Brasileira",
+    "chk": 1798340251073
+   }
+  },
+  "Delivery Service of Corpse": {
+   "work": "Delivery Service of Corpse",
+   "edition": "Conrad",
+   "ord": 1,
+   "bank": true,
+   "total": 3,
+   "titles": [
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/delivery/",
+    "label": "Capas Brasileiras",
+    "chk": 1798340275201
+   }
+  },
+  "Ooru": {
+   "work": "Ooru",
+   "edition": "Conrad",
+   "ord": 1,
+   "bank": true,
+   "total": 3,
+   "titles": [
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/ooru/",
+    "label": "Capas Brasileiras",
+    "chk": 1798340286647
+   }
+  },
+  "Homunculus": {
+   "work": "Homunculus",
+   "edition": "1ª Publicação",
+   "ord": 1,
+   "src": {
+    "url": "https://blogbbm.com/manga/homunculus/",
+    "label": "1ª Publicação",
+    "chk": 1798340297739
+   },
+   "bank": true,
+   "total": 15
+  },
+  "Homunculus · 2ª Publicação": {
+   "work": "Homunculus",
+   "edition": "2ª Publicação",
+   "ord": 2,
+   "src": {
+    "url": "https://blogbbm.com/manga/homunculus/",
+    "label": "2ª Publicação",
+    "chk": 1798340297741
+   },
+   "bank": true,
+   "total": 1
+  },
+  "Black Lagoon": {
+   "work": "Black Lagoon",
+   "edition": "Panini",
+   "ord": 1,
+   "bank": true,
+   "total": 9,
+   "titles": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "src": {
+    "url": "https://blogbbm.com/manga/black-lagoon/",
+    "label": "Capas Brasileiras",
+    "chk": 1798340434461
+   }
   }
  },
  "works": {
@@ -98145,6 +99409,107 @@
    ],
    "orders": {
     "Harem End": 1
+   }
+  },
+  "Ero-Goru: O Erótico Grotesco": {
+   "universes": [
+    "Ero-Goru: O Erótico Grotesco"
+   ],
+   "orders": {
+    "Ero-Goru: O Erótico Grotesco": 1
+   }
+  },
+  "XXX Holic": {
+   "universes": [
+    "XXX Holic"
+   ],
+   "orders": {
+    "XXX Holic": 1
+   }
+  },
+  "Adolf": {
+   "sub": "Recado a Adolf",
+   "universes": [
+    "Adolf"
+   ],
+   "orders": {
+    "Adolf": 1
+   }
+  },
+  "Bambi": {
+   "universes": [
+    "Bambi"
+   ],
+   "orders": {
+    "Bambi": 1
+   }
+  },
+  "Yuki": {
+   "sub": "Vingança na Neve",
+   "alt": [
+    "Lady Snowblood"
+   ],
+   "universes": [
+    "Yuki"
+   ],
+   "orders": {
+    "Yuki": 1
+   }
+  },
+  "Battle Royale": {
+   "universes": [
+    "Battle Royale (Mangá)"
+   ],
+   "orders": {
+    "Battle Royale (Mangá)": 1
+   }
+  },
+  "Seton": {
+   "universes": [
+    "Seton"
+   ],
+   "orders": {
+    "Seton": 1
+   }
+  },
+  "Delivery Service of Corpse": {
+   "universes": [
+    "Delivery Service of Corpse"
+   ],
+   "orders": {
+    "Delivery Service of Corpse": 1
+   }
+  },
+  "Ooru": {
+   "universes": [
+    "Ooru"
+   ],
+   "orders": {
+    "Ooru": 1
+   }
+  },
+  "Homunculus": {
+   "universes": [
+    "Homunculus"
+   ],
+   "orders": {
+    "Homunculus": 1
+   }
+  },
+  "Black Lagoon": {
+   "universes": [
+    "Black Lagoon"
+   ],
+   "orders": {
+    "Black Lagoon": 1
+   }
+  },
+  "Hellsing": {
+   "universes": [
+    "Hellsing"
+   ],
+   "orders": {
+    "Hellsing": 1
    }
   }
  },

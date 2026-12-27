@@ -525,14 +525,14 @@ function _render(){
  if(openEd&&(!openWork||!edsOf(openWork).includes(openEd)))openEd=null;
  if(openUni&&uniCount(openUni)<2)openUni=null;
  const g=$('#grid'),info=$('#info'),page=openWork||openUni;g.innerHTML='';info.innerHTML='';
- g.className=page?'':(vmode==='lista'?'mlist':'grid');$('#vbar').hidden=!!(page||wish||stats||sp);$('#ownf').closest('label').hidden=!bank;$('#btype').closest('label').hidden=!bank;$('#ptitle').hidden=sp;$('#qx').hidden=!q;$('#add').style.display=(page||stats)?'none':'';$('#chipsM').style.display=(stats||sp)?'none':'';
+ g.className=page?'':(vmode==='lista'?'mlist':'grid');$('#vbar').hidden=!!(page||(wish&&!q)||stats||sp);$('#ownf').closest('label').hidden=!bank;$('#btype').closest('label').hidden=!bank;$('#ptitle').hidden=sp;$('#qx').hidden=!q;$('#add').style.display=(page||stats)?'none':'';$('#chipsM').style.display=(stats||sp)?'none':'';
  if(openUni)marcar('u:'+openUni);if(openWork){marcar('w:'+openWork);if(openEd)marcar('e:'+openEd)}
  [...$('#chips').children].forEach(c=>{if(!TYPES.some(x=>x[0]===c.dataset.l))return;const t=TYPES.find(x=>x[0]===c.dataset.l)?.[1],n=c.querySelector('.n');if(n)n.textContent=items.filter(i=>(i.series?ownW.has(workOf(i)):!!i.owned)&&!bankItem(i)&&(t==='Todos'||i.type===t)).length;c.classList.toggle('on',!wish&&!bank&&!stats&&t===filter)});
  {const mc=$('#chips .mchip');if(mc){mc.classList.toggle('on',wish);mc.querySelector('.n').textContent=wishN()}}
  {const bc=$('#chips .bchip');if(bc){bc.classList.toggle('on',bank);bc.querySelector('.n').textContent=items.length}}
  schedExtras();tabState();{const a=$('#chipsM .chips button.on'),k=a&&a.dataset.l;if(k!==centerTab._k){const first=centerTab._k===undefined;centerTab._k=k;requestAnimationFrame(()=>centerTab($('#chipsM .chips'),first))}}
  $('#qt').value=(TYPES.find(x=>x[1]===filter)||TYPES[0])[0];qPh();updExpLabel();
- $('#ptitle').textContent=openWork?openWork+(openEd&&edName(openEd)!==DEFED?' · '+edName(openEd):''):(openUni?'Franquia: '+openUni:(wish?'Lista de desejos':bank?BANCO:stats?'Estatísticas':filter==='Todos'?'Toda a estante':(TYPES.find(x=>x[1]===filter)?.[0]||filter)));
+ $('#ptitle').textContent=openWork?openWork+(openEd&&edName(openEd)!==DEFED?' · '+edName(openEd):''):(openUni?'Franquia: '+openUni:(wish&&q?'Toda a estante':wish?'Lista de desejos':bank?BANCO:stats?'Estatísticas':filter==='Todos'?'Toda a estante':(TYPES.find(x=>x[1]===filter)?.[0]||filter)));
  if(page){
   const back=mk('button',0,'← Voltar');back.onclick=goBack;info.append(back);
   if(openWork){const w=openWork;
@@ -553,9 +553,9 @@ function _render(){
   return}
  if(sp&&!q){renderSearchHome(g,info);return}
  if(stats){renderStats(g,info);return}
- if(wish){renderWish(g,info);return}
+ if(wish&&!q){renderWish(g,info);return}   /* com texto na busca, vale a busca geral, mesmo vindo dos desejos */
  
- const t=norm(q),F=bank?btype:filter,isF=i=>F==='Todos'||i.type===F;
+ const t=norm(q),F=bank?btype:wish?'Todos':filter,isF=i=>F==='Todos'||i.type===F;
  const list=items.filter(i=>isF(i)&&(t||shown(i))&&(!t||norm([i.title,i.subtitle,i.series?edName(i.series):'',uniOf(i),i.isbn,i.author,i.publisher,i.notes,...(i.series?[wk(workOf(i)).sub||'',...wAlt(workOf(i))]:[])].join(' ')).includes(t)));
  const U=new Map(list.map(i=>[i,effUni(i)])),cards=[];
  const itemCard=(i,sub,lab)=>({ref:'i:'+i.id,k:lab||i.title,rk:2,el:card(i.cover,lab||i.title,sub,{miss:!i.owned,bank:bankItem(i),add:bankItem(i)?()=>toWish({kind:'solo',it:i,title:i.title}):null},()=>openView(i)),ty:tyr(i.type),mod:modOf([i]),noc:i.cover?0:1,pct:i.owned?1:0});
@@ -2044,7 +2044,7 @@ document.querySelector('aside').addEventListener('click',e=>{if(document.documen
 setSb(document.documentElement.dataset.sb==='min');
 
 /* texto da busca do topo: curto no celular e específico na lista de desejos */
-function qPh(){const i=$('#q');if(!i)return;i.placeholder=wish?'Buscar na lista de desejos…':matchMedia('(max-width:899px)').matches?'Buscar título, autor, ISBN…':'Busque por título, edição, autor, editora, ISBN…'}
+function qPh(){const i=$('#q');if(!i)return;i.placeholder=matchMedia('(max-width:899px)').matches?'Buscar título, autor, ISBN…':'Busque por título, edição, autor, editora, ISBN…'}
 matchMedia('(max-width:899px)').addEventListener('change',qPh);qPh();
 /* passou de celular para computador (ou o contrário): redesenha para o botão lista/grade mudar de lugar */
 matchMedia('(max-width:899px)').addEventListener('change',()=>render());
