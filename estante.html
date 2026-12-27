@@ -58,6 +58,7 @@
   
   <label class="g4">Autor(a)<input id="f_aut"></label>
   <label class="g4">Editora<input id="f_pub"></label>
+  <div class="g13 fl"><span>Também conhecida como</span><div class="chipsF tg" id="f_alt"></div></div>
   <div class="g13 fg2" id="f_uniw"><div class="fl"><span>Franquia principal</span><div class="chipsF" id="i_main"></div></div><div class="fl"><span>Relacionados</span><div class="chipsF" id="i_rel"></div></div></div><datalist id="ul"></datalist>
   <label class="g8">ISBN (10 ou 13)<input id="f_isbn" inputmode="numeric"></label>
   <label class="g5">Observações<input id="f_obs"></label>
@@ -174,16 +175,17 @@
  <div id="col_form" hidden style="display:flex;flex-direction:column;gap:8px">
   <div class="fg fib">
    <label class="g8">Título da obra<input id="col_name" list="wl"></label><label class="g5">Edição<input id="col_ed" list="sl" placeholder="ex.: 1ª edição, Capa Branca"></label>
+   <label class="g5">Subtítulo da obra<input id="col_wsub" placeholder="ex.: Que chegue a você"></label>
+   <div class="g8 fl"><span>Também conhecida como</span><div class="chipsF tg" id="col_alt"></div></div>
    <label class="g3">Tipo<select id="col_type"><option>Livro</option><option>Mangá</option><option>Quadrinho</option><option>Artbook</option><option>Revista</option><option>Catálogo</option><option>Panfleto</option></select></label>
    <label class="g4">Autor(a)<input id="col_aut"></label>
    <label class="g4">Editora<input id="col_pub"></label>
    <label class="g2">Total<input id="col_tot" type="number" min="0"></label>
-   <label class="g5">Subtítulo da obra<input id="col_wsub" placeholder="ex.: Que chegue a você"></label>
-   <div class="g8 fl"><span>Também conhecida como</span><div class="chipsF tg" id="col_alt"></div></div>
    <div class="g13 fg2" id="col_uniw"><div class="fl"><span>Franquia principal</span><div class="chipsF" id="b_main"></div></div><div class="fl"><span>Relacionados</span><div class="chipsF" id="b_rel"></div></div></div>
   </div>
   <small class="ch">Subtítulo e outros nomes são opcionais. Ex.: “Samurai X” também é “Rurouni Kenshin”; a busca da estante acha a obra por qualquer um.</small>
   <div class="seg" id="col_own"><button type="button" data-v="0" class="on">Lista de desejos</button><button type="button" data-v="1">Já tenho</button><button type="button" data-v="2" title="Só cadastra na Biblioteca: não entra na lista de desejos nem como seu">Biblioteca</button></div>
+ <label id="col_over" class="covr" hidden><input type="checkbox" id="col_ovc"><span><b>Substituir capas e informações</b><small>Troca o que já existe pelo que foi encontrado. “Tenho”, lista de desejos e observações continuam como estão.</small></span></label>
   <div class="row"><input id="col_bbm" placeholder="Capas melhores? Cole o link de uma página (BlogBBM, Comic Vine…)"><button id="col_bbmgo">Buscar</button></div>
   <div class="row" id="col_bbmsel" hidden><select id="col_bbmset"></select><button id="col_bbmap">Usar estas capas</button></div>
   <div id="col_list"></div>

@@ -1205,3 +1205,30 @@ aside .sbody{scrollbar-width:none}
   padding:12px 12px 12px 18px;border:1px solid var(--line);border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.22);font-size:14px;line-height:1.35}
  #toast.on{transform:none}
  #toast button{margin:0;flex:none;border:0;border-radius:999px;padding:10px 16px;background:var(--ac);color:var(--acfg)}}
+/* editar franquia: subtítulo e outros nomes de cada obra */
+.ferow>span:first-child{flex:1;min-width:0}
+.fenomes{display:flex;flex-direction:column;gap:10px;padding:8px 2px 12px;flex:none}
+.fenomes label{margin:0}.fenomes>div>span{display:block;margin-bottom:4px;font-size:13px;color:var(--mut)}
+.covr{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px}
+.covr[hidden]{display:none}.covr input{width:auto;margin-top:3px}.covr small{display:block;color:var(--mut)}
+/* janelas de edição: mais largas no computador; nomes compridos quebram a linha em vez de empurrar a janela para o lado */
+@media(min-width:900px){#modal>.box,#cm>.box{max-width:860px}}
+#modal>.box,#cm>.box,#fe>.box{overflow-x:hidden}
+#modal .fg>*,#modal .fg2>*,#cm .fg>*,#cm .fg2>*{min-width:0}
+#modal .fchip,#cm .fchip,#fe .fchip{max-width:100%;height:auto}
+#modal .fchip>span:first-child,#cm .fchip>span:first-child{min-width:0;white-space:normal;overflow:visible;overflow-wrap:anywhere}
+#modal .fchip>button,#cm .fchip>button{flex:none}
+/* editar item no computador: campos à esquerda, capa à direita, sem rolagem */
+@media(min-width:1000px){
+ #modal{--mw:min(1140px,calc(100vw - 200px))}
+ #modal>.box{display:grid;max-width:var(--mw);grid-template-columns:minmax(0,1fr) 340px;column-gap:20px;row-gap:8px;align-content:start}
+ #modal>.box>*{grid-column:1/-1;min-width:0}
+ #modal>.box>.fg{grid-column:1;grid-row:4/span 2}
+ #modal>.box>#drop{grid-column:2;grid-row:4;min-height:240px}
+ #modal>.box>.cact{grid-column:2;grid-row:5;flex-wrap:wrap;justify-content:center;align-self:start}
+ #modal>.box>#isbnmsg{grid-row:6}
+ #modal>.box>.btns:last-child{grid-row:7}
+ #modal #drop img{max-height:340px}
+ #modal #b_prev{left:max(8px,calc(50% - var(--mw)/2 - 86px))}#modal #b_next{right:max(8px,calc(50% - var(--mw)/2 - 86px))}
+}
+#modal #b_prev,#modal #b_next{zoom:calc(1/var(--z,1))}

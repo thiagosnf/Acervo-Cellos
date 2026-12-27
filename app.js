@@ -150,7 +150,7 @@ const tx=(st,mode,fn)=>new Promise((res,rej)=>{const t=db.transaction(st,mode);c
 let tombs=[],baseMeta=null,expLbl='';
 const localMode=()=>!srv&&!dir;
 const saveTombs=()=>tx('meta','readwrite',s=>s.put(tombs,'removed')).catch(()=>{});
-const addTomb=id=>{if(!localMode())return;if(!tombs.some(t=>t.id===id)){tombs.push({id,at:Date.now()});saveTombs()}};
+const addTomb=id=>{if(!tombs.some(t=>t.id===id)){tombs.push({id,at:Date.now()});saveTombs()}};
 const dropTomb=id=>{if(tombs.some(t=>t.id===id)){tombs=tombs.filter(t=>t.id!==id);saveTombs()}};
 const clone=o=>JSON.parse(JSON.stringify(o||{}));
 const diffKeys=(cur,base)=>Object.keys(cur||{}).filter(k=>!base||JSON.stringify(cur[k])!==JSON.stringify(base[k]));
@@ -158,7 +158,7 @@ const merge3=(loc,base,rem)=>{if(!base)return rem;const o={...rem};for(const k o
 /* edições: junta campo a campo (um detalhe mudado no aparelho não segura o resto). E o que o site diz estar só na Biblioteca
    só vai para os desejos se você pediu neste aparelho (marca “des”), marcou como seu ou acrescentou volume aqui */
 const mergeMeta=(loc,base,rem,its)=>{const o=merge3(loc,base,rem);if(!base)return o;const fica=new Set(its.filter(i=>i.series&&(i.owned||i.local)).map(i=>i.series));
- for(const k of Object.keys(rem||{})){if(k==='_bk')continue;const l=(loc||{})[k],r=rem[k];if(l&&base[k])o[k]=merge3(l,base[k],r);
+ for(const k of Object.keys(rem||{})){if(k==='_bk')continue;const l=(loc||{})[k],r=rem[k];if(l&&base[k])o[k]=merge3(l,base[k],r);else if(l&&!fica.has(k)&&!l.des)o[k]=r;
   if(r&&r.bank&&!(l&&l.des)&&!fica.has(k))o[k]={...(o[k]||r),bank:true}}return o};
 const pendingN=()=>{const t=+ls.get('estante.exportedAt')||0;return items.filter(i=>i.local&&(i.updated||0)>t).length+tombs.filter(x=>x.at>t).length};
 function updExpLabel(){const b=$('#exp');if(!b)return;const n=localMode()?pendingN():0,l='Exportar backup'+(n?' · '+n+(n===1?' alteração nova':' alterações novas'):'');$('#gear').classList.toggle('pend',n>0);const h=$('#gmHint');if(h)h.hidden=!localMode();if(l===expLbl)return;expLbl=l;setBtn(b,IC.up,l)}
@@ -170,6 +170,19 @@ const NOCOVER_MISS='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="ht
 const jf=async(u,o)=>{try{return await fetch(u,o)}catch(e){if(srv)return xf(u,o);throw e}};
 const xf=(u,o)=>srv&&/^https?:/.test(u)?fetch('api/proxy?u='+encodeURIComponent(u),o):fetch(u,o).catch(e=>{if(/^https?:/.test(u)&&!u.startsWith(location.origin))throw new Error('o navegador bloqueou este site (sem o servidor não dá). Para buscar dados e capas, abra o servidor em modo manutenção');throw e});
 const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+/* busca por palavras: todas precisam aparecer, em qualquer ordem, cada uma no começo de uma palavra
+   (“cão estrelas” acha “O Cão que Guarda as Estrelas”, e “cao” não acha “Publicação”). Em escritas sem espaços, vale em qualquer posição */
+const palavras=s=>norm(s).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+const temPalavra=(txt,w)=>/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(w)?txt.includes(w):txt.includes(' '+w);
+/* o que foi digitado, separado só por espaços: um símbolo no meio vale (“k-on” não é “k on”). Letra sozinha tem de ser a palavra inteira */
+const traco=s=>norm(s).replace(/[‐-―]/g,'-');
+const pedacos=q=>traco(q).split(/\s+/).map(w=>w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu,'')).filter(Boolean);
+const temPedaco=(txt,w)=>{if(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(w))return txt.includes(w);
+ for(let p=txt.indexOf(w);p>=0;p=txt.indexOf(w,p+1)){const a=txt[p-1]||' ',d=txt[p+w.length]||' ';if(!/[\p{L}\p{N}]/u.test(a)&&(w.length>1||!/[\p{L}\p{N}]/u.test(d)))return true}return false};
+const achaTudo=(txt,q)=>{const h=traco(txt),ws=pedacos(q);return ws.length?ws.every(w=>temPedaco(h,w)):norm(txt).includes(norm(q))};
+const achaAlguma=(txt,q)=>{const h=traco(txt);return pedacos(q).some(w=>temPedaco(h,w))};
+/* quanto um nome bate com a busca: 3 = igual, 2 = começa com ela, 1 = tem tudo, 0 = achado por outro campo */
+const nota=(nomes,q)=>{const a=palavras(q).join(' ');return Math.max(0,...nomes.filter(Boolean).map(n=>{if(!achaTudo(n,q))return 0;const b=palavras(n).join(' ');return b===a?3:(b+' ').startsWith(a+' ')?2:1}))};
 const mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 /* ---------- modelo: Franquia > Obra (título) > Edição > Volume ---------- */
 const wk=n=>works[n]||{};
@@ -536,14 +549,14 @@ function _render(){
  {const mc=$('#chips .mchip');if(mc){mc.classList.toggle('on',wish);mc.querySelector('.n').textContent=wishN()}}
  {const bc=$('#chips .bchip');if(bc){bc.classList.toggle('on',bank);bc.querySelector('.n').textContent=items.length}}
  schedExtras();tabState();{const a=$('#chipsM .chips button.on'),k=a&&a.dataset.l;if(k!==centerTab._k){const first=centerTab._k===undefined;centerTab._k=k;requestAnimationFrame(()=>centerTab($('#chipsM .chips'),first))}}
- $('#qt').value=(TYPES.find(x=>x[1]===filter)||TYPES[0])[0];qPh();updExpLabel();
+ $('#qt').value=(TYPES.find(x=>x[1]===(bank?btype:filter))||TYPES[0])[0];qPh();updExpLabel();
  $('#ptitle').textContent=openWork?openWork+(openEd&&edName(openEd)!==DEFED?' · '+edName(openEd):''):(openUni?'Franquia: '+openUni:(wish&&q?'Toda a estante':wish?'Lista de desejos':bank?BANCO:stats?'Estatísticas':filter==='Todos'?'Toda a estante':(TYPES.find(x=>x[1]===filter)?.[0]||filter)));
  if(page){
   const back=mk('button',0,'← Voltar');back.onclick=goBack;info.append(back);
   if(openWork){const w=openWork;
    if(wk(w).sub)$('#ptitle').append(mk('small','psub',wk(w).sub));
    if(wAlt(w).length)info.append(mk('small',0,'Também conhecida como: '+wAlt(w).join(' · ')));
-   wU(w).filter(u=>u!==w&&uniCount(u)>1).forEach(u=>{const fb=ib(IC.globe,'Franquia: '+u);fb.onclick=()=>{openWork=null;openEd=null;openUni=u;render();irY(0)};info.append(fb)})
+   wU(w).filter(u=>uniCount(u)>1).forEach(u=>{const fb=ib(IC.globe,'Franquia: '+u);fb.onclick=()=>{openWork=null;openEd=null;openUni=u;render();irY(0)};info.append(fb)})
    workSections(g,w)}
   else{
    const u=openUni,ren=mk('button','penc');ren.innerHTML=IC.pencil;ren.title='Editar franquia';ren.setAttribute('aria-label','Editar franquia');ren.onclick=()=>openFe(u);{const tt=mk('b','ftit','Franquia: '+u);tt.append(ren);info.append(tt)}
@@ -561,12 +574,12 @@ function _render(){
  if(wish&&!q){renderWish(g,info);return}   /* com texto na busca, vale a busca geral, mesmo vindo dos desejos */
  
  const t=norm(q),F=bank?btype:wish?'Todos':filter,isF=i=>F==='Todos'||i.type===F;
- const list=items.filter(i=>isF(i)&&(t||shown(i))&&(!t||norm([i.title,i.subtitle,i.series?edName(i.series):'',uniOf(i),i.isbn,i.author,i.publisher,i.notes,...(i.series?[wk(workOf(i)).sub||'',...wAlt(workOf(i))]:[])].join(' ')).includes(t)));
+ const list=items.filter(i=>isF(i)&&(t&&!bank||shown(i))&&(!t||achaTudo([i.title,i.subtitle,i.series?edName(i.series):'',uniOf(i),i.isbn,i.author,i.publisher,i.notes,...(i.series?[wk(workOf(i)).sub||'',...wAlt(workOf(i))]:[])].join(' '),t)));
  const U=new Map(list.map(i=>[i,effUni(i)])),cards=[];
  const itemCard=(i,sub,lab)=>({ref:'i:'+i.id,k:lab||i.title,rk:2,el:card(i.cover,lab||i.title,sub,{miss:!i.owned,bank:bankItem(i),add:bankItem(i)?()=>toWish({kind:'solo',it:i,title:i.title}):null},()=>openView(i)),ty:tyr(i.type),mod:modOf([i]),noc:i.cover?0:1,pct:i.owned?1:0});
  list.filter(i=>!i.series&&(t||!U.get(i).length)).forEach(i=>cards.push(itemCard(i,i.type)));
  /* na busca, um livro que casa pelo próprio subtítulo/ISBN aparece junto com a obra dele */
- if(t)list.filter(i=>i.series&&norm([i.subtitle,i.isbn].join(' ')).includes(t)&&!norm([workOf(i),edName(i.series),uniOf(i)].join(' ')).includes(t))
+ if(t)list.filter(i=>i.series&&achaAlguma([i.subtitle,i.isbn].join(' '),t)&&!achaTudo([workOf(i),edName(i.series),uniOf(i)].join(' '),t))
   .forEach(i=>cards.push(itemCard(i,[edFull(i.series),i.volume!=null?'Vol. '+i.volume:'',i.type].filter(Boolean).join(' · '),i.title+(i.subtitle?' — '+i.subtitle:''))));
  /* na busca, cada edição aparece como um resultado próprio (com o nome da edição); fora da busca, as edições ficam juntas na obra */
  if(t)[...new Set(list.filter(i=>i.series).map(i=>i.series))].forEach(k=>{
@@ -580,6 +593,8 @@ function _render(){
   const src=F==='Todos'?its:its.filter(isF),first=F==='Todos'?wl.slice().sort(ordIn(u))[0]:src.filter(i=>i.series).map(workOf).sort(ordIn(u))[0],mainIts=src.filter(i=>i.series&&workOf(i)===first);
   cards.push({ref:'u:'+u,k:u,rk:0,el:card(franq[u]?.cover||uniCover(mainIts,src),u,'Franquia',{miss:!own},()=>{openUni=u;render();irY(0)}),ty:tyr((mainIts[0]||src[0]||its[0]).type),mod:modOf(its,'u:'+u),noc:its.filter(i=>!i.cover).length/its.length,pct:tot?own/tot:0,own,tot})});
  const az=(a,b)=>a.k.localeCompare(b.k,'pt')||a.rk-b.rk,S={az,tipo:(a,b)=>a.ty-b.ty||az(a,b),mod:(a,b)=>b.mod-a.mod||az(a,b)};cards.sort(S[sortBy]||S.az);
+ if(t&&!(sortBy==='tipo'&&F==='Todos')){const pt=c=>{const p=c.ref.slice(0,2),n=c.ref.slice(2);if(p==='i:'){const i=items.find(x=>x.id===n);return nota([i?.title,i?.subtitle],t)}return nota([c.k,...(p==='w:'?wAlt(c.k):[])],t)},N=new Map(cards.map(c=>[c,pt(c)]));
+  cards.sort((a,b)=>N.get(b)-N.get(a)||(N.get(a)>1?a.rk>0?1:0:0)-(N.get(b)>1?b.rk>0?1:0:0))}
  const byT=sortBy==='tipo'&&F==='Todos',cnt={};if(byT)cards.forEach(c=>cnt[c.ty]=(cnt[c.ty]||0)+1);
  let lastTy=null;
  cards.forEach(c=>{if(byT&&c.ty!==lastTy){lastTy=c.ty;const ty=c.ty,off=fold.has(ty),d=mk('div','tdiv'+(off?' off':''));d.setAttribute('role','button');d.tabIndex=0;d.setAttribute('aria-expanded',off?'false':'true');
@@ -587,14 +602,14 @@ function _render(){
    const tg=()=>{off?fold.delete(ty):fold.add(ty);ls.set('estante.fold',JSON.stringify([...fold]));render()};
    d.onclick=tg;d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tg()}};g.append(d)}
   if(byT&&fold.has(c.ty))return;const el=vmode==='lista'?rowFromCard(c):c.el;wireDnd(el,c.ref);g.append(el)});
- {const nOwn=items.filter(i=>shown(i)&&isF(i)).length,txt=t?list.length+(list.length===1?' resultado':' resultados'):nOwn+(nOwn===1?' item':' itens');
+ {const nOwn=items.filter(i=>shown(i)&&isF(i)).length,nRes=cards.filter(c=>!c.ref.startsWith('u:')).length,txt=t?nRes+(nRes===1?' resultado':' resultados'):   /* na busca conta edições e avulsos (não volumes, nem o cartão da franquia) */nOwn+(nOwn===1?' item':' itens');
   if(q){const bk=mk('button',0,'← Voltar');bk.onclick=goBack;info.append(bk,mk('span',0,txt))}else info.textContent=txt;{const vb=$('#vbar');vb.querySelector('.vtog')?.remove();(matchMedia('(max-width:899px)').matches?info:vb).append(viewToggle(()=>render()))}}
  if(!cards.length){const sc=t&&F!=='Todos'&&items.length,e=mk('div','empty',items.length?(sc?'Nada encontrado em '+(TYPES.find(x=>x[1]===F)?.[0]||filter)+'.':'Nada encontrado.'):'Sua estante está vazia. Toque em + Adicionar.');g.append(e);
   if(sc){const bt=mk('button','pri','Buscar em todas as categorias');bt.type='button';bt.style.marginTop='12px';bt.onclick=()=>{filter=btype='Todos';$('#btype').value='Todos';[...$('#chips').children].forEach(c=>c.classList.toggle('on',c.dataset.l==='Todos'));render()};e.append(document.createElement('br'),bt)}}
 }
 $('#chips').innerHTML='';
 $('#qt').innerHTML='';TYPES.forEach(([l])=>{const o=document.createElement('option');o.value=l;o.textContent=l;$('#qt').append(o)});
-$('#qt').onchange=()=>{const t=TYPES.find(x=>x[0]===$('#qt').value)||TYPES[0];filter=t[1];wish=false;bank=false;stats=false;srch=false;openWork=null;openUni=null;[...$('#chips').children].forEach(c=>c.classList.toggle('on',c.dataset.l===t[0]));render()};
+$('#qt').onchange=()=>{const t=TYPES.find(x=>x[0]===$('#qt').value)||TYPES[0];if(bank){btype=t[1];$('#btype').value=btype;openWork=null;openUni=null;render();return}filter=t[1];wish=false;bank=false;stats=false;srch=false;openWork=null;openUni=null;[...$('#chips').children].forEach(c=>c.classList.toggle('on',c.dataset.l===t[0]));render()};
 /* ícone de cada tipo (as abas mostram ícone + nome; o selecionado ganha a cor do tema e uma barra) */
 const CHIP_IC={Todos:ic('<path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/>'),
  Livros:ic('<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/>'),
@@ -608,13 +623,14 @@ TYPES.forEach(([l,t])=>{const b=document.createElement('button');b.dataset.l=l;b
 {const b=document.createElement('button');b.className='mchip';b.dataset.l='Lista de desejos';b.innerHTML='<span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-8-4.9-8-11A4.6 4.6 0 0 1 12 6.6a4.6 4.6 0 0 1 8 2.9c0 6.1-8 11-8 11z"/></svg>Lista de desejos</span><span class="n"></span>';
  b.onclick=()=>{wish=!wish;srch=false;if(wish){bank=false;stats=false}openWork=null;openUni=null;render();irY(0)};$('#chips').append(b)}
 {const b=document.createElement('button');b.className='mchip bchip';b.hidden=true;b.dataset.l=BANCO;b.title='Obras cadastradas que ainda não estão na sua estante nem na lista de desejos';b.innerHTML='<span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8M10 12h4"/></svg>'+BANCO+'</span><span class="n"></span>';
- b.onclick=()=>{bank=!bank;srch=false;if(bank){wish=false;stats=false}openWork=null;openUni=null;q='';$('#q').value='';render();irY(0)};$('#chips').append(b)}
+ b.onclick=()=>{bank=!bank;srch=false;if(bank){wish=false;stats=false}openWork=null;openUni=null;render();irY(0)};$('#chips').append(b)}
 /* filtro por tipo da Biblioteca (as abas de cima levam de volta para a estante) */
 {const l=document.createElement('label'),sel=document.createElement('select');sel.id='btype';l.append('Tipo',sel);l.hidden=true;
  TYPES.forEach(([n,t])=>{const o=document.createElement('option');o.value=t;o.textContent=n;sel.append(o)});sel.onchange=()=>{btype=sel.value;render()};$('#vbar').prepend(l)}
 $('#sort').value=sortBy;$('#ownf').value=ownF;$('#ownf').onchange=e=>{ownF=e.target.value;ls.set('estante.own',ownF);openWork=null;openUni=null;render()};
 $('#sort').onchange=e=>{sortBy=e.target.value;ls.set('estante.sort',sortBy);render()};
-let qT;$('#q').oninput=e=>{q=e.target.value;if(q){bank=false;stats=false}openWork=null;openUni=null;clearTimeout(qT);qT=setTimeout(render,90)};
+let qT;$('#q').oninput=e=>{q=e.target.value;if(q)stats=false;   /* quem está na Biblioteca busca dentro dela */
+openWork=null;openUni=null;clearTimeout(qT);qT=setTimeout(render,90)};
 $('#qx').onclick=()=>{q='';$('#q').value='';render();$('#q').focus()};
 
 /* ---------- formulário ---------- */
@@ -624,7 +640,9 @@ function seriesPreset(k,v){const its=items.filter(i=>i.series===k),w=workKey(k);
 let autoS='';
 const edLabelIn=()=>normEd($('#f_ed').value);
 /* edição que já existe para o título + edição digitados (sem criar nada) */
-function curEd(){const w=$('#f_title').value.trim(),l=edLabelIn();if(!w)return null;const es=edsOf(w);
+/* edições da obra que são do tipo escolhido no formulário (ou ainda vazias) */
+const edsDoTipo=w=>edsOf(w).filter(k=>{const o=items.filter(i=>i.series===k&&i.id!==editing?.id);return !o.length||o.some(i=>i.type===$('#f_type').value)});
+function curEd(){const w=$('#f_title').value.trim(),l=edLabelIn();if(!w)return null;const es=edsDoTipo(w);
  if(l)return es.find(k=>norm(edName(k))===norm(l))||null;if(es.length===1)return es[0];return editing?.series&&edName(editing.series)===DEFED&&es.includes(editing.series)?editing.series:null}
 function openForm(it,pre){
  editing=it||null;const p=it||pre||{};$('#b_back').hidden=!(pre&&pre.fromWeb&&!it);
@@ -633,6 +651,7 @@ function openForm(it,pre){
  $('#f_ed').value=it?(it.series&&edName(it.series)!==DEFED?edName(it.series):''):(p.edition&&p.edition!==DEFED?p.edition:'');$('#f_vol').value=p.volume??'';
  $('#f_tot').value=(p.series&&edOf(p.series).total)||p.total||'';$('#f_tot').placeholder=p.series&&seriesTotal(p.series)?String(seriesTotal(p.series)):'automático';
  $('#f_isbn').value=it?.isbn||'';$('#f_own').checked=it?it.owned:!!p.owned;fLib=it?!it.owned&&bankItem(it):!p.owned&&(srv||maint);syncOwn();$('#f_aut').value=it?.author||p.author||'';$('#f_pub').value=it?.publisher||p.publisher||'';$('#f_obs').value=it?.notes||'';
+ iAltDe=it?workOf(it):(p.title||'');iAlt=[...wAlt(iAltDe)];tagEd($('#f_alt'),iAlt,'Digite outro nome e aperte Enter');
  iSt={main:(it?itU(it):(p.universes||[]))[0]||'',rel:[...(it?itR(it):(p.related||[]))]};drawIU();
  $('#isbnmsg').textContent='';fready=false;pending=it?.cover||null;showCover();fready=true;dirty=false;clearTimeout(tm);
  setDel(!!it);
@@ -668,6 +687,7 @@ $('#b_rm').onclick=()=>{pending=null;showCover()};
 
 let warned=false;
 const touch=()=>{dirty=true;clearTimeout(tm);if(editing)tm=setTimeout(()=>saveForm({auto:true}),700)};
+for(const ev of ['click','keydown'])$('#f_alt').addEventListener(ev,()=>{const a=iAlt.join('|');setTimeout(()=>{if(iAlt.join('|')!==a)touch()})},true);
 $('#modal').addEventListener('input',touch);$('#modal').addEventListener('change',touch);
 const saveForm=o=>chain=chain.then(()=>doSave(o||{})).catch(e=>{console.error(e);return false});
 async function doSave(o){
@@ -688,11 +708,11 @@ async function doSave(o){
   if(!key){
    if(part){key=editing?.series||'';pend=true}
    else{
-    const es=edsOf(work0);
+    const es=edsDoTipo(work0);
     if(!lab&&es.length>1){
      if(o.auto&&editing?.series)key=editing.series;
      else{if(!o.auto)ui.alert('“'+work0+'” tem mais de uma edição. Diga em qual delas este volume entra (campo Edição).');return false}
-    }else{const l=lab||DEFED;key=mkEdKey(work0,l);meta[key]={work:work0,edition:l,ord:nextEdOrd(work0)};created=true}
+    }else{const l=lab||(edsOf(work0).some(x=>edName(x)===DEFED)?$('#f_type').value:DEFED);key=mkEdKey(work0,l);meta[key]={work:work0,edition:l,ord:nextEdOrd(work0)};created=true}
    }}}
  const work=key?workKey(key):work0;
  const cl=key&&vol!==''?clash(key,vol,editing?.id):null;
@@ -721,10 +741,13 @@ async function doSave(o){
  {const old=editing?.series;if(old&&old!==key&&meta[old]&&!items.some(i=>i.series===old)){const om=meta[old];
   if(created&&meta[key]){meta[key]={...meta[key],ord:om.ord||meta[key].ord,total:Math.max(om.total||0,meta[key].total||0)};if((om.titles||[]).some(Boolean))meta[key].titles=om.titles;delete meta[old];mc=true}
   else if((om.total||0)<=1&&!(om.titles||[]).some(Boolean)){delete meta[old];mc=true}}}
- if(key&&meta[key]&&meta[key].bank&&(it.owned||!fLib)){const m={...meta[key]};delete m.bank;meta[key]=m;mc=true}
+ if(key&&meta[key]&&meta[key].bank&&(it.owned||!fLib)){const m={...meta[key]};delete m.bank;if(localMode())m.des=Date.now();meta[key]=m;mc=true}
   /* “Biblioteca”: vale para edição nova, ou para a edição do item que está sendo editado */
   if(key&&fLib&&!it.owned&&(editing||nova)){meta[key]={...edOf(key),bank:true};mc=true}
  if(gcEds())mc=true;
+ {const nome=workOf(it),dig=($('#f_alt input')?.value||'').split(/[;,]/).map(x=>x.trim()).filter(Boolean),
+   novos=[...(editing&&iAltDe===nome?[]:wAlt(nome)),...iAlt,...dig],antes=JSON.stringify(wAlt(nome));
+  setWorkNames(nome,wk(nome).sub||'',novos);if(JSON.stringify(wAlt(nome))!==antes)mc=true;iAltDe=nome;iAlt.splice(0,iAlt.length,...wAlt(nome))}
  if(mc)await saveMeta();
  syncItem(it).then(dirLabel).catch(e=>{if(dir||srv)ui.alert('Não salvou na pasta: '+e.message)});
  editing=it;dirty=pend;$('#mt').textContent='Editar item';setDel(true);render();updNav();return true}
@@ -769,6 +792,7 @@ function openColl(k,newWork){
 $('#c_cx').onclick=()=>$('#cm').hidden=true;
 $('#c_work').oninput=()=>fillEdList($('#c_work').value.trim());
 /* a obra pode estar em várias franquias: cada uma vira uma etiqueta com ×, e “Adicionar franquia” abre a escolha */
+let iAlt=[],iAltDe='';   /* outros nomes da obra no formulário do item */
 let cSt={main:'',rel:[]},iSt={main:'',rel:[]},cAlt=[],bAlt=[];
 const urChip=(L,t,fn,edit)=>{const c=mk('span','fchip'),x=mk('button','fx');c.append(mk('span',0,t));
  if(edit){const e=mk('button','fx');e.type='button';e.innerHTML=IC.pencil;e.title='Editar o nome “'+t+'”';e.setAttribute('aria-label',e.title);e.onclick=()=>edit(c);c.append(e)}
@@ -809,7 +833,7 @@ function chooseUniverse(cur,name,opts={}){return new Promise(res=>{
  const o=$('#um'),L=$('#um_list'),inp=$('#um_new'),add=$('#um_add'),done=v=>{o.hidden=true;res(v)};inp.value='';
  const us=opts.pool||allUnis(),cnt=new Map();for(const i of items){const key=i.series?'s:'+i.series:'i:'+i.id;for(const u of itU(i)){let t=cnt.get(u);if(!t)cnt.set(u,t=new Set());t.add(key)}}const cn=u=>(cnt.get(u)||{size:0}).size;
  $('#um_msg').textContent=opts.noNew?'“'+name+'”: escolha uma obra ou franquia que já existe para ficar como relacionada.':'“'+name+'”: digite para buscar uma franquia que já existe ou para criar uma nova.';
- const draw=()=>{const t=norm(inp.value.trim()),f=us.filter(u=>!t||norm(u).includes(t));L.innerHTML='';
+ const draw=()=>{const t=norm(inp.value.trim()),f=us.filter(u=>!t||achaTudo(u,t));L.innerHTML='';
   f.forEach(u=>{const on=cur.includes(u),b=mk('button',on?'pri':0,u+(cn(u)>1?'  ('+cn(u)+')':'')+(on?' · já está nela':''));b.style.textAlign='left';b.onclick=()=>done(u);L.append(b)});
   if(!us.length)L.append(mk('small',0,'Ainda não existe nenhuma franquia. Digite um nome abaixo para criar a primeira.'));
   else if(!f.length)L.append(mk('small',0,'Nenhuma franquia com esse nome. Clique em “Criar” para fazer uma nova.'));
@@ -863,7 +887,8 @@ $('#c_sv').onclick=async()=>{
  if(nw!==ow){
   for(const x of edsOf(ow)){meta[x]={...edOf(x),work:nw};for(const it of items.filter(i=>i.series===x)){it.title=nw;it.updated=now;await tx('items','readwrite',s=>s.put(it))}}
   const o0=works[ow];delete works[ow];if(o0)works[nw]={...o0,...wk(nw)};
-  if(openWork===ow)openWork=nw}
+  if(openWork===ow)openWork=nw;
+  await applyRenameUni(ow,nw);cSt.main=cSt.main===ow?nw:cSt.main;cSt.rel=uq(cSt.rel.map(x=>x===ow?nw:x))}
  if(!k){k=mkEdKey(nw,lab);meta[k]={work:nw,edition:lab,ord:nextEdOrd(nw)}}
  meta[k]={...edOf(k),work:nw,edition:lab,total:tot};
  for(const it of items.filter(i=>i.series===k)){
@@ -883,15 +908,20 @@ async function applyRenameUni(u,n){const now=Date.now();
  for(const it of items)if(!it.series&&(it.related||[]).includes(u)){it.related=uq(it.related.map(x=>x===u?n:x));it.updated=now;await tx('items','readwrite',s=>s.put(it))}
  if(franq[u]){if(!franq[n])franq[n]=franq[u];else{const f=diskFq(franq[u]);if(f)delFile(f)}delete franq[u]}}
 /* editar franquia: nome e quais obras fazem parte dela (tirar daqui não apaga nada) */
-let feU=null,feW=[],feI=[],feR=[];
+let feU=null,feW=[],feI=[],feR=[],feN={},feOpen=null;   /* feN: subtítulo e outros nomes editados aqui, gravados no Salvar */
 function feImg(){const c=franq[feU]?.cover||fqDefault(feU);$('#fe_img').hidden=!c;if(c)$('#fe_img').src=c;$('#fe_imgs').textContent=franq[feU]?'Imagem própria · toque para trocar':'Usa a capa da primeira obra · toque para escolher'}
-function openFe(u){feU=u;$('#fe_name').value=u;$('#fe_add').value='';$('#fe_radd').value='';feW=uniWorks(u).sort(ordIn(u));feI=uniItems(u).filter(i=>!i.series).map(i=>i.id);
+function openFe(u){feU=u;feN={};feOpen=undefined;$('#fe_name').value=u;$('#fe_add').value='';$('#fe_radd').value='';feW=uniWorks(u).sort(ordIn(u));feI=uniItems(u).filter(i=>!i.series).map(i=>i.id);
  feR=[...Object.keys(works).filter(w=>wR(w).includes(u)).map(w=>'w:'+w),...items.filter(i=>!i.series&&(i.related||[]).includes(u)).map(i=>'i:'+i.id)];
  fillList('#wl',items.filter(i=>i.series).map(workOf));drawFe();feImg();$('#fe').hidden=false}
 function drawFe(){
  const row=(L,txt,fn,tt)=>{const r=mk('div','ferow'),b=mk('button','fx');r.append(mk('span',0,txt));b.type='button';b.innerHTML=IC.x;b.title=tt;b.setAttribute('aria-label',tt+': '+txt);b.onclick=fn;r.append(b);L.append(r)};
  const L=$('#fe_list');L.innerHTML='';
- feW.forEach(w=>row(L,w,()=>{feW=feW.filter(x=>x!==w);drawFe()},'Tirar da franquia'));
+ if(feOpen===undefined)feOpen=feW.length===1?feW[0]:null;   /* franquia de uma obra só já abre os campos */
+ feW.forEach(w=>{row(L,w,()=>{feW=feW.filter(x=>x!==w);delete feN[w];drawFe()},'Tirar da franquia');
+  const r=L.lastChild,ed=mk('button','fx');ed.type='button';ed.innerHTML=IC.pencil;ed.title='Subtítulo e outros nomes';ed.setAttribute('aria-label',ed.title+': '+w);ed.setAttribute('aria-expanded',feOpen===w);
+  ed.onclick=()=>{feOpen=feOpen===w?null:w;drawFe()};r.insertBefore(ed,r.lastChild);if(feOpen!==w)return;
+  const n=feN[w]||(feN[w]={sub:wk(w).sub||'',alt:[...wAlt(w)]}),box=mk('div','fenomes'),l1=mk('label',0,'Subtítulo da obra'),inp=mk('input'),l2=mk('div',0),chips=mk('div','chipsF tg');
+  inp.value=n.sub;inp.placeholder='ex.: Que chegue a você';inp.oninput=()=>{n.sub=inp.value};l1.append(inp);l2.append(mk('span',0,'Também conhecida como'),chips);box.append(l1,l2);L.append(box);tagEd(chips,n.alt,'Digite outro nome e aperte Enter')});
  feI.forEach(id=>{const it=items.find(i=>i.id===id);if(it)row(L,it.title+' (avulso)',()=>{feI=feI.filter(x=>x!==id);drawFe()},'Tirar da franquia')});
  if(!L.children.length)L.append(mk('small',0,'Nenhuma obra: a franquia deixa de existir ao salvar.'));
  const R=$('#fe_rel');R.innerHTML='';
@@ -913,6 +943,7 @@ $('#fe_ok').onclick=async()=>{const u=feU,n=$('#fe_name').value.trim()||u,orig=u
  for(const w of orig)if(!feW.includes(w))dropUni(w,u);
  for(const it of origI)if(!feI.includes(it.id)){it.universes=(it.universes||[]).filter(x=>x!==u);if(!it.universes.length)delete it.universes;it.updated=now;await putI(it)}
  for(const w of feW)if(!orig.includes(w))setMainU(w,u);
+ for(const [w,v] of Object.entries(feN))if(feW.includes(w))setWorkNames(w,v.sub.trim(),v.alt);
  for(const w of Object.keys(works))if(wR(w).includes(u)&&!feR.includes('w:'+w))setWorkRel(w,wR(w).filter(x=>x!==u));
  for(const it of items.filter(i=>!i.series&&(i.related||[]).includes(u)&&!feR.includes('i:'+i.id))){it.related=it.related.filter(x=>x!==u);if(!it.related.length)delete it.related;it.updated=now;await putI(it)}
  for(const r of feR){if(r[0]==='w'){const w=r.slice(2);if(!wR(w).includes(u))setWorkRel(w,[...wR(w),u])}
@@ -1190,7 +1221,7 @@ async function openBulk(ref){
   bulk.src=ref.src||(ek&&edOf(ek).src)||null;
   bSt={main:wU(ref.name)[0]||ref.name,rel:[...wR(ref.name)]};bAuto=wU(ref.name).length?'':ref.name;$('#col_uniw').hidden=!!ref.fill;drawBU();
   $('#col_wsub').value=wk(ref.name).sub||'';bAlt=[...wAlt(ref.name)];tagEd($('#col_alt'),bAlt,'Digite outro nome e aperte Enter');
-  setOwn(srv||maint?'2':'0');$('#col_own').hidden=!!ref.fill;
+  setOwn(srv||maint?'2':'0');$('#col_own').hidden=!!ref.fill;$('#col_over').hidden=!ref.fill;$('#col_ovc').checked=false;
   bulk.rows=list.map(c=>({e:{fuzzy:c.fuzzy,vol:c.vol,title:c.title,subtitle:c.subtitle||c.rest||'',isbn:c.isbn||'',thumb:c.thumb,big:c.big,bigs:c.bigs,authors:c.authors}}));
   $('#col_m').textContent='Achei '+list.length+(list.length===1?' volume':' volumes')+' (até o '+found+').'+note+' Confira e desmarque o que não for da sua edição.'+(list.some(c=>c.fuzzy)?' Os “nº incerto” não bateram com os títulos da edição: confira o número antes de marcar.':'');
   progEnd('c');$('#col_form').hidden=false;drawRows();$('#col_ok').disabled=false;
@@ -1202,15 +1233,16 @@ $('#col_name').addEventListener('input',()=>{const n=$('#col_name').value.trim()
 function setOwn(v){[...$('#col_own').children].forEach(b=>b.classList.toggle('on',b.dataset.v===v))}
 $('#col_own').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setOwn(b.dataset.v)});
 function drawRows(){const name=$('#col_name').value.trim(),L=$('#col_list');L.innerHTML='';fillEdList(name);const ek=bulkEd();
- bulk.rows.forEach(r=>{const e=r.e,ex=ek?items.find(i=>i.series===ek&&i.volume===e.vol):null,needs=!ex||!ex.cover||(!ex.subtitle&&!!e.subtitle)||(!ex.isbn&&!!e.isbn);
+ bulk.rows.forEach(r=>{const e=r.e,ex=ek?items.find(i=>i.series===ek&&i.volume===e.vol):null,needs=!ex||$('#col_ovc').checked||!ex.cover||(!ex.subtitle&&!!e.subtitle)||(!ex.isbn&&!!e.isbn);
   if(!r.touched)r.on=needs&&!e.fuzzy;r.ex=ex;
   const lb=mk('label','vr'),cb=document.createElement('input');cb.type='checkbox';cb.checked=!!r.on;cb.onchange=()=>{r.on=cb.checked;r.touched=true;sumRows()};
   const im=document.createElement('img');im.alt='';im.loading='lazy';if(e.thumb){im.src=e.thumb;im.onerror=()=>im.remove()}
-  const tx=mk('div');tx.append(mk('b',0,'Vol. '+e.vol),document.createTextNode(' '),mk('span','tag',(e.fuzzy?'nº incerto · ':'')+(!ex?'novo':needs?'já existe · completar':'já completo')));
+  const tx=mk('div');tx.append(mk('b',0,'Vol. '+e.vol),document.createTextNode(' '),mk('span','tag',(e.fuzzy?'nº incerto · ':'')+(!ex?'novo':needs?($('#col_ovc').checked?'já existe · substituir':'já existe · completar'):'já completo')));
   const sb=e.subtitle||(bulk.numbered?'':subOf(e.title,name)||e.title);if(sb)tx.append(mk('small',0,sb));
   lb.append(cb,im,tx);L.append(lb)});sumRows()}
 function sumRows(){const on=bulk.rows.filter(r=>r.on),n=on.filter(r=>!r.ex).length,f=on.filter(r=>r.ex).length;
- $('#col_sum').textContent=n+' volume(s) novo(s)'+(f?' · '+f+' já cadastrado(s) a completar':'');$('#col_ok').textContent=bulk.ref.fill?'Aplicar':'Adicionar à estante'}
+ $('#col_sum').textContent=n+' volume(s) novo(s)'+(f?' · '+f+($('#col_ovc').checked?' já cadastrado(s) a substituir':' já cadastrado(s) a completar'):'');$('#col_ok').textContent=bulk.ref.fill?'Aplicar':'Adicionar à estante'}
+$('#col_ovc').onchange=()=>{bulk.rows.forEach(r=>r.touched=false);drawRows()};
 $('#col_name').oninput=drawRows;$('#col_ed').oninput=drawRows;$('#col_ed').onchange=()=>{$('#col_ed').value=normEd($('#col_ed').value);drawRows()};
 $('#col_tg').onclick=()=>{const all=bulk.rows.every(r=>r.on);bulk.rows.forEach(r=>{r.on=!all;r.touched=true});drawRows()};
 $('#col_back').onclick=()=>{$('#col').hidden=true;$('#web').hidden=false};
@@ -1226,10 +1258,11 @@ $('#col_ok').onclick=async()=>{const PK='c';
  if(!sel.length&&!tot){ui.alert('Marque pelo menos um volume.');return}
  let ek=bulkEd();const nova=!ek;if(!lab)lab=ek?edName(ek):suggestEd(name,pub);
  if(!bulk.ref.fill&&ek&&items.some(i=>i.series===ek)&&!await ui.confirm('Já existe a edição “'+edFull(ek)+'”.\n\nIsso adiciona só os volumes que ainda não estão cadastrados e completa capas e subtítulos vazios. Se for outra edição da mesma obra, volte e mude o nome da edição.',{ok:'Adicionar na que já existe'}))return;
+ const over=!!bulk.ref.fill&&$('#col_ovc').checked,velhas=[];   /* substituir: troca capas e dados; posse, desejos e observações ficam */
  $('#col_ok').disabled=true;
  try{
   const now=Date.now(),jobs=sel.map(r=>({e:r.e,ex:ek?items.find(i=>i.series===ek&&i.volume===r.e.vol):null})),
-   need=jobs.filter(j=>(!j.ex||!j.ex.cover)&&coverUrls(j.e).length),tot0=need.length,covers=new Map();let done=0;prog('c','Preparando…');
+   need=jobs.filter(j=>(over||!j.ex||!j.ex.cover)&&coverUrls(j.e).length),tot0=need.length,covers=new Map();let done=0;prog('c','Preparando…');
   await Promise.all(Array.from({length:4},async()=>{while(need.length){const j=need.shift();covers.set(j.e,await bulkCover(j.e));prog('c','Baixando capas…',++done,tot0)}}));
   if(!ek){ek=mkEdKey(name,lab);meta[ek]={work:name,edition:lab,ord:nextEdOrd(name)}}
   setWorkNames(name,$('#col_wsub').value.trim()||wk(name).sub||'',[...wAlt(name),...bAlt]);
@@ -1237,23 +1270,22 @@ $('#col_ok').onclick=async()=>{const PK='c';
   const out=[];
   for(const {e,ex} of jobs){const cv=covers.get(e)||null;let it;
    if(ex){it={...ex};let ch=false;
-    if(!it.cover&&cv){it.cover=cv;ch=true}
-    if(!it.subtitle&&e.subtitle){it.subtitle=e.subtitle;ch=true}
-    if(!it.isbn&&e.isbn){it.isbn=e.isbn;ch=true}
-    if(!it.author&&aut){it.author=aut;ch=true}
-    if(!it.publisher&&pub){it.publisher=pub;ch=true}
+    if(cv&&(!it.cover||over)){if(over&&diskFile(it))velhas.push(diskFile(it));if(over)delete it.file;it.cover=cv;ch=true}
+    const troca=(campo,v)=>{if(v&&(!it[campo]||over&&it[campo]!==v)){it[campo]=v;ch=true}};
+    troca('subtitle',e.subtitle);troca('isbn',e.isbn);troca('author',aut);troca('publisher',pub);if(over)troca('type',type);
     if(!ch)continue}
    else it={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),title:name,type,series:ek,volume:e.vol,isbn:e.isbn||'',owned:own,cover:cv,subtitle:e.subtitle||(bulk.numbered?'':subOf(e.title,name)),author:aut,publisher:pub,notes:''};
    it.updated=now;it.local=!srv&&!dir;
-   if(isData(it.cover)&&(!it.file||!it.file.endsWith(ext(it))))it.file=niceName(it);
+   if(isData(it.cover)&&(!it.file||!it.file.endsWith(ext(it)))){it.file=niceName(it);if(velhas.includes(it.file))it.file=it.file.replace(/(\.\w+)$/,'-'+now.toString(36).slice(-4)+'$1')}   /* nome novo: o navegador não mostra a capa antiga guardada */
    const k=items.findIndex(i=>i.id===it.id);k>=0?items[k]=it:items.push(it);out.push(it)}
   let nofile=0;{const hs=out.filter(i=>isHttp(i.cover));let q=0;for(const it of hs){prog(PK,'Convertendo capas…',++q,hs.length);if(!await localize(it))nofile++}}
   prog(PK,'Salvando na estante…');await tx('items','readwrite',s=>out.forEach(i=>s.put(i)));
   if(await ready(true)){const ds=out.filter(i=>isData(i.cover));let q=0;for(const it of ds){prog(PK,'Gravando capas na pasta…',++q,ds.length);await put(fname(it),await (await fetch(it.cover)).blob())}}
   prog(PK,'Finalizando…');
+  for(const f of velhas)if(!items.some(i=>diskFile(i)===f))await delFile(f);   /* só apaga a capa antiga que ninguém mais usa */
   const m={...edOf(ek),work:name,edition:lab};/* “Biblioteca”: edição nova (ou que já estava só lá) fica na Biblioteca; uma que já é da estante não muda de lugar */
-  if(lib){if(nova||m.bank)m.bank=true}else if(!bulk.ref.fill)delete m.bank;m.total=Math.max(m.total||0,tot,...sel.map(r=>r.e.vol));
-  const tl=[...(m.titles||[])];bulk.rows.forEach(r=>{const l=r.e.subtitle||(bulk.numbered?'':subOf(r.e.title,name));if(l&&!tl[r.e.vol-1])tl[r.e.vol-1]=l});
+  if(lib){if(nova||m.bank)m.bank=true}else if(!bulk.ref.fill){if(m.bank&&localMode())m.des=Date.now();delete m.bank}m.total=Math.max(m.total||0,tot,...sel.map(r=>r.e.vol));
+  const tl=[...(m.titles||[])];bulk.rows.forEach(r=>{const l=r.e.subtitle||(bulk.numbered?'':subOf(r.e.title,name));if(l&&(!tl[r.e.vol-1]||over&&r.on))tl[r.e.vol-1]=l});
   m.titles=Array.from({length:Math.max(tl.length,m.total)},(_,i)=>tl[i]||'');
   if(bulk.src&&bulk.src.url){m.src={...bulk.src,chk:Date.now()}}
   meta[ek]=m;await saveMeta();
@@ -1549,7 +1581,7 @@ async function addEditions(eds,work,type,bad,nm){const PK='w';
   prog(PK,'Salvando na estante…');await tx('items','readwrite',s=>out.forEach(i=>s.put(i)));
   if(await ready(true)){const ds=out.filter(i=>isData(i.cover));let q=0;for(const it of ds){prog(PK,'Gravando capas na pasta…',++q,ds.length);await put(fname(it),await (await fetch(it.cover)).blob())}}
   prog(PK,'Finalizando…');
-  for(const ek of new Set(jobs.map(j=>j.ek))){const m={...edOf(ek)};if(!lib)delete m.bank;else if(!antes.has(ek))m.bank=true;m.total=Math.max(m.total||0,...jobs.filter(j=>j.ek===ek).map(j=>j.e.vol));meta[ek]=m}
+  for(const ek of new Set(jobs.map(j=>j.ek))){const m={...edOf(ek)};if(!lib){if(m.bank&&localMode())m.des=Date.now();delete m.bank}else if(!antes.has(ek))m.bank=true;m.total=Math.max(m.total||0,...jobs.filter(j=>j.ek===ek).map(j=>j.e.vol));meta[ek]=m}
   if(nm){setWorkNames(work,nm.sub||wk(work).sub||'',[...wAlt(work),...nm.alt]);setWorkUnis(work,nm.main?[nm.main]:[]);setWorkRel(work,nm.rel||[])}
   await saveMeta();
   progEnd('w');
@@ -1698,7 +1730,7 @@ const wishCount=r=>r.kind==='solo'?1:r.vs.length+r.nov;
 const wishN=()=>missData().reduce((a,r)=>a+wishCount(r),0);
 function wishRows(){const t=norm(wf.q);
  const rows=missData().filter(r=>(wf.type==='Todos'||r.ty===wf.type)&&(!wf.pub||r.pub===wf.pub)&&
-  (wf.state==='todas'||(wf.state==='andamento'?r.have>0:r.have===0))&&(!t||norm([r.title,r.pub,r.aut].join(' ')).includes(t)));
+  (wf.state==='todas'||(wf.state==='andamento'?r.have>0:r.have===0))&&(!t||achaTudo([r.title,r.pub,r.aut].join(' '),t)));
  const al=(a,b)=>a.title.localeCompare(b.title,'pt',{numeric:true}),pc=r=>r.tot?(r.tot-r.vs.length)/r.tot:0;
  const cmp={obra:al,falta:(a,b)=>wishCount(a)-wishCount(b)||al(a,b),mais:(a,b)=>wishCount(b)-wishCount(a)||al(a,b),pct:(a,b)=>pc(b)-pc(a)||al(a,b)}[wf.sort]||al;
  return rows.sort(cmp)}
@@ -1851,10 +1883,11 @@ async function pick(c){
 /* ---------- backup ---------- */
 $('#exp').onclick=async()=>{const b=$('#exp'),loc=localMode(),pack={versao:SCHEMA,items:items.map(({local,...i})=>i),meta,works,franq};
  /* sem servidor: o arquivo também diz o que mudou SÓ neste aparelho, para o Importar (no servidor) aplicar apenas isso */
- if(loc){pack.remove=tombs.map(t=>t.id);pack.alteradoAqui={items:items.filter(i=>i.local).map(i=>i.id),meta:diffKeys(meta,baseMeta&&baseMeta.meta),works:diffKeys(works,baseMeta&&baseMeta.works),franq:diffKeys(franq,baseMeta&&baseMeta.franq)}}
+ const tem=new Set(items.map(i=>i.id));pack.remove=tombs.map(t=>t.id).filter(id=>!tem.has(id));   /* só o que você mandou Excluir */
+ if(loc){pack.alteradoAqui={items:items.filter(i=>i.local).map(i=>i.id),meta:diffKeys(meta,baseMeta&&baseMeta.meta),works:diffKeys(works,baseMeta&&baseMeta.works),franq:diffKeys(franq,baseMeta&&baseMeta.franq)}}
  const txt=JSON.stringify(pack,null,1);
- if(srv){try{await post('api/exportar',txt);setBtn(b,IC.check,'Backup exportado');setTimeout(()=>setBtn(b,IC.up,'Exportar backup'),1800)}catch(e){ui.alert('Falhou: '+e.message)}return}
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download='Acervo Cellos backup - '+new Date().toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',year:'2-digit'}).replace(/\//g,' ')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+ if(!loc){setBtn(b,IC.check,'Backup exportado');setTimeout(()=>setBtn(b,IC.up,'Exportar backup'),1800)}
  if(loc){ls.set('estante.exportedAt',Date.now());setBtn(b,IC.check,'Backup salvo no aparelho');setTimeout(()=>{expLbl='';updExpLabel()},2200)}};
 $('#imp').onclick=()=>$('#impf').click();
 $('#impf').onchange=async e=>{const f=e.target.files[0];if(!f)return;
@@ -1866,7 +1899,8 @@ $('#impf').onchange=async e=>{const f=e.target.files[0];if(!f)return;
    if(loc){const same=o&&JSON.stringify({...o,local:0})===JSON.stringify({...it,local:0});it.local=same?o.local:true}   /* sem servidor, o que muda fica marcado como “só deste aparelho” */
    await tx('items','readwrite',s=>s.put(it));const k=items.findIndex(i=>i.id===it.id);k>=0?items[k]=it:items.push(it);nIt++}
   const pick=(obj,keys)=>Object.keys(obj||{}).filter(k=>!ah||(keys||[]).includes(k));
-  for(const k of pick(d.meta,ah&&ah.meta))meta[k]={...meta[k],...d.meta[k]};for(const k of pick(d.works,ah&&ah.works))works[k]={...works[k],...d.works[k]};for(const k of pick(d.franq,ah&&ah.franq))franq[k]={...franq[k],...d.franq[k]};
+  for(const k of pick(d.meta,ah&&ah.meta)){const v=d.meta[k],n={...meta[k],...v};if(!v.bank&&(!ah||v.des)){if(loc&&n.bank)n.des=Date.now();delete n.bank}if(v.bank||!loc)delete n.des;meta[k]=n}
+  for(const k of pick(d.works,ah&&ah.works))works[k]=d.works[k];for(const k of pick(d.franq,ah&&ah.franq))franq[k]=d.franq[k];
   if(migrateModel()|fixOrders())await persistAll();await saveMeta();render();toast('Importado: '+(only?nIt:d.items.length)+' itens.'+(d.bad.length?' '+d.bad.length+' inválido(s) ignorado(s).':''),d.bad.length?8000:3200);if(d.bad.length)warn('importação ignorou itens',d.bad.join(' | '));checkDupes();try{await saveCovers(d.items||[])}catch(e){ui.alert('Importou, mas não salvou as capas na pasta: '+e.message)}}
  catch(e){ui.alert('Não consegui importar: '+((e&&e.message)||'arquivo inválido')+'.')}e.target.value=''};
 
@@ -1953,8 +1987,8 @@ async function pull(){if(dir&&!srv)return;try{const r=await fetch('dados.json?'+
   items=rN.items.filter(r=>!gone.has(r.id)).map(r=>{const l=loc.find(x=>x.id===r.id);return l&&(l.updated||0)>(r.updated||0)?l:r});
   loc.forEach(l=>{if(!rN.items.some(r=>r.id===l.id)&&!gone.has(l.id))items.push(l)});
   const b=baseMeta;meta=mergeMeta(old.meta,b&&b.meta,rN.meta,items);works=merge3(old.works,b&&b.works,rN.works);franq=merge3(old.franq,b&&b.franq,rN.franq);
-  baseMeta={meta:rN.meta,works:rN.works,franq:rN.franq}}
- const mg=migrateModel(),fo=fixOrders();if(!srv)await saveTombs();if(!mg&&!fo&&sigData()===before){items=old.items;meta=old.meta;works=old.works;franq=old.franq;if(!srv)await tx('meta','readwrite',st=>st.put(baseMeta,'base'));checkDupes();return}await tx('items','readwrite',s=>{s.clear();items.forEach(i=>s.put(i))});await tx('meta','readwrite',s=>{if(!srv)s.put(baseMeta,'base');s.put(meta,'series');s.put(works,'works');return s.put(franq,'franq')});if(fo||mg)await saveMeta();render();checkDupes()}catch{}}
+  baseMeta=clone({meta:rN.meta,works:rN.works,franq:rN.franq})}   /* cópia de verdade: senão o que se muda no aparelho “muda o site” junto e some da exportação */
+ const mg=migrateModel(),fo=fixOrders();if(!srv)await saveTombs();if(!mg&&!fo&&sigData()===before){items=old.items;meta=old.meta;works=old.works;franq=old.franq;if(!srv)await tx('meta','readwrite',st=>st.put(baseMeta,'base'));checkDupes();return}await tx('items','readwrite',s=>{s.clear();items.forEach(i=>s.put(i))});await tx('meta','readwrite',s=>{if(!srv)s.put(baseMeta,'base');s.put(meta,'series');s.put(works,'works');return s.put(franq,'franq')});if(fo||mg)await saveMeta();render();checkDupes()}catch(e){warn('sincronizar com o dados.json',e)}}
 (async()=>{try{db=await idb();items=await tx('items','readonly',s=>s.getAll())||[];meta=(await tx('meta','readonly',s=>s.get('series')))||{};works=(await tx('meta','readonly',s=>s.get('works')))||{};franq=(await tx('meta','readonly',s=>s.get('franq')))||{};dir=(await tx('meta','readonly',s=>s.get('dir')))||null;tombs=(await tx('meta','readonly',s=>s.get('removed')))||[];baseMeta=(await tx('meta','readonly',s=>s.get('base')))||null}
  catch{ui.alert('Seu navegador bloqueou o armazenamento local, então nada será salvo.')}
  try{srv=(await fetch('api/ping',{cache:'no-store'})).ok}catch{/* sem servidor.py: modo navegador */}
@@ -2084,3 +2118,10 @@ matchMedia('(max-width:899px)').addEventListener('change',()=>render());
  new MutationObserver(agenda).observe(sb,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','class']});
  window.ajustaBarra=ajusta;   /* ao recolher/expandir, ajusta na hora, antes de desenhar */
  addEventListener('resize',agenda);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(agenda);agenda()}
+
+/* janelas de edição no computador: cabem inteiras na tela. Se ainda faltar altura, encolhem na medida certa */
+['modal','cm','fe'].forEach(id=>{const ov=$('#'+id),box=ov.querySelector('.box');let raf=0;
+ const cabe=()=>{raf=0;box.style.zoom=box.style.maxHeight='';box.style.removeProperty('--z');if(ov.hidden||innerWidth<900)return;
+  const av=innerHeight-24,h=box.scrollHeight+2;if(h>av){const z=Math.max(.55,av/h);box.style.zoom=z;box.style.maxHeight=av/z+'px';box.style.setProperty('--z',z)}};
+ const agenda=()=>{raf=raf||requestAnimationFrame(cabe)},ro=new ResizeObserver(agenda);[...box.children].forEach(c=>ro.observe(c));
+ new MutationObserver(agenda).observe(ov,{attributes:true,attributeFilter:['hidden'],childList:true,subtree:true});addEventListener('resize',agenda)});
