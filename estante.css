@@ -1011,7 +1011,7 @@ html.boot body{opacity:0;animation:bootShow .01s 3s forwards}
  .vbar{flex-wrap:nowrap;align-items:flex-end;gap:var(--f2)}
  .vbar label{flex:1 1 0;min-width:0;flex-direction:column;align-items:stretch;gap:var(--f1)}
  .vbar select{width:100%;height:40px;text-overflow:ellipsis}
- .vbar label:first-child{flex-grow:var(--phi)}
+ .vbar label{flex:1 1 auto}.vbar label:has(#btype){flex:0 0 auto}.vbar #btype{width:auto}   /* Tipo só ocupa o que precisa; a sobra vai para os outros dois */
  .vbar select{padding-left:10px;padding-right:4px}
  .vbar .vtog{--pad:2.5px;margin-left:0;height:40px}
 }
@@ -1243,3 +1243,12 @@ aside .sbody{scrollbar-width:none}
 @media(max-width:899px){#grid .wh{flex-wrap:wrap;row-gap:2px}
  #grid .wh h2{font-size:17px;line-height:1.3;flex:1 1 calc(100% - 40px);min-width:0;overflow-wrap:anywhere}
  #grid .wh h2~small{margin-left:auto;font-size:12px}}
+
+/* nome da obra dentro do cartão da edição (computador, uma edição só); ao arrastar, sobra só a alça e o nome */
+.eh.comobra h2{display:inline;margin:0;font-size:20px;overflow-wrap:anywhere}
+.eh.comobra h2+b::before{content:"–";margin:0 10px;font-weight:400;color:var(--mut)}
+.eh.comobra .t>small{margin-top:3px}
+.reord .wg>.sec:first-of-type .eh.comobra{display:flex;margin:0;padding:2px;border:0;background:none;box-shadow:none}
+.reord .eh.comobra>:not(.grip):not(.t),.reord .eh.comobra .t>:not(h2){display:none}
+
+.sec>.grid .thumb{aspect-ratio:1/var(--thr,1.618)}
