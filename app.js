@@ -402,7 +402,8 @@ function relSec(g,kind,name){const out=[],seen=new Set(),add=(k,el)=>{if(!seen.h
 function workGroup(parent,w,grip){
  const wg=mk('div','wg'),st=workStat(w),wh=mk('div','wh');wg.dataset.w=w;
  if(grip)wh.append(gripEl());
- wh.append(mk('h2',0,w),mk('small',0,(st.eds.length>1?st.eds.length+' edições · ':'')+acq(st.own,st.tot)));
+ wh.append(mk('h2',0,w));
+ if(st.eds.length>1)wh.append(mk('small',0,st.eds.length+' edições · '+acq(st.own,st.tot)));   /* com uma edição só, o cartão dela já mostra a contagem */
  wg.append(wh);workSections(wg,w);parent.append(wg)}
 /* arrastar (obras numa franquia, edições numa obra): o cartão acompanha o mouse/dedo e os outros deslizam para abrir espaço;
    ao soltar, os números (1, 2, 3…) se ajustam sozinhos, sem repetir */
@@ -553,6 +554,8 @@ function _render(){
  $('#ptitle').textContent=openWork?openWork+(openEd&&edName(openEd)!==DEFED?' · '+edName(openEd):''):(openUni?'Franquia: '+openUni:(wish&&q?'Toda a estante':wish?'Lista de desejos':bank?BANCO:stats?'Estatísticas':filter==='Todos'?'Toda a estante':(TYPES.find(x=>x[1]===filter)?.[0]||filter)));
  if(page){
   const back=mk('button',0,'← Voltar');back.onclick=goBack;info.append(back);
+  /* computador, página da obra: o Voltar vai para a mesma barra da edição (depois que a tela é montada) */
+  queueMicrotask(()=>{const eh=$('#grid .eh');if(openWork&&eh&&info.children.length===1&&innerWidth>=900){back.className='voltaeh';eh.prepend(back)}});
   if(openWork){const w=openWork;
    if(wk(w).sub)$('#ptitle').append(mk('small','psub',wk(w).sub));
    if(wAlt(w).length)info.append(mk('small',0,'Também conhecida como: '+wAlt(w).join(' · ')));
@@ -823,7 +826,7 @@ async function delCovers(k){
  if(!its.length){toast('Nenhum volume de “'+nm+'” tem capa.');return}
  if(!await ui.confirm('Isso remove '+(its.length===1?'a capa':'as '+its.length+' capas')+' de “'+nm+'”.\n\nOs volumes continuam cadastrados, só ficam com a capa genérica. Você pode desfazer nos 10 segundos seguintes.',{title:'Apagar todas as capas?',ok:'Sim, apagar',cancel:'Não, manter',danger:1}))return;
  const prev=its.map(cloneJ),files=[...new Set(its.flatMap(i=>[diskFile(i),fname(i)]))].filter(f=>f&&f.startsWith('capas/')),now=Date.now();
- for(const it of its){it.cover=null;it.file=null;it.updated=now;await tx('items','readwrite',st=>st.put(it))}
+ for(const it of its){it.cover=null;it.file=null;it.updated=now,it.local=localMode();await tx('items','readwrite',st=>st.put(it))}
  saveQuiet();render();
  offerUndo(its.length+' capa(s) de “'+nm+'” apagada(s).',async()=>{
   for(const p of prev){const x=items.findIndex(i=>i.id===p.id);if(x>=0)items[x]=p;await tx('items','readwrite',st=>st.put(p))}
@@ -854,7 +857,7 @@ async function setAllOwned(k,v){
  if(!await ui.confirm('Marcar todos os volumes de “'+nm+'” como '+lbl+'?\n\n'+chg.length+' já cadastrado(s) serão alterados'+(miss.length?' e '+miss.length+' ainda não cadastrado(s) serão criados':'')+'.',{ok:v?'Marcar todos':'Desmarcar todos'}))return;
  if(v&&meta[k]&&meta[k].bank){const m={...meta[k]};delete m.bank;meta[k]=m;await saveMeta()}
  const now=Date.now(),pre=seriesPreset(k,1),prev=chg.map(i=>[i,i.owned,i.updated]),made=[];
- for(const it of chg){it.owned=v;it.updated=now;await tx('items','readwrite',st=>st.put(it))}
+ for(const it of chg){it.owned=v;it.updated=now,it.local=localMode();await tx('items','readwrite',st=>st.put(it))}
  for(const x of miss){const it={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),title:pre.title,type:pre.type,series:k,volume:x,isbn:'',owned:true,cover:null,updated:now,local:!srv&&!dir,subtitle:edOf(k).titles?.[x-1]||'',author:pre.author,publisher:pre.publisher,notes:''};
   await tx('items','readwrite',st=>st.put(it));items.push(it);made.push(it)}
  saveQuiet();render();
@@ -885,7 +888,7 @@ $('#c_sv').onclick=async()=>{
  const nv={type:$('#c_type').value,aut:$('#c_aut').value.trim(),pub:$('#c_pub').value.trim()},now=Date.now();
  /* renomear a obra vale para todas as edições dela (e junta com uma obra que já tenha esse nome) */
  if(nw!==ow){
-  for(const x of edsOf(ow)){meta[x]={...edOf(x),work:nw};for(const it of items.filter(i=>i.series===x)){it.title=nw;it.updated=now;await tx('items','readwrite',s=>s.put(it))}}
+  for(const x of edsOf(ow)){meta[x]={...edOf(x),work:nw};for(const it of items.filter(i=>i.series===x)){it.title=nw;it.updated=now,it.local=localMode();await tx('items','readwrite',s=>s.put(it))}}
   const o0=works[ow];delete works[ow];if(o0)works[nw]={...o0,...wk(nw)};
   if(openWork===ow)openWork=nw;
   await applyRenameUni(ow,nw);cSt.main=cSt.main===ow?nw:cSt.main;cSt.rel=uq(cSt.rel.map(x=>x===ow?nw:x))}
@@ -894,7 +897,7 @@ $('#c_sv').onclick=async()=>{
  for(const it of items.filter(i=>i.series===k)){
   /* o que está no formulário da edição vale para todos os volumes dela, mesmo que o campo não tenha sido mexido */
   it.type=nv.type;it.author=nv.aut;it.publisher=nv.pub;
-  it.title=nw;it.updated=now;await tx('items','readwrite',s=>s.put(it))}
+  it.title=nw;it.updated=now,it.local=localMode();await tx('items','readwrite',s=>s.put(it))}
  setWorkUnis(nw,cSt.main?[cSt.main]:[]);setWorkRel(nw,cSt.rel);setWorkNames(nw,$('#c_wsub').value.trim(),cAlt);
  gcEds();fixOrders();await saveMeta();$('#cm').hidden=true;if(!openUni)openWork=nw;render();
  const nf=items.filter(i=>i.series===k).length;if(nf)toast('Edição salva: tipo, autor e editora aplicados aos '+nf+' volume(s).');
@@ -903,9 +906,9 @@ $('#c_sv').onclick=async()=>{
 async function applyRenameUni(u,n){const now=Date.now();
  for(const w in works){const o=works[w];if((o.universes||[]).includes(u)){const od={...(o.orders||{})};if(u in od){if(!(n in od))od[n]=od[u];delete od[u]}
   works[w]={...o,universes:[...new Set(o.universes.map(x=>x===u?n:x))],orders:od}}}
- for(const it of items)if(!it.series&&(it.universes||[]).includes(u)){it.universes=[...new Set(it.universes.map(x=>x===u?n:x))];it.updated=now;await tx('items','readwrite',s=>s.put(it))}
+ for(const it of items)if(!it.series&&(it.universes||[]).includes(u)){it.universes=[...new Set(it.universes.map(x=>x===u?n:x))];it.updated=now,it.local=localMode();await tx('items','readwrite',s=>s.put(it))}
  for(const w in works){const o=works[w];if((o.related||[]).includes(u))works[w]={...o,related:uq(o.related.map(x=>x===u?n:x))}}
- for(const it of items)if(!it.series&&(it.related||[]).includes(u)){it.related=uq(it.related.map(x=>x===u?n:x));it.updated=now;await tx('items','readwrite',s=>s.put(it))}
+ for(const it of items)if(!it.series&&(it.related||[]).includes(u)){it.related=uq(it.related.map(x=>x===u?n:x));it.updated=now,it.local=localMode();await tx('items','readwrite',s=>s.put(it))}
  if(franq[u]){if(!franq[n])franq[n]=franq[u];else{const f=diskFq(franq[u]);if(f)delFile(f)}delete franq[u]}}
 /* editar franquia: nome e quais obras fazem parte dela (tirar daqui não apaga nada) */
 let feU=null,feW=[],feI=[],feR=[],feN={},feOpen=null;   /* feN: subtítulo e outros nomes editados aqui, gravados no Salvar */
@@ -941,13 +944,13 @@ $('#fe_del').onclick=()=>splitUni(feU);
 $('#fe_imgb').onclick=()=>openFm(feU);
 $('#fe_ok').onclick=async()=>{const u=feU,n=$('#fe_name').value.trim()||u,orig=uniWorks(u),origI=uniItems(u).filter(i=>!i.series),now=Date.now(),putI=it=>tx('items','readwrite',s=>s.put(it));
  for(const w of orig)if(!feW.includes(w))dropUni(w,u);
- for(const it of origI)if(!feI.includes(it.id)){it.universes=(it.universes||[]).filter(x=>x!==u);if(!it.universes.length)delete it.universes;it.updated=now;await putI(it)}
+ for(const it of origI)if(!feI.includes(it.id)){it.universes=(it.universes||[]).filter(x=>x!==u);if(!it.universes.length)delete it.universes;it.updated=now,it.local=localMode();await putI(it)}
  for(const w of feW)if(!orig.includes(w))setMainU(w,u);
  for(const [w,v] of Object.entries(feN))if(feW.includes(w))setWorkNames(w,v.sub.trim(),v.alt);
  for(const w of Object.keys(works))if(wR(w).includes(u)&&!feR.includes('w:'+w))setWorkRel(w,wR(w).filter(x=>x!==u));
- for(const it of items.filter(i=>!i.series&&(i.related||[]).includes(u)&&!feR.includes('i:'+i.id))){it.related=it.related.filter(x=>x!==u);if(!it.related.length)delete it.related;it.updated=now;await putI(it)}
+ for(const it of items.filter(i=>!i.series&&(i.related||[]).includes(u)&&!feR.includes('i:'+i.id))){it.related=it.related.filter(x=>x!==u);if(!it.related.length)delete it.related;it.updated=now,it.local=localMode();await putI(it)}
  for(const r of feR){if(r[0]==='w'){const w=r.slice(2);if(!wR(w).includes(u))setWorkRel(w,[...wR(w),u])}
-  else{const it=items.find(i=>i.id===r.slice(2));if(it&&!(it.related||[]).includes(u)){it.related=[...(it.related||[]),u];it.updated=now;await putI(it)}}}
+  else{const it=items.find(i=>i.id===r.slice(2));if(it&&!(it.related||[]).includes(u)){it.related=[...(it.related||[]),u];it.updated=now,it.local=localMode();await putI(it)}}}
  if(n!==u)await applyRenameUni(u,n);
  $('#fe').hidden=true;gcEds();fixOrders();openUni=uniCount(n)>1?n:null;await saveMeta();render()};
 /* ---------- completar dados (com confirmação) ---------- */
@@ -1616,7 +1619,7 @@ async function mergeDrop(a,b){
  if(n)await joinUni(n,[b,a])}
 async function joinUni(n,refs){const now=Date.now();
  const addW=w=>{if(!wU(w).includes(n))setMainU(w,n)};
- const addI=async it=>{if(!(it.universes||[]).includes(n)){setMainItem(it,n);it.updated=now;await tx('items','readwrite',s=>s.put(it))}};
+ const addI=async it=>{if(!(it.universes||[]).includes(n)){setMainItem(it,n);it.updated=now,it.local=localMode();await tx('items','readwrite',s=>s.put(it))}};
  for(const r of refs){const k=r[0],v=r.slice(2);
   if(k==='u'){if(v!==n)await applyRenameUni(v,n)}   /* franquia arrastada: vira parte da outra */
   else if(k==='w')addW(v);
@@ -1624,7 +1627,7 @@ async function joinUni(n,refs){const now=Date.now();
  fixOrders();await saveMeta();render()}
 async function splitUni(u){if(!await ui.confirm('Desfazer a franquia "'+u+'"? As obras e os avulsos voltam a ficar separados (nada é apagado).',{ok:'Desfazer franquia'}))return;$('#fe').hidden=true;
  for(const w of uniWorks(u))dropUni(w,u);
- for(const it of items)if(!it.series&&(it.universes||[]).includes(u)){it.universes=it.universes.filter(x=>x!==u);if(!it.universes.length)delete it.universes;it.updated=Date.now();await tx('items','readwrite',s=>s.put(it))}
+ for(const it of items)if(!it.series&&(it.universes||[]).includes(u)){it.universes=it.universes.filter(x=>x!==u);if(!it.universes.length)delete it.universes;it.updated=Date.now(),it.local=localMode();await tx('items','readwrite',s=>s.put(it))}
  if(franq[u]){const f=diskFq(franq[u]);delete franq[u];if(f)delFile(f)}
  openUni=null;gcEds();await saveMeta();render()}
 
@@ -1884,7 +1887,8 @@ async function pick(c){
 $('#exp').onclick=async()=>{const b=$('#exp'),loc=localMode(),pack={versao:SCHEMA,items:items.map(({local,...i})=>i),meta,works,franq};
  /* sem servidor: o arquivo também diz o que mudou SÓ neste aparelho, para o Importar (no servidor) aplicar apenas isso */
  const tem=new Set(items.map(i=>i.id));pack.remove=tombs.map(t=>t.id).filter(id=>!tem.has(id));   /* só o que você mandou Excluir */
- if(loc){pack.alteradoAqui={items:items.filter(i=>i.local).map(i=>i.id),meta:diffKeys(meta,baseMeta&&baseMeta.meta),works:diffKeys(works,baseMeta&&baseMeta.works),franq:diffKeys(franq,baseMeta&&baseMeta.franq)}}
+ if(loc){pack.alteradoAqui={items:items.filter(i=>i.local).map(i=>i.id),meta:diffKeys(meta,baseMeta&&baseMeta.meta),works:diffKeys(works,baseMeta&&baseMeta.works),franq:diffKeys(franq,baseMeta&&baseMeta.franq)};
+  const sumiu=(cur,base)=>Object.keys(base||{}).filter(k=>!(k in cur));pack.apagados={works:sumiu(works,baseMeta&&baseMeta.works),franq:sumiu(franq,baseMeta&&baseMeta.franq)}}   /* associações e nomes removidos por completo */
  const txt=JSON.stringify(pack,null,1);
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download='Acervo Cellos backup - '+new Date().toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',year:'2-digit'}).replace(/\//g,' ')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
  if(!loc){setBtn(b,IC.check,'Backup exportado');setTimeout(()=>setBtn(b,IC.up,'Exportar backup'),1800)}
@@ -1892,6 +1896,9 @@ $('#exp').onclick=async()=>{const b=$('#exp'),loc=localMode(),pack={versao:SCHEM
 $('#imp').onclick=()=>$('#impf').click();
 $('#impf').onchange=async e=>{const f=e.target.files[0];if(!f)return;
  try{const raw=JSON.parse(await f.text()),d=validateData(raw),ah=raw&&raw.alteradoAqui,only=ah?new Set((ah.items||[]).map(String)):null,loc=localMode();let nIt=0;
+  /* o que foi removido por completo no outro aparelho sai daqui também (no backup completo: obra que veio no arquivo sem esses dados) */
+  if(ah){for(const k of raw.apagados?.works||[])delete works[k];for(const k of raw.apagados?.franq||[])delete franq[k]}
+  else{const vieram=new Set((raw.items||[]).map(i=>i&&i.title));for(const k of Object.keys(works))if(vieram.has(k)&&!(k in (d.works||{})))delete works[k]}
   for(const id of d.remove){const o0=items.find(i=>i.id===id);if(o0)delCover(o0);await tx('items','readwrite',s=>s.delete(id));items=items.filter(i=>i.id!==id);addTomb(id)}
   for(const it of d.items||[]){if(only&&!only.has(it.id))continue;const o=items.find(i=>i.id===it.id);
    if(o&&only&&(it.updated||0)<=(o.updated||0))continue;   /* arquivo de alterações: o que já está aqui e é igual ou mais novo fica como está */
